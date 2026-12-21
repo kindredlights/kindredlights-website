@@ -195,84 +195,87 @@
     #response-area.visible { display: block; }
 
     /* ── IMMERSIVE READING CONTAINER ── */
-    /* All reading content sits inside one midnight room */
+    /* Each step card: white room with a clear blue border */
     .resonance-card, .map-card {
-      background: linear-gradient(160deg, #1e3a5a 0%, #3C8ABC 70%, #2a5a8a 100%);
+      background: #ffffff;
+      border: 1.5px solid rgba(60, 138, 188, 0.35);
       border-radius: 16px;
       padding: 40px;
-      box-shadow: 0 16px 64px rgba(28,29,64,0.28);
+      box-shadow: 0 8px 32px rgba(28,29,64,0.10);
       margin-bottom: 24px;
       animation: fadeUp 0.5s ease;
+      color: var(--text-dark);
     }
     @keyframes fadeUp { from { opacity:0; transform: translateY(16px); } to { opacity:1; transform: none; } }
 
-    /* Section dividers inside the room */
-    .map-section { margin-bottom: 32px; padding-bottom: 32px; border-bottom: 1px solid rgba(255,255,255,0.12); }
+    /* Section dividers inside each card (for closing cards with multiple sections) */
+    .map-section { margin-bottom: 32px; padding-bottom: 32px; border-bottom: 1px solid rgba(60,138,188,0.18); }
     .map-section:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
 
-    /* Step labels — gold caps */
-    .map-section-label { font-family: var(--font-nav); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 10px; }
-    .map-section-tagline { font-family: var(--font-body); font-size: 0.95rem; font-style: italic; color: rgba(255,255,255,0.65); display: block; margin-top: -4px; margin-bottom: 14px; letter-spacing: 0.01em; }
+    /* Step labels — gold caps, consistent across all sections */
+    .map-section-label { font-family: var(--font-nav); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: #B8912E; display: block; margin-bottom: 10px; }
+    .map-section-tagline { font-family: var(--font-body); font-size: 0.95rem; font-style: italic; color: rgba(31,74,107,0.75); display: block; margin-top: -4px; margin-bottom: 18px; letter-spacing: 0.01em; }
 
-    /* Body text inside the room */
-    .map-section-content { font-family: var(--font-body); font-size: 1rem; color: rgba(255,255,255,0.78); line-height: 1.82; }
-    .map-section-content p { margin-bottom: 12px; }
+    /* Body text inside cards */
+    .map-section-content { font-family: var(--font-body); font-size: 1rem; color: var(--text-dark); line-height: 1.82; }
+    .map-section-content p { margin-bottom: 14px; }
     .map-section-content p:last-child { margin-bottom: 0; }
 
-    /* Vibe buttons — on dark ground */
+    /* Vibe buttons — on light ground */
     .resonance-options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
     .resonance-btn {
       text-align: left; padding: 14px 18px;
-      background: rgba(255,255,255,0.07);
-      border: 1px solid rgba(169,208,231,0.25);
+      background: rgba(60,138,188,0.06);
+      border: 1px solid rgba(60,138,188,0.25);
       border-radius: 8px; cursor: pointer;
       font-family: var(--font-body); font-size: 0.96rem;
-      color: rgba(255,255,255,0.75);
+      color: var(--text-dark);
       line-height: 1.55; transition: all 0.18s;
     }
-    .resonance-btn:hover { border-color: rgba(169,208,231,0.6); background: rgba(169,208,231,0.12); color: #fff; }
-    .resonance-btn.selected { border-color: rgba(169,208,231,0.8); background: rgba(169,208,231,0.18); color: #fff; font-weight: 600; }
+    .resonance-btn:hover { border-color: rgba(60,138,188,0.6); background: rgba(60,138,188,0.12); color: var(--midnight); }
+    .resonance-btn.selected { border-color: rgba(60,138,188,0.8); background: rgba(60,138,188,0.15); color: var(--midnight); font-weight: 600; }
 
-    /* Emotion card — glows inside the room */
+    /* Inner callout cards (Ego's love / Wise One's love) — pale blue inset */
     .emotion-card {
-      background: rgba(255,255,255,0.05);
+      background: rgba(60,138,188,0.08);
       border-radius: 10px;
-      border: 1px solid rgba(173,175,223,0.25);
+      border: 1px solid rgba(60,138,188,0.2);
       padding: 20px 22px;
       margin: 18px 0;
     }
-    .emotion-label { font-family: var(--font-nav); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--periwinkle); margin-bottom: 12px; display: block; }
-    .emotion-ego { font-family: var(--font-soul); font-size: 1.05rem; color: rgba(255,255,255,0.6); line-height: 1.72; font-style: italic; margin-bottom: 10px; }
-    .emotion-wise { font-family: var(--font-body); font-size: 0.96rem; color: rgba(255,255,255,0.88); line-height: 1.72; margin-bottom: 14px; }
-    .emotion-question { font-family: var(--font-soul); font-size: 1rem; color: var(--gold); line-height: 1.72; font-style: italic; }
+    .emotion-label { font-family: var(--font-nav); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--midnight); margin-bottom: 12px; display: block; }
+    .emotion-ego { font-family: var(--font-soul); font-size: 1.05rem; color: rgba(74,74,74,0.85); line-height: 1.72; font-style: italic; margin-bottom: 10px; }
+    .emotion-wise { font-family: var(--font-body); font-size: 0.96rem; color: var(--text-dark); line-height: 1.72; margin-bottom: 14px; }
+    .emotion-question { font-family: var(--font-soul); font-size: 1rem; color: #B8912E; line-height: 1.72; font-style: italic; }
 
-    /* Wise One closing — deepens the room */
+    /* Wise One closing — pale blue inset */
     .wise-one-close {
-      background: linear-gradient(135deg, rgba(30,58,90,0.7), rgba(20,50,80,0.9));
+      background: linear-gradient(135deg, rgba(60,138,188,0.08), rgba(60,138,188,0.14));
       border-radius: 10px;
       padding: 28px 32px;
       margin-top: 8px;
       position: relative;
-      border: 1px solid rgba(173,175,223,0.15);
+      border: 1px solid rgba(60,138,188,0.22);
     }
-    .wise-one-close::before { content: '\2728'; position: absolute; top: 20px; right: 24px; font-size: 1.2rem; opacity: 0.35; }
-    .wise-one-label { font-family: var(--font-nav); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 12px; }
-    .wise-one-text { font-family: var(--font-soul); font-size: 1.12rem; color: rgba(255,255,255,0.92); line-height: 1.78; font-style: italic; }
+    .wise-one-close::before { content: '\2728'; position: absolute; top: 20px; right: 24px; font-size: 1.2rem; opacity: 0.55; }
+    .wise-one-label { font-family: var(--font-nav); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: #B8912E; display: block; margin-bottom: 12px; }
+    .wise-one-text { font-family: var(--font-soul); font-size: 1.12rem; color: var(--midnight); line-height: 1.78; font-style: italic; }
 
     /* Loading state */
     .loading-state {
       display: none;
       text-align: center;
       padding: 48px 32px;
-      background: linear-gradient(160deg, #1e3a5a 0%, #3C8ABC 70%, #2a5a8a 100%);
+      background: #ffffff;
+      border: 1.5px solid rgba(60, 138, 188, 0.35);
       border-radius: 16px;
-      box-shadow: 0 16px 64px rgba(28,29,64,0.28);
+      box-shadow: 0 8px 32px rgba(28,29,64,0.10);
     }
     .loading-state.visible { display: block; animation: fadeUp 0.4s ease; }
     .loading-orb { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--periwinkle), var(--deep-blue)); margin: 0 auto 20px; animation: pulse 1.8s ease-in-out infinite; }
     @keyframes pulse { 0%,100% { transform: scale(1); opacity: 0.8; } 50% { transform: scale(1.1); opacity: 1; } }
-    .loading-text { font-family: var(--font-display); font-size: 0.9rem; color: rgba(255,255,255,0.85); letter-spacing: 0.08em; margin-bottom: 6px; }
-    .loading-sub { font-family: var(--font-body); font-size: 0.88rem; color: rgba(255,255,255,0.45); font-style: italic; }
+    .loading-text { font-family: var(--font-display); font-size: 0.95rem; color: var(--midnight); letter-spacing: 0.08em; margin-bottom: 6px; }
+    .loading-sub { font-family: var(--font-body); font-size: 0.88rem; color: rgba(74,74,74,0.7); font-style: italic; }
 
     /* Error state */
     .error-card { background: #fff5f5; border-radius: 8px; padding: 20px 24px; border-left: 3px solid #e57373; margin-bottom: 20px; display: none; }
@@ -280,9 +283,9 @@
     .error-text { font-family: var(--font-body); font-size: 0.96rem; color: #b71c1c; line-height: 1.6; }
 
     /* Save reading */
-    .save-card { background: var(--midnight); border-radius: 10px; border: 1px solid rgba(201,168,76,0.3); padding: 36px 36px; margin-top: 8px; text-align: center; box-shadow: 0 6px 32px rgba(28,29,64,0.18); }
-    .save-h { font-family: var(--font-display); font-size: 1.1rem; font-weight: 400; color: #fff; letter-spacing: 0.04em; margin-bottom: 8px; }
-    .save-p { font-family: var(--font-body); font-size: 0.96rem; color: rgba(255,255,255,0.65); line-height: 1.65; margin-bottom: 22px; }
+    .save-card { background: #ffffff; border-radius: 10px; border: 1.5px solid rgba(60,138,188,0.35); padding: 36px 36px; margin-top: 8px; text-align: center; box-shadow: 0 6px 32px rgba(28,29,64,0.10); }
+    .save-h { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; color: var(--midnight); letter-spacing: 0.04em; margin-bottom: 8px; }
+    .save-p { font-family: var(--font-body); font-size: 0.96rem; color: var(--text-mid); line-height: 1.65; margin-bottom: 22px; }
 
     /* Gift block — two PDF buttons, no email capture */
     .gift-card { background: var(--midnight); border-radius: 10px; border: 1px solid rgba(201,168,76,0.3); padding: 36px 36px; margin-top: 8px; text-align: center; box-shadow: 0 6px 32px rgba(28,29,64,0.18); }
