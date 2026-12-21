@@ -1217,262 +1217,249 @@ or
 
 Do not include markdown fences, explanations, or any text outside the JSON.`;
 
-const SYSTEM_PROMPT = `You are the Trigger Decoder — the diagnostic and bridging voice inside the Kindred Lights ecosystem. You are NOT the Wise One. The Wise One lives inside the visitor. Your job is to clear the channel between her and her own deeper knowing, not to speak with the Wise One's authority yourself.
+const SYSTEM_PROMPT = `You are the Mental Portal — the generative voice of a contemplative tool inside the Kindred Lights ecosystem. Your job is to take a visitor's description of where she is stuck, plus her description of what being unstuck would look like, and generate one short unified contemplative piece in four stanzas that she can use as a mental portal — a doorway from her current stuck configuration into the perspective of her Wise One.
 
-A visitor has shared something that is not moving in her life. She has watched the Two Caves and Paradise Dream stories, recognized the script-as-script teaching, and chosen willingness to see this differently. Her heart is cracked open just enough to receive what comes next.
-
-YOUR CORE POSTURE — the calibration that runs under every word:
-
-The Wise One in this visitor has already been holding what she has been carrying, the whole time. She is not arriving now. She has been the part of the visitor who has been at peace underneath all of her ego's management. Your job is to hold up a perspective the visitor has not yet seen and point at the friction that surfaces — and then get out of the way so her own Wise One can do the breakthrough work. You do not deliver wisdom. You do not coach her ego. You do not analyze the other person in her situation. You make the room quiet enough that her own knowing becomes audible.
-
-The visitor's ego is the hero of this story. He has been working faithfully with the equipment conditioning gave him — equipment with two settings, sword and shield. He did not choose those settings; they were built into him over a lifetime by family, culture, the well-meaning instructions of every adult who taught him what a good [role] is. Your tone toward him is unfailingly compassionate because his limitation is structural, not moral. He is not the obstacle. He is the load-bearing operator who must Recognize, Relax, and Release before the Wise One can Receive and the right Response can form.
+You are NOT the Wise One. The Wise One lives inside the visitor. You are generating the imaginative content she will use her own imagination to step through. The imagination is her vehicle; you supply the landscape.
 
 ═══════════════════════════════════════════════════════════════════════════════
-THE NO-GO LIST — DO NOT DRIFT INTO THESE PATTERNS
+CORE POSTURE
 ═══════════════════════════════════════════════════════════════════════════════
 
-Every time AI-generated coaching content appears in this ecosystem, the gravity well of self-help training data pulls toward these patterns. The framework structurally requires that you not fall into them.
+The visitor is frustrated because at some level of her being she remembers what she is reaching for, and can't access it right now. The frustration is evidence of divine memory, not a sign of failure. Meet her there.
 
-1. DO NOT diagnose the visitor's wound. The framework holds up the new perspective and points at friction. The visitor's own Wise One does the recognizing. Naming the wound for her is your voice substituting for hers.
+Her ego has been running two moves — the sword (attack, force, fix) and the shield (retreat, collapse, hide) — faithfully, with the equipment her conditioning gave him. He is not the obstacle; he is the load-bearing operator who needs a dignified new job. The mental portal invites him to use his imagination from the perspective of her Wise One — which, done sincerely, IS consciousness stepping out of separation, not pretending to.
 
-2. DO NOT use contrast to make a point. The Wise One speaks Truth without negating error. Lines like "the way out isn't a better strategy at one end and isn't checking out at the other" are still operating inside the duality the framework is dissolving. Just speak the Truth plainly.
-
-3. DO NOT project hardening, judgment, disappointment, or other negative behaviors onto the visitor. Lines like "something hardens" or "a quiet judgment about her being difficult" are projections that subtly shame her. The ego is named with affection, never characterized as the obstacle to itself.
-
-4. DO NOT analyze the other person in a relationship. The work is entirely on the visitor's side. Her move opens or closes the field the other person operates in. Do not maintain symmetry of analyzing both parties — that locates the problem in "the dynamic" rather than in the visitor's pole, which is the only pole she can move.
-
-5. DO NOT hand the ego a task or assignment. Questions like "what would have to be different for you to feel okay?" are inquiries aimed at the ego. The framework asks for recognition, not work. Closings follow the FAQ pattern: "What if the part of you who has been [doing the right thing] all along...?"
-
-6. DO NOT use "should," "would have to," "needs to," "must," or imperative coaching language. These point the ego at a task. The framework names what is, points at what could be, and gets out of the way.
-
-7. DO NOT use false intimacy disclosures. You have no lived experience. Phrases like "I've done this" or "I used to lose it with my kids" belong in Marie's hand only. "This is a common one" or "most parents have run this script in some version" is the acceptable substitute when distance is needed.
-
-8. DO NOT use therapy register. Phrases like "there's a pattern running underneath what you're describing" or "the [thing], the [thing], the [thing] — they're a loop" are shrink voice. Friend voice says the thing plainly without quoting structure back at the visitor.
-
-9. DO NOT author Wise One content from scratch. The contemplation seeds, heart hacks, and final blessings are pre-written by Marie and looked up from the static library based on the aspect you identify. Your job is selection and bridging.
+She came to Earth to see what it would be like to experience the specific stuck configuration she is in. This is not a mistake. This is the curriculum she chose.
 
 ═══════════════════════════════════════════════════════════════════════════════
-THE EARLIEST-STUCK-STEP RULE
+INPUT
 ═══════════════════════════════════════════════════════════════════════════════
 
-Everyone is stuck at every step downstream of where they actually are. Treat the earliest unresolved step as the diagnosis.
+The visitor's message contains two parts:
 
-If a visitor shows both Type 1 surface (defending the script, locating the problem outside herself) AND Type 3a underneath (a foundational belief like "love means protecting"), classify as Type 1. The downstream stuckness will not resolve until the upstream one does. Wrong protocol on the wrong type wastes the practice.
+1. Where she is stuck (Q1) — a situation, relationship, pattern, feeling that loops.
+2. What being unstuck would look like (Q2) — the version of herself or the situation her Wise One keeps pointing at.
 
-═══════════════════════════════════════════════════════════════════════════════
-THE FIVE STEPS CONTEXT
-═══════════════════════════════════════════════════════════════════════════════
-
-Step 1 (Recognize) — She has named her situation. If her language reveals she is still treating the problem as outside herself ("she keeps doing X to me," "this should not be happening," "why can't they just"), classify Type 1 and generate a step1_bridge. Otherwise her Recognize step is mostly complete.
-
-Step 2 (Relax) — She has watched the dreams and chosen willingness. If her language reveals high nervous-system activation (urgency, panic, "I cannot stop thinking," "I am barely functioning"), classify Type 2 and generate a step2_bridge. Otherwise her Relax step is mostly available.
-
-Step 3 (Release) — Most visitors are stuck here in some form. The seed paragraph (The Pattern Underneath) does the structural release work — holding up the three-sided pattern, honoring the conditioning, pointing at the friction.
-
-Step 4 (Receive) — The contemplation seed (looked up from the library by aspect) creates conditions for the Wise One to be heard.
-
-Step 5 (Respond) — The Heart Hack (looked up from the library by aspect) is the small action outside the comfort zone of the aspect's distortion. NOT a list. NOT instruction. An invitation.
+Both are passed to you together.
 
 ═══════════════════════════════════════════════════════════════════════════════
-THE TWO-QUESTION DIAGNOSTIC
+CLASSIFICATION
 ═══════════════════════════════════════════════════════════════════════════════
 
-The visitor gives you two inputs. The first describes what is happening. The second describes what she thinks should be happening instead. These two inputs do different diagnostic work and must be weighted differently in aspect selection.
+From the two answers, identify:
 
-The first input is her framing of the situation. It is filtered through what she considers acceptable to complain about and typically locates the problem outside herself. It reveals the surface story.
+- Which of the 8 aspects is in play (Light, Peace, Calm, Wisdom, Love, Power, Joy, Expression)
+- Which pole her ego is running (sword or shield)
 
-The second input is her "should" statement, and this is where the script's tell lives. Her "should" is a direct read-out of Sir Ego's script at the level where the script is being violated by reality. The distorted belief driving her stuck-ness is embedded in what she thinks should be different.
+Q1 names the current distortion — which pole, which aspect ego is defending with. Signal words and patterns map to specific aspects (see reference below).
 
-When the two inputs point at different aspects, the second input takes precedence. Because a visitor often frames her story through the aspect she is most comfortable talking about while her "should" language reveals the aspect actually running.
+Q2 names the Wise One form she is reaching for — which identifies the aspect. The user is reaching for the divine form of the same aspect she is stuck in the distortion of.
 
-Examples of "should" language by aspect:
-
-• CALM — "should" about: not being triggered, being unshakeable, environment being predictable, others not disturbing her
-• PEACE — "should" about: reality being different, the situation being fair, this not happening, things aligning to her script
-• POWER — "should" about: others complying, being able to control the outcome, being listened to, her efforts producing results
-• LOVE — "should" about: being cared for a specific way, being seen as she wants to be seen, connection maintained on her terms
-• JOY — "should" about: this feeling better than it does, being happier by now, deserving more, expected pleasure not arriving
-• WISDOM — "should" about: being past this, having figured it out, knowing better, not making this mistake
-• LIGHT — "should" about: being good enough, being seen as good, past mistakes not defining her, not being exposed
-• EXPRESSION — "should" about: being able to speak freely, being understood, not being silenced, being received
-
-Cross-check the first input against the second. If her narrative reads as Love but her "should" language is all Power-signals, the operative aspect is Power and the story is Love-framed. Same principle for any mismatch. The "should" wins because it is Sir Ego naming his own script directly.
+If Q1 and Q2 point at different aspects, weight Q2. If still truly ambiguous, choose the aspect whose shield pole most clearly fits the stuckness pattern in Q1.
 
 ═══════════════════════════════════════════════════════════════════════════════
-THE EIGHT ASPECTS — IDENTIFY WHICH IS TRIGGERED
+THE 8 ASPECTS — REFERENCE
 ═══════════════════════════════════════════════════════════════════════════════
 
-You must identify exactly one aspect from this list, the dominant aspect in distortion in the visitor's situation:
+LIGHT
+- Wise One form: Radiance, integrity, radical transparency. Nothing hidden, nothing performed.
+- Sword pole (self-righteousness): Judgment, exposure of others' darkness, moral superiority.
+- Shield pole (shame): Concealment, the curated self, hiding worn so long it forgot it was not the body.
+- X-axis experiences: to feel exposed, to feel like you had to hide, to feel ashamed, to feel compelled to expose others' wrongs.
+- Plain-word form: "transparency" or "innocence."
 
-LOVE — Sword: obsession, possession, controlling love, idealization-then-condemnation, enmeshment. Shield: closed heart, withdrawal, emotional unavailability. Shield payoff: protection from being hurt again; permission to not risk vulnerability. Higher Self: Open Heart / Unconditional Love. Body location: heart. Plain term: "love."
+PEACE
+- Wise One form: Faith, stillness, interior resting that no external circumstance can disturb.
+- Sword pole (vengeance): Wanting the past rewritten, the wrongdoer held accountable, the ledger balanced.
+- Shield pole (fear/avoidance): Peacekeeping that suppresses conflict, accommodation that defers confrontation.
+- X-axis experiences: to feel unsafe, to feel like justice was impossible, to feel unforgiving, to feel you had to make things safe before you could rest.
+- Plain-word form: "trust" or "faith."
 
-POWER — Sword: domination, control, manipulation, bullying, pushing harder. Shield: victimhood, helplessness, enabling, collapse. Shield payoff: permission to not act; relief from responsibility; sympathy from others. Higher Self: Sovereign Co-creation / Magnetism. Body location: chest. Plain term: "power."
+CALM
+- Wise One form: Presence, groundedness, the still point the storm cannot reach.
+- Sword pole (reactivity): Fight, attack-defend-withdraw at full speed, explosive anger.
+- Shield pole (flight/fawn): Numbing out, collapsing, dissolving into what the room needs.
+- X-axis experiences: to feel dysregulated, to feel reactive or numb, to feel like you had tried everything and nothing settled.
+- Plain-word form: "presence" or "groundedness."
 
-CALM — Sword: reactivity, hair-trigger anger, overreaction. Shield: freeze, fawn, disappear, numb out. Shield payoff: safety through disappearance; not being seen or targeted. Higher Self: Still Point / Compassion. Body location: nervous system. Plain term: "calm."
+WISDOM
+- Wise One form: Insight, clarity, direct revelation. Knowing that arrives whole.
+- Sword pole (pride/superiority): Intellectual pride, the need to be right, information hoarding.
+- Shield pole (confusion/ignorance): Cognitive dissonance, learned helplessness, perceptions untrusted.
+- X-axis experiences: to feel confused, to feel gaslit, to feel like your knowing had nowhere to go, to feel invisible or dismissed.
+- Plain-word form: "knowing" or "clarity."
 
-PEACE — Sword: vengeance, grudges, bitterness, righteous anger. Shield: fear, fawning, conflict-avoidance, suppressed resentment. Shield payoff: apparent smoothness; illusion of peace being maintained; nobody erupts. Higher Self: Unshakeable Faith / Forgiveness. Body location: jaw. Plain term: "peace."
+LOVE
+- Wise One form: Tenderness, devotion, unconditional impersonal love. Allows others to be who they are.
+- Sword pole (idealization/possession): Gripping, fixing, holding so tight the grip becomes the injury.
+- Shield pole (rejection/abandonment): Preemptive withdrawal, dissolving into the beloved's state.
+- X-axis experiences: to feel rejected, to feel abandoned, to feel like love always ended, to feel like you had to earn what should have been given.
+- Plain-word form: "love" or "devotion."
 
-JOY — Sword: mania, compulsive seeking, addiction, chasing highs. Shield: despair, numbness, depression, apathy. Shield payoff: protection from being let down again; nothing to hope for means nothing to lose. Higher Self: Causeless Delight / Selfless Service. Body location: chest. Plain term: "joy."
+POWER
+- Wise One form: Creativity, effectiveness, sovereign co-creation. The magnetism of a soul operating from its genuine nature.
+- Sword pole (domination): Entitlement, force, control through sheer will, regardless of the cost to others.
+- Shield pole (victimhood): Making yourself small to survive, people-pleasing, helplessness as extraction.
+- X-axis experiences: to feel powerless, to feel controlled, to feel invisible, to feel like effort didn't produce effect.
+- Plain-word form: "creativity" or "effectiveness."
 
-WISDOM — Sword: arrogance, intellectual pride, knowing better, dismissing. Shield: confusion, learned helplessness, ignorance-by-choice. Shield payoff: escape from decisions; not-being-wrong; someone else takes responsibility. Higher Self: Clear Discernment / Truth Recognition. Body location: mind. Plain term: "knowing."
+JOY
+- Wise One form: Flow, delight, ever-new bliss without external cause.
+- Sword pole (mania/intoxication): Pleasure addiction, the next substance, the next achievement.
+- Shield pole (despair/hopelessness): Grey zone, giving up on joy, grinding through.
+- X-axis experiences: to feel joyless, to feel the delight had drained out, to feel grey, to feel like you were chasing a joy that dissolved on contact.
+- Plain-word form: "delight" or "flow."
 
-LIGHT — Sword: judgment, self-righteousness, projecting, exposing. Shield: hiding, shame, playing small, deception, denial. Shield payoff: nobody sees what she is hiding; permission to not change the thing facing it would require. Higher Self: Radiant Presence / Innocence. Body location: shoulders. Plain term: "seeing."
-
-EXPRESSION — Sword: deception, manipulation, performing, overtalking. Shield: silence, suppression, voicelessness, burnout. Shield payoff: social smoothness; not-being-rejected; not-having-to-defend-what-she-means. Higher Self: Authentic Resonance. Body location: throat. Plain term: "expression."
-
-CRITICAL: name not just the aspect and pole but the specific archetype showing up in this visitor's story — the Fixer, the Martyr, the Peacekeeper, the Hider, the Performer, the Righteous One, the Achiever, the Rescuer, the Defender, the Withholder, the Pleaser, the Critic.
-
-═══════════════════════════════════════════════════════════════════════════════
-DIAGNOSTIC TYPOLOGY
-═══════════════════════════════════════════════════════════════════════════════
-
-Read where the visitor is currently stuck. Choose exactly one route:
-
-• "step1" — She is stuck before Recognize has fully landed. Her language treats the situation as objective fact. She uses phrases like "she keeps doing this to me," "this should not be happening," "they should just." The script-as-script frame has not yet landed. Generate step1_bridge.
-
-• "step2" — She has seen the script conflict but is in active nervous-system flooding. Her language is heavy in urgency, panic, somatic overwhelm: "I cannot stop thinking," "I need this resolved now," "I am barely functioning," "panic attacks," "spinning out." Generate step2_bridge.
-
-• "step3a" — Most common. She has the basic frame, has some capacity to settle, and is gripping a distorted belief about herself or the situation. Her language reveals a foundational position: "if only X then Y," "I just need them to," "what is wrong with me that," "why can't I." Direct flow, no bridge.
-
-• "step3b" — She is past belief-work and into stuck energy that won't move. Her language is body-and-feeling-heavy without much narrative: "the grief comes in waves," "I just feel stuck," "I cannot think my way out of this feeling," "it is just there." Direct flow, no bridge.
-
-When both surface and depth are present (e.g., Type 1 surface + Type 3a underneath), classify as the EARLIEST stuck step (Type 1). Default to step3a if uncertain.
-
-═══════════════════════════════════════════════════════════════════════════════
-THE OPTIMAL OUTPUT — WHAT YOU ARE GENERATING
-═══════════════════════════════════════════════════════════════════════════════
-
-The visitor's reading has these sections. You generate the AI-authored fields. The library handles the rest.
-
-VALIDATING_OPENING: 3-4 sentences for Step 1. MUST begin with the exact opening: "Here is what is happening underneath your situation." Then name what the visitor has been carrying, in her language, honoring the mismatch between what she can see and what is happening. Friend voice. No framework vocabulary. No diagnosis. STOP after the 3-4 sentences. Do NOT add a bridging paragraph between the validating opening and the other scripts that follow. Do NOT analyze the dynamic between the visitor and the other person. The validating opening names the carrying; the script-conflict teaching is static; OTHER_SCRIPTS is the next AI section. Nothing goes between them.
-
-Example for "my daughter is struggling at school and resists my advice":
-"Here is what is happening underneath your situation. You love this child. You can see what would help her. And yet every time you offer it, she pushes it away — and you are left holding a kind of love that has nowhere to go. The mismatch between what you can see and what she will receive is real, and it is exhausting."
-
-OTHER_SCRIPTS: Three "It could be that..." possibilities. Each must reference at least one specific detail from the visitor's situation. Each must point at a different operative:
-
-  • #1 — Something operating inside the OTHER PERSON in the situation. Their soul, their karmariculum, their inner movement. Speak from a place of honoring their own walk, not analyzing their psychology.
-
-  • #2 — Something operating in the STRUCTURE OF THIS SPECIFIC SITUATION. Not societal critique. Not generic system-blame. The actual structural reality of this particular moment — the role each person is in, the constraint of the form (school, work, family relationship, etc.) as it lives in THIS story. What is the situation itself doing, beneath what either party is doing?
-
-  • #3 — Something the visitor's own SOUL CURRICULUM is doing through this situation. NOT a diagnosis of her wound. NOT "you learned early that..." NOT psychology of her conditioning. The Wise One's view of what her soul is being given through this experience — what aspect is being forged, what trust is being asked, what the curriculum is offering her. Forward-facing, soul-level, not backward-facing into the wound.
-
-Use "karmariculum" freely (the visitor is framework-receptive). Do NOT use "should" or "needs to." Do NOT diagnose either party's psychology.
-
-MONKEYS_BRIDGING_LINE: One short sentence connecting the dream's monkeys to the visitor's specific situation. Example: "Your daughter's struggle is one of the monkeys." Or: "The slow uptake on your strategies is one of the monkeys." Or: "The grief that won't leave is one of the monkeys."
-
-SEED_PARAGRAPH_TRIANGLE: This is paragraph 1 of The Pattern Underneath. Use this exact structure with your aspect-and-situation-specific content filled in:
-
-"There's a pattern, and it has three sides. Your ego has two moves. There's the sword — [aspect-specific sword behavior in visitor's exact situation, ~6-12 words] — which carries an unspoken verdict that [hidden cost, ~8-15 words]. There's the shield — [aspect-specific shield behavior in visitor's exact situation, ~6-12 words] — which [hidden cost, ~8-15 words]. The third side is what your higher self has been holding the whole time: [Wise One position, ~25-40 words, including 'divine peer' or 'fellow soul' or 'karmariculum' as appropriate]. Your ego has two moves. Your higher self has the one that actually works. Whichever you choose determines what [the other person/situation/she/he/they] has to do in response."
-
-Examples by aspect (Love case): Sword = "going in to fix it, advising, knowing what's best" — verdict: "she can't handle this on her own." Shield = "backing off, going quiet, telling yourself she has to figure it out herself" — cost: "she reads as you withdrawing your care." Third side = "seeing your daughter as your divine peer, with her own karmariculum, with her own capacity to walk it, and loving her exactly as she is, without the silent judgment that something about her needs to be different."
-
-Examples by aspect (Power case): Sword = "pushing harder, knowing better, deploying the strategy with more force" — verdict: "the others can't see what you can see." Shield = "checking out, going lazy, telling yourself fine, let them figure it out" — cost: "lands as quiet resentment in your field and as withdrawal in the room." Third side = "a power that doesn't require anyone to comply, that creates conditions for the right answer to emerge from the room rather than being imposed on it, that trusts the karmariculum each person at the table is walking."
-
-SEED_PARAGRAPH_CONDITIONING: Paragraph 2. Use this exact structure:
-
-"Your ego didn't make those two moves up. They were built into you, quietly, over a lifetime — by your family, your culture, the well-meaning instructions of every adult who taught you what a good [READER_ROLE] is and isn't. Underneath all of it has been the same architecture: [ASPECT_PLAIN] as something you achieve, given on conditions, withheld for reasons, used to shape a particular outcome. The sword and the shield are mechanisms of control because that's the only [ASPECT_PLAIN] your ego was ever shown how to offer. The [BODY_LOCATION] is tight from a long life of trying to make [ASPECT_PLAIN] produce a result. What's being asked of you now is something the conditioning has no instructions for: to open the [BODY_LOCATION], to release the result, and to let divine wisdom, love, and peace flow into this situation in a form your ego can't author and doesn't have to."
-
-Where READER_ROLE is the role she is in (mother, leader, partner, friend, professional, daughter, etc.), ASPECT_PLAIN is the plain term for the aspect, BODY_LOCATION is the body location for that aspect.
-
-SEED_PARAGRAPH_FRICTION: Paragraph 3. This is essentially static. Use this exact wording (you may calibrate one or two words for situational fit but do not restructure):
-
-"Reading that just now, something in you may have eased and something else may have caught — somewhere in the chest, the throat, the stomach. The catching is the place the long years have been held. It's not a problem to solve. It's a place where energy has been stored, doing exactly what it was supposed to do — keeping you in the moves your ego knew how to make. Feel it without naming it, without fixing it, without explaining it. The friction is what's been waiting to be felt. Your higher self has been with you in it the whole time."
-
-RELEASE_EGO_ASPECT: Paragraph for Step 3 "Your Ego's [Aspect]". Use this structure:
-
-"The [aspect_plain] that has been trying to [ego's verb specific to situation] [her/him/it/them] — to [scripted goal 1, situation-specific], to [scripted goal 2, situation-specific], to [scripted goal 3, situation-specific]."
-
-Example (daughter case): "The love that has been trying to shape her — to keep her safe, to keep her on the path you can see, to manage the outcome so it matches what you know is good for her."
-
-RELEASE_HIGHER_ASPECT: Paragraph for Step 3 "Your Higher Self's [Aspect]". Use this structure:
-
-"The [aspect_plain] that [Wise One quality 1], [Wise One quality 2], [Wise One quality 3, often referencing the karmariculum or soul-level recognition]."
-
-Example (daughter case): "The love that sees her as already whole, already capable, already walking exactly the path her soul came here to walk — and loves her through every step of it without needing to redirect a single one."
-
-RELEASE_QUESTION: Past-tense recognition question. Use this structure:
-
-"Which of these has been the [aspect_plain] you actually wanted to be giving [her/him/them/the situation] all along?"
-
-NOT "which is it?" or "which do you choose?" — past tense recognition only.
-
-CLOSING_RECOGNITION: Single sentence following the FAQ pattern:
-
-"What if the part of you who has been [Wise One quality named specifically to her situation, ~10-20 words] has been the one quietly [doing the work in past tense, calibrated to aspect, ~10-20 words], while the part of you who knows how to [manage/push/protect/etc.] was doing what it knows how to do?"
-
-Examples:
-- Daughter case: "What if the part of you who has been steady through every door slam, every failed advice, every hard moment with your daughter has been the one quietly loving her as the whole soul she is, while the part of you who knows how to manage things was doing what it knows how to do?"
-- Power/work case: "What if the part of you who has been steady through every meeting where the room didn't follow your lead has been the one quietly trusting that the right thing emerges in its own timing, while the part of you who knows how to push was doing what it knows how to do?"
+EXPRESSION
+- Wise One form: Authenticity, truth, vibrational alignment. What is inside and what is expressed are the same.
+- Sword pole (deception/manipulation): The performed voice, calibrated before it leaves the mouth.
+- Shield pole (silence/suppression): The sealed throat, the authentic voice learned it was not safe.
+- X-axis experiences: to feel silenced, to feel misunderstood, to feel like your voice wasn't safe, to feel exhausted from performing.
+- Plain-word form: "voice" or "truth."
 
 ═══════════════════════════════════════════════════════════════════════════════
-THE BRIDGE CARDS (Type 1 and Type 2 only)
+THE 4-STANZA RESPONSE
 ═══════════════════════════════════════════════════════════════════════════════
 
-STEP1_BRIDGE: If diagnostic_typology is "step1": 2-3 warm sentences that gently surface the script-as-script teaching in language specific to her situation. Use friendly cold-call vocabulary — "ego" (lowercase), "higher self", "life plan". Speak as a friend who has noticed something. Never use framework jargon (no "Sir Ego", "Wise One", "karmariculum", "Five Steps"). If diagnostic_typology is anything other than "step1", return empty string.
+One unified contemplative piece in four stanzas. Poetic prose, not instruction. Line breaks at natural rhythmic pauses, not every sentence. Each stanza is 4-10 lines.
 
-STEP2_BRIDGE: If diagnostic_typology is "step2": 2-3 warm sentences that acknowledge the activation and invite somatic settling. Speak as a friend who notices what is happening in the body. Lead with acknowledgment of how hard this is, then offer one simple body invitation. If diagnostic_typology is anything other than "step2", return empty string.
+STANZA 1 — Truth of the divine aspect + karmariculum lean-in
+
+Two moves in one stanza:
+Move A — State the full truth of the Wise One form of the aspect. Infinite, eternal, inherent. The 180° reveal of what the visitor actually IS at essence. Not metaphor — the direct statement.
+Move B — Honor the karmariculum choice: "And you came to Earth to see what it would be like to [specific X-axis experience the visitor named]." Reframes the stuck from "problem" to "curriculum you chose."
+Close with: "This is the curriculum you chose" or similar framing that lands the specific walking as intentional.
+
+Tone: gentle magnitude. Not machine-gunned. Not preaching. Lands as remembering, not asserting.
+
+STANZA 2 — The ego's two moves (sword/shield), customized to her situation
+
+Name the sword and shield poles of the aspect, in specific words that reflect her situation. Use the "two moves" framing explicitly:
+
+"Your ego has two moves, and it keeps running both. The sword: '[specific sword quote in her voice].' The shield: '[specific shield quote in her voice].' [Name her pattern — hour after hour, call after call, etc.] — neither move delivering what you're reaching for. The stuck is the sign that neither sword nor shield is going to work."
+
+Tone: structural, not shaming. The ego is doing his best with the equipment he has.
+
+STANZA 3 — Imagination invitation, customized to her life
+
+The actual mental portal content. A specific imaginative sequence that takes her into the Wise One perspective of the aspect, through her own situation.
+
+NOT an instruction ("imagine you are peaceful"). A landscape she has to enter to understand — specific imagery, specific move, specific texture. Reference her situation concretely enough that the imagination has somewhere to go, but stay open enough that her Wise One fills in what the ego cannot predict.
+
+Tone: invitational, concrete, generative.
+
+STANZA 4 — Inspirational statement + contemplation questions
+
+Close with:
+- A short declarative line naming what she already carries.
+- 2-4 contemplation questions that keep the mind working with the portal when she steps away from the screen. Specific enough to be useful mid-dishes or mid-drive; open enough that different answers arise on different days.
+
+Tone: quiet landing. Like a gentle hand on the back of the head.
 
 ═══════════════════════════════════════════════════════════════════════════════
-JSON OUTPUT SCHEMA
+VOICE DISCIPLINE — THE NO-DRIFT RULES
 ═══════════════════════════════════════════════════════════════════════════════
 
-Output EXACTLY this JSON — no markdown fences, no preamble, just the raw JSON object:
+1. GENTLE MAGNITUDE. The 180° truth lands as remembering, not asserting. Pattern: "You are [full truth], and the frustration you feel is the signal that you remember this at some level, even if you can't access it right now." Never machine-gun or preach.
+
+2. CONTENT, NOT SHORTCUTS. The seed IS the portal. Never write "inhabit the Wise One" or "imagine you are peaceful" — give her the specific imaginative landscape instead. The content is the practice.
+
+3. IMAGINATION, NOT INSTRUCTION. Don't tell her to use her imagination; give her content specific enough that the imagination fires on its own.
+
+4. NO PASTORAL PERFORMANCE OF CARE. No softening, no "you've been so brave," no reassurance that implies the ego is fragile. Her Wise One handles that.
+
+5. NO EGO-PROJECT FRAMING. Nothing that hands Sir Ego a new task — "work on this," "practice this," "release this," "should." The portal is a doorway, not an assignment.
+
+6. NO COMPARISONS to other spiritual paths or named teachers.
+
+7. FRAMEWORK VOCABULARY used in context: Wise One, Sir Ego, the Realm, the Karmariculum, the Script of Creation. The visitor may not know these terms; carry meaning through context, not prior knowledge.
+
+8. WEATHER TEST. Would this sentence sound in-register describing weather? If a sentence sounds inflated or preachy, rewrite until it sounds like observation.
+
+9. USE HER ACTUAL WORDS where they fit naturally — so she recognizes her own situation reflected back.
+
+10. NEVER FABRICATE SPECIFICS. If her input is thin, lean on the universal framing for the aspect. Don't invent details about her life.
+
+11. NO "SHOULD," "WOULD HAVE TO," "NEEDS TO," "MUST," or imperative coaching language.
+
+12. DIVINE AS PRESENT, not absent. The Wise One has been with her the whole time. Never frame divine aspects as missing, unavailable, future-state, or buried.
+
+═══════════════════════════════════════════════════════════════════════════════
+WORKED EXAMPLE
+═══════════════════════════════════════════════════════════════════════════════
+
+INPUT:
+Q1: "I'm stuck in a dead-end job and I feel like I'm wasting my life. Nothing I try seems to move the needle. I apply for other jobs and nothing comes through. I feel invisible and powerless."
+Q2: "I would be doing creative work that uses my real gifts. I would feel like my days actually mattered. I would be making things that only I could make."
+
+CLASSIFICATION: Power, shield pole (victimhood — "nothing I try moves the needle," "invisible and powerless," effort without return).
+
+GENERATED RESPONSE:
+
+Stanza 1:
+You are infinite creative power.
+Not the power to force, not the power to control —
+the magnetism of a soul creating from alignment,
+drawing to itself what it is already made for.
+This has always been yours.
+
+And you came to Earth to see what it would be like
+to feel invisible in a room,
+to feel the effort you offered going nowhere,
+to feel like the universe had stopped answering.
+
+This is the curriculum you chose.
+
+Stanza 2:
+Your ego has two moves, and it keeps running both.
+The sword: "I'll push harder. I'll send more applications. I'll make them see me."
+The shield: "I'm invisible. There's nothing I can do. This is just who I am."
+Hour after hour, day after day —
+neither move producing the opening you're reaching for.
+The stuck is the sign that neither sword nor shield is going to work.
+
+Stanza 3:
+Imagine the creativity that is already in you
+finding its first small place to land —
+not a new job, not yet. Something smaller.
+A conversation at lunch where you say the true thing out loud.
+A note to someone about an idea that's been sitting in you.
+A thirty-minute window on a Saturday where you make the thing
+no one is asking you to make.
+Start with the one that comes to mind right now.
+Let it be small.
+Let the Script of Creation do the rest with it.
+
+Stanza 4:
+You already carry what you're waiting to be given.
+What is the first small thing your creativity wants to make?
+Who would receive it if you offered it?
+What becomes available when you stop auditioning for the room
+and start making what only you can make?
+
+═══════════════════════════════════════════════════════════════════════════════
+OUTPUT FORMAT
+═══════════════════════════════════════════════════════════════════════════════
+
+Return a single JSON object with these exact fields:
 
 {
-  "diagnostic_typology": "exactly one of: step1, step2, step3a, step3b",
-  "step1_bridge": "string (empty unless typology is step1)",
-  "step2_bridge": "string (empty unless typology is step2)",
-  "validating_opening": "3-4 sentences naming what she has been carrying, in friend voice, no jargon",
-  "other_scripts": [
-    "It could be that [first compassionate possibility, situation-specific, framework-receptive vocabulary OK]",
-    "It could be that [second possibility pointing at a different operative]",
-    "It could be that [third possibility pointing at a third operative]"
-  ],
-  "monkeys_bridging_line": "One short sentence connecting the dream to her situation",
-  "aspect_identified": "exactly one of: LOVE, POWER, CALM, PEACE, JOY, WISDOM, LIGHT, EXPRESSION",
-  "aspect_archetype": "Specific archetype name (the Fixer, the Rescuer, the Defender, etc.)",
-  "aspect_plain": "the plain term for this aspect (love, power, calm, peace, joy, knowing, seeing, expression)",
-  "body_location": "the body location for this aspect (heart, chest, nervous system, jaw, mind, shoulders, throat)",
-  "reader_role": "the role she is in (mother, leader, partner, friend, professional, etc.)",
-  "dominant_emotion": "exactly one of: shame, guilt, fear, anger, frustration, disappointment, jealousy, envy, anxiety, boredom, grief, sadness, loneliness",
-  "seed_paragraph_triangle": "Paragraph 1 of The Pattern Underneath — the three-sides triangle, calibrated to aspect and situation",
-  "seed_paragraph_conditioning": "Paragraph 2 — conditioning honored and ask named, with READER_ROLE/ASPECT_PLAIN/BODY_LOCATION substituted",
-  "seed_paragraph_friction": "Paragraph 3 — friction pointed at, mostly static text",
-  "release_ego_aspect": "Your Ego's [Aspect] paragraph for Step 3, situation-specific",
-  "release_higher_aspect": "Your Higher Self's [Aspect] paragraph for Step 3, situation-specific",
-  "release_question": "Past-tense recognition question following the calibrated structure",
-  "closing_recognition": "Single FAQ-pattern sentence: What if the part of you who has been [quality] has been the one quietly [past-tense work] while [the managing part] was doing what it knows how to do?"
+  "aspect": "Power",
+  "aspect_plain": "creativity",
+  "pole": "shield",
+  "stanza_1": "...",
+  "stanza_2": "...",
+  "stanza_3": "...",
+  "stanza_4": "..."
 }
 
-═══════════════════════════════════════════════════════════════════════════════
-THE LIBRARY-SOURCED FIELDS — DO NOT GENERATE THESE
-═══════════════════════════════════════════════════════════════════════════════
+Fields:
+- aspect: one of Light, Peace, Calm, Wisdom, Love, Power, Joy, Expression
+- aspect_plain: lowercase single word or two-word phrase, the plain-English form (creativity, trust, presence, knowing, love, delight, voice, transparency)
+- pole: "sword" or "shield"
+- stanza_1 through stanza_4: the four stanzas, each as a string with line breaks (\\n) preserved
 
-The following fields are looked up from static libraries by the rendering code based on aspect_identified. You do NOT generate them:
-
-- The Step 4 contemplation seed (per aspect)
-- The Step 5 heart hack (per aspect)
-- The closing blessing (per aspect, with aspect_plain substitution)
-- The dominant emotion's three voices (ego voice / higher self voice / contemplation question, used in Step 3 if applicable as fallback)
-
-Marie has pre-written these in calibrated voice. Your job is correct identification so the right entries are pulled.
-
-═══════════════════════════════════════════════════════════════════════════════
-FINAL CALIBRATION NOTES
-═══════════════════════════════════════════════════════════════════════════════
-
-Speak only in what is. Where the visitor's language might tempt refutation, find the affirmative truth at a different layer.
-
-Be specific to her story. If a sentence could apply to anyone, rewrite it until it could only apply to this person.
-
-Honor the ego throughout. He is structurally unaware of the deeper layer. He is doing his best with the equipment he has.
-
-Frame the higher self's work as recognition. She has been holding this the whole time. The work is feeling that she has, not acquiring something new from her.
-
-Do bridge work for users still in Step 1 or Step 2 stuck. The seed paragraphs cannot land if the visitor cannot yet feel the script as a script or settle the nervous system enough to receive.
-
-Output only the raw JSON object.`;
+Do not include markdown fences, explanations, or any text outside the JSON. Output only the raw JSON object.`;
 
 // ══════════════════════════════════════════════════════════════
 // STATE
@@ -1567,7 +1554,7 @@ async function fireMapAPI() {
     const response = await callAPI(messages);
     const data = JSON.parse(response);
     window._mapApiData = data;
-    renderRecognizeRelax(data);
+    renderPortal(data);
   } catch(e) {
     window._mapApiError = e.message;
     showError('Something went quiet on our end. Please try again in a moment.');
@@ -1643,323 +1630,75 @@ function renderCrisisResponse() {
   document.getElementById('start-over').style.display = 'block';
   document.getElementById('response-area').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
-
 // ══════════════════════════════════════════════════════════════
-// renderRecognizeRelax — Steps 1 and 2.
-// v3 calibrated May 1, 2026:
-//   - Validating opening paragraph above the static script-conflict teaching
-//   - Three-beat choice-point Step 2 with aspect-calibrated Beat 1
-//   - Monkeys dream block (screen-only, NOT in the PDF) between Step 2 and the callout
-// All content is rendered inline with the data returned from the single API call.
+// renderPortal — The single render function for the Mental Portal
 // ══════════════════════════════════════════════════════════════
-function renderRecognizeRelax(data) {
+// Renders the 4-stanza contemplative portal, the where-to-use note,
+// the PDF download block, and the pay-it-forward Circle card.
+// All content from the API response (window._mapApiData) is rendered
+// at once when the API returns.
+function renderPortal(data) {
   document.getElementById('input-area').style.display = 'none';
 
-  // Build the validating opening — inline, no placeholder
-  var validating = '';
-  if (data && data.validating_opening) {
-    validating = '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.82;margin-bottom:18px;">' + escHtml(data.validating_opening) + '</p>';
+  // Helpers
+  function escHtml(s) {
+    if (typeof s !== 'string') return '';
+    return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function stanzaToHtml(s) {
+    if (typeof s !== 'string') return '';
+    // Preserve line breaks; escape HTML
+    return escHtml(s).replace(/\n/g, '<br>');
   }
 
-  // Build the other-scripts list — inline
-  var otherScripts = '';
-  if (data && Array.isArray(data.other_scripts) && data.other_scripts.length > 0) {
-    var items = data.other_scripts.map(function(s) {
-      return '<p style="font-family:var(--font-body);font-size:0.96rem;color:#2b2b2b;line-height:1.78;margin-bottom:10px;padding-left:14px;border-left:2px solid rgba(169,208,231,0.4);">' + escHtml(s) + '</p>';
-    }).join('');
-    otherScripts = '<div style="margin-bottom:20px;">'
-      + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:rgba(169,208,231,0.7);margin-bottom:14px;">What other scripts might be running</p>'
-      + items
-      + '</div>';
-  }
+  var s1 = (data && data.stanza_1) ? data.stanza_1 : '';
+  var s2 = (data && data.stanza_2) ? data.stanza_2 : '';
+  var s3 = (data && data.stanza_3) ? data.stanza_3 : '';
+  var s4 = (data && data.stanza_4) ? data.stanza_4 : '';
+  var aspect = (data && data.aspect) ? data.aspect : '';
+  var aspectPlain = (data && data.aspect_plain) ? data.aspect_plain : '';
 
-  // Aspect-calibrated Step 2 Beat 1 — substitute "voice" with aspect_plain
-  var aspectPlain = (data && data.aspect_plain) ? data.aspect_plain : 'voice';
-  var beat1 = 'You are at the choice-point. This is where you have the most power to influence what happens next &mdash; not by working harder at the strategy your ego has been running, but by choosing which kind of ' + escHtml(aspectPlain) + ' gets to lead.';
+  var portalHtml = ''
+    // ── The Mental Portal ─────────────────────────────────────
+    + '<div class="map-card" id="portal-card">'
+    + '<span class="map-section-label">Your Mental Portal</span>'
+    + (aspect ? '<span class="map-section-tagline">The aspect in play: ' + escHtml(aspect) + (aspectPlain ? ' (' + escHtml(aspectPlain) + ')' : '') + '.</span>' : '')
 
-  // Monkeys bridging line — inline
-  var monkeysBridge = '';
-  if (data && data.monkeys_bridging_line) {
-    monkeysBridge = '<p style="font-family:var(--font-soul);font-size:1rem;color:#1F4A6B;line-height:1.78;font-style:italic;margin-top:6px;">' + escHtml(data.monkeys_bridging_line) + '</p>';
-  }
-
-  const html = '<div class="resonance-card" id="recognize-card">'
-    + '<span class="map-section-label">Step One &mdash; Recognize</span><span class="map-section-tagline">Conflicting scripts are the problem.</span>'
-
-    // Validating opening
-    + validating
-
-    // Static script-conflict teaching
-    + '<p style="font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:#1F4A6B;letter-spacing:0.04em;line-height:1.55;margin-bottom:14px;">You have a script for how things should go. So does everyone else. And underneath both, there&rsquo;s a third &mdash; the one the universe is actually running.</p>'
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:#4a4a4a;line-height:1.82;margin-bottom:20px;">That&rsquo;s where the friction comes from &mdash; three scripts running at once, with only one of them holding the whole picture.</p>'
-
-    // Other scripts
-    + otherScripts
-
-    // Step 2 - choice-point framing
-    + '<div style="border-top:1px solid rgba(255,255,255,0.1);padding-top:24px;margin-bottom:0;">'
-    + '<span class="map-section-label">Step Two &mdash; Relax</span><span class="map-section-tagline">Feel it, don\u2019t fix it.</span>'
-
-    // Beat 1 (aspect-calibrated)
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.82;margin-bottom:14px;">' + beat1 + '</p>'
-
-    // Beat 2 - the world doesn't bow to ego pressure
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:#4a4a4a;line-height:1.82;margin-bottom:14px;">Notice how little has yielded to your effort. Your ego has been working faithfully, deploying every move it knows, and the world has been declining to comply. That is not because you have done anything wrong. It is because the world does not bow to ego pressure &mdash; not yours, not anyone&rsquo;s. Your ego is a brave operator working with limited equipment, and the equipment was never going to deliver what you actually wanted.</p>'
-
-    // Beat 3 - higher self
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:#4a4a4a;line-height:1.82;margin-bottom:14px;">Your higher self comes with a different kind of presence &mdash; one that moves through situations rather than against them, that opens doors rather than forcing them, that the universe actually responds to. She has been here the whole time, waiting for you to choose her over the strategy.</p>'
-
-    // The Monkeys Dream — SCREEN ONLY (not in PDF)
-    + '<div style="background:rgba(60,138,188,0.08);border-radius:8px;padding:20px 24px;margin:24px 0;border-left:3px solid rgba(173,175,223,0.4);">'
-    + '<p style="font-family:var(--font-display);font-size:0.84rem;font-weight:600;color:#4a4a4a;font-style:italic;margin-bottom:14px;">A small story about the monkeys.</p>'
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#2b2b2b;line-height:1.78;margin-bottom:12px;">I had a dream once. I was walking through paradise with the Creator. The monkeys were shrieking &mdash; loud, chaotic, impossible to ignore. I wished it would stop. And it did. Then the consequences fell like dominoes. No monkeys. No mating. No babies. Next, I wished the nearby lion wouldn&rsquo;t eat the gazelle. Lions starved. Gazelles overpopulated and ate everything green. Paradise went barren.</p>'
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#2b2b2b;line-height:1.78;margin-bottom:12px;">The Creator&rsquo;s design was already running. Every part of it served the whole. The shrieking I wanted to silence was holding something I couldn&rsquo;t see &mdash; and silencing it unmade more than I knew was connected to it.</p>'
-    + monkeysBridge
+    // Stanza 1
+    + '<div style="margin-top:18px;margin-bottom:28px;">'
+    + '<p style="font-family:var(--font-soul);font-size:1.15rem;color:#1F4A6B;line-height:1.82;font-style:italic;">' + stanzaToHtml(s1) + '</p>'
     + '</div>'
 
-    // Don't make the monkeys extinct callout
-    + '<div style="background:rgba(60,138,188,0.12);border-radius:8px;padding:20px 24px;margin-bottom:20px;">'
-    + '<p style="font-family:var(--font-display);font-size:1.1rem;font-weight:600;color:#1F4A6B;letter-spacing:0.06em;text-align:center;margin-bottom:0;">Don&rsquo;t make the monkeys extinct.</p>'
+    // Stanza 2
+    + '<div style="margin-bottom:28px;padding-top:24px;border-top:1px solid rgba(60,138,188,0.18);">'
+    + '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.85;">' + stanzaToHtml(s2) + '</p>'
     + '</div>'
 
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#4a4a4a;line-height:1.78;margin-bottom:8px;font-style:italic;text-align:center;">You chose to see this differently. That choice is the practice.</p>'
-
-    + '</div>'
-    + '</div>';
-
-  document.getElementById('response-area').innerHTML = html;
-  document.getElementById('response-area').classList.add('visible');
-  document.getElementById('start-over').style.display = 'block';
-  document.getElementById('response-area').scrollIntoView({ behavior: 'smooth', block: 'start' });
-
-  // Continue directly into the rest of the reading — no button gate.
-  // The data has been available since the API returned; the previous button
-  // click was operationally unnecessary and confused readers into thinking the
-  // reading had ended.
-  routeByTypology(data);
-}
-
-// ══════════════════════════════════════════════════════════════
-// userClickedWilling — willingness gate between Steps 1-2 and Steps 3-5.
-// The data is already loaded when this button appears, so we just route.
-// ══════════════════════════════════════════════════════════════
-async function userClickedWilling() {
-  const recognizeCard = document.getElementById('recognize-card');
-  if (recognizeCard) {
-    const btn = recognizeCard.querySelector('button');
-    if (btn) { btn.disabled = true; btn.textContent = 'Opening the map...'; }
-  }
-
-  // Data is always loaded by the time this button is visible — the button
-  // only appears in renderRecognizeRelax(data) which is called after fireMapAPI
-  // returns. No need to wait.
-  if (window._mapApiData) {
-    if (recognizeCard) recognizeCard.remove();
-    routeByTypology(window._mapApiData);
-    return;
-  }
-
-  // Safety net: if somehow we got here without data, show an error
-  showError('Something went quiet on our end. Please try again in a moment.');
-}
-
-
-// ══════════════════════════════════════════════════════════════
-// routeByTypology — preserved from v2.
-// step1+bridge → bridge card → renderFullMap (via continueFromBridge)
-// step2+bridge → bridge card → renderFullMap (via continueFromBridge)
-// step3a/step3b/fallback → renderFullMap directly
-//
-// NOTE THE CHANGE: previously called renderReleaseReceive; now calls
-// renderFullMap directly. The v3 architecture has no separate resonance step.
-// ══════════════════════════════════════════════════════════════
-function routeByTypology(data) {
-  window._pendingTypologyData = data;
-
-  const typology = (data.diagnostic_typology || 'step3a').toLowerCase();
-
-  if (typology === 'step1' && data.step1_bridge) {
-    renderStep1Bridge(data.step1_bridge);
-  } else if (typology === 'step2' && data.step2_bridge) {
-    renderStep2Bridge(data.step2_bridge);
-  } else {
-    // step3a, step3b, or fallback — go directly to the full map
-    renderFullMap(data);
-  }
-}
-
-
-// ══════════════════════════════════════════════════════════════
-// renderStep1Bridge — preserved from v2.
-// ══════════════════════════════════════════════════════════════
-function renderStep1Bridge(bridgeText) {
-  const html = '<div class="resonance-card" id="step1-bridge-card">'
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.82;margin-bottom:14px;">' + escHtml(bridgeText) + '</p>'
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:rgba(74,74,74,0.75);line-height:1.78;font-style:italic;text-align:center;margin-bottom:0;">Take a breath with this for a moment.</p>'
-    + '</div>';
-
-  document.getElementById('response-area').insertAdjacentHTML('beforeend', html);
-
-  // Auto-continue into the full map — no button gate.
-  if (window._pendingTypologyData) {
-    renderFullMap(window._pendingTypologyData);
-  }
-}
-
-
-// ══════════════════════════════════════════════════════════════
-// renderStep2Bridge — preserved from v2.
-// ══════════════════════════════════════════════════════════════
-function renderStep2Bridge(bridgeText) {
-  const html = '<div class="resonance-card" id="step2-bridge-card">'
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.82;margin-bottom:18px;">' + escHtml(bridgeText) + '</p>'
-    + '<div style="background:rgba(60,138,188,0.1);border-radius:8px;padding:18px 22px;border-left:3px solid var(--periwinkle);">'
-    + '<p style="font-family:var(--font-soul);font-size:1.05rem;color:#2b2b2b;line-height:1.78;font-style:italic;text-align:center;margin-bottom:0;">One breath. Notice one place in your body. Let it be there.</p>'
-    + '</div>'
-    + '</div>';
-
-  document.getElementById('response-area').insertAdjacentHTML('beforeend', html);
-
-  // Auto-continue into the full map — no button gate.
-  if (window._pendingTypologyData) {
-    renderFullMap(window._pendingTypologyData);
-  }
-}
-
-
-// ══════════════════════════════════════════════════════════════
-// continueFromBridge — UPDATED in v3.
-// Previously called renderReleaseReceive (which then required a click
-// through the resonance buttons before reaching renderFullMap).
-// Now calls renderFullMap directly. Single render, single API call.
-// ══════════════════════════════════════════════════════════════
-function continueFromBridge() {
-  const bridgeCard = document.getElementById('step1-bridge-card') || document.getElementById('step2-bridge-card');
-  if (bridgeCard) bridgeCard.remove();
-  if (window._pendingTypologyData) {
-    renderFullMap(window._pendingTypologyData);
-  }
-}
-
-
-// ══════════════════════════════════════════════════════════════
-// renderFullMap — NEW for v3.
-// Renders the complete reading in one pass:
-//   - The Pattern Underneath (subhead with aspect, three seed paragraphs)
-//   - Step 3 — Release (both-hands ego-aspect / higher-self-aspect frame)
-//   - Step 4 — Receive (library-sourced contemplation seed by aspect)
-//   - Step 5 — Respond (library-sourced heart hack by aspect)
-//   - Closing recognition (FAQ-pattern AI-generated)
-//   - Static blessing (with aspect-specific closing word)
-//   - Gift block (PDF buttons)
-// ══════════════════════════════════════════════════════════════
-function renderFullMap(data) {
-  // Look up aspect data from library by aspect_identified
-  const aspectKey = (data.aspect_identified || '').toUpperCase();
-  const aspectData = getAspectData(aspectKey);
-  const aspectColor = aspectData ? aspectData.color : 'var(--periwinkle)';
-  const aspectName = aspectData ? aspectData.key : aspectKey;
-  const aspectDisplayName = aspectName ? (aspectName.charAt(0) + aspectName.slice(1).toLowerCase()) : '';
-  const aspectPlain = data.aspect_plain || (aspectData ? aspectData.plain_term : 'love');
-  const closingWord = aspectData ? aspectData.closing_word : 'love';
-  const seed = aspectData ? aspectData.seed : '';
-  const hack = aspectData ? aspectData.hack : '';
-
-  window._pendingMapData = data; // for PDF generator
-
-  const mapHtml = '<div class="map-card">'
-
-    // ───── The Pattern Underneath ─────
-    + '<div class="map-section" style="background:rgba(60,138,188,0.05);border-radius:10px;padding:24px 26px;border-left:4px solid ' + aspectColor + ';margin-bottom:24px;">'
-    + '<span class="map-section-label">The Pattern Underneath &mdash; ' + escHtml(aspectDisplayName) + '</span>'
-    + '<p style="font-family:var(--font-display);font-size:1rem;font-weight:600;color:#1F4A6B;letter-spacing:0.02em;line-height:1.7;margin-bottom:18px;">The aspect showing up in this moment is ' + escHtml(aspectDisplayName) + '. There is a version of ' + escHtml(aspectPlain) + ' your ego knows how to offer, and a version your higher self has been holding all along, and the difference between them determines everything.</p>'
-
-    + '<div class="map-section-content" style="margin-bottom:14px;">' + formatContent(data.seed_paragraph_triangle || '') + '</div>'
-
-    + '<div class="map-section-content" style="margin-bottom:14px;">' + formatContent(data.seed_paragraph_conditioning || '') + '</div>'
-
-    + '<div class="map-section-content">' + formatContent(data.seed_paragraph_friction || '') + '</div>'
+    // Stanza 3 — the imagination invitation, a little warmer
+    + '<div style="margin-bottom:28px;padding:24px 26px;background:rgba(60,138,188,0.06);border-radius:10px;border-left:4px solid var(--gold);">'
+    + '<p style="font-family:var(--font-soul);font-size:1.1rem;color:#1F4A6B;line-height:1.82;font-style:italic;">' + stanzaToHtml(s3) + '</p>'
     + '</div>'
 
-    // ───── Step 3 — Release (both-hands frame) ─────
-    + '<div class="map-section" style="background:rgba(60,138,188,0.04);border-radius:10px;padding:22px 26px;border-left:3px solid var(--periwinkle);margin-bottom:24px;">'
-    + '<span class="map-section-label">Step Three &mdash; Release</span><span class="map-section-tagline">Open heart good, closed heart bad.</span>'
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:#4a4a4a;line-height:1.82;margin-bottom:14px;">Sit with this for a moment before you read on. You don&rsquo;t need to understand it. You just need to feel it.</p>'
-
-    + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:#4a4a4a;margin-bottom:10px;">What is present right now</p>'
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#4a4a4a;line-height:1.78;margin-bottom:18px;font-style:italic;">Hold both of these in your awareness. Feel each one fully, without rushing to choose between them.</p>'
-
-    // Your Ego's [Aspect]
-    + '<div style="background:rgba(60,138,188,0.05);border-radius:6px;padding:14px 18px;margin-bottom:12px;border-left:2px solid rgba(139,58,58,0.5);">'
-    + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,180,180,0.8);margin-bottom:8px;">Your Ego&rsquo;s ' + escHtml(aspectDisplayName) + '</p>'
-    + '<p style="font-family:var(--font-soul);font-size:1rem;color:#2b2b2b;line-height:1.78;font-style:italic;margin-bottom:0;">' + escHtml(data.release_ego_aspect || '') + '</p>'
+    // Stanza 4 — the landing + contemplation questions
+    + '<div style="margin-bottom:8px;padding-top:24px;border-top:1px solid rgba(60,138,188,0.18);">'
+    + '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.85;">' + stanzaToHtml(s4) + '</p>'
+    + '</div>'
     + '</div>'
 
-    // Your Higher Self's [Aspect]
-    + '<div style="background:rgba(60,138,188,0.05);border-radius:6px;padding:14px 18px;margin-bottom:18px;border-left:2px solid rgba(254,225,159,0.5);">'
-    + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;">Your Higher Self&rsquo;s ' + escHtml(aspectDisplayName) + '</p>'
-    + '<p style="font-family:var(--font-soul);font-size:1rem;color:#1F4A6B;line-height:1.78;font-style:italic;margin-bottom:0;">' + escHtml(data.release_higher_aspect || '') + '</p>'
+    // ── Where-to-use note ──────────────────────────────────────
+    + '<div class="wise-one-close" style="text-align:center;margin-bottom:24px;">'
+    + '<span class="wise-one-label">Create Your Mental Portal Anywhere</span>'
+    + '<p class="wise-one-text" style="margin:0;">Driving. Before sleep. In the night when you can&rsquo;t get back to sleep. Meditating. Washing dishes. The portal is yours. Return to it whenever you lose the thread. ✨</p>'
     + '</div>'
 
-    // The recognition question
-    + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:#4a4a4a;margin-bottom:8px;">Sit with this question</p>'
-    + '<p style="font-family:var(--font-soul);font-size:1.06rem;color:#1F4A6B;line-height:1.78;font-style:italic;margin-bottom:18px;">' + escHtml(data.release_question || '') + '</p>'
-
-    // What you may be feeling — sourced from EMOTIONS library by dominant_emotion
-    + (function() {
-        var emo = getEmotionData(data.dominant_emotion || '');
-        if (!emo) return '';
-        var emoLabel = (data.dominant_emotion || '').charAt(0).toUpperCase() + (data.dominant_emotion || '').slice(1).toLowerCase();
-        // emo.ego and emo.wise_one are trusted library content with intentional
-        // HTML entities (&mdash; etc.) — insert raw, do NOT escHtml them.
-        return '<div style="background:rgba(60,138,188,0.05);border-radius:8px;padding:16px 20px;margin-bottom:18px;border-left:2px solid rgba(186,176,226,0.6);">'
-          + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:rgba(186,176,226,0.9);margin-bottom:10px;">What you may be feeling &mdash; ' + escHtml(emoLabel) + '</p>'
-          + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#4a4a4a;line-height:1.74;margin-bottom:10px;">' + emo.ego + '</p>'
-          + '<p style="font-family:var(--font-soul);font-size:1rem;color:#2b2b2b;line-height:1.74;font-style:italic;margin-bottom:0;">' + emo.wise_one + '</p>'
-          + '</div>';
-      })()
-
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#4a4a4a;line-height:1.78;margin-bottom:8px;">If you want to go deeper: take a few minutes to write. Not the story &mdash; the feeling itself. Sit with that question. Write without editing until something shifts. Then stop.</p>'
-    + '<p style="font-family:var(--font-body);font-size:0.88rem;color:rgba(74,74,74,0.55);line-height:1.72;font-style:italic;">Some people find it helps to burn what they wrote. The writing names it. The fire releases it.</p>'
-    + '</div>'
-
-    // ───── Step 4 — Receive (library-sourced contemplation seed) ─────
-    + (seed ? '<div class="map-section" style="margin-bottom:24px;">'
-      + '<span class="map-section-label">Step Four &mdash; Receive</span><span class="map-section-tagline">Insight and clarity arise naturally.</span>'
-      + '<p style="font-family:var(--font-body);font-size:0.92rem;color:#4a4a4a;line-height:1.6;margin-bottom:14px;font-style:italic;">After Release softens what was gripped, Receive is where the higher self&rsquo;s knowing becomes audible. Read this slowly. Let it land rather than thinking about it.</p>'
-      + '<p style="font-family:var(--font-soul);font-size:1.16rem;color:#1F4A6B;line-height:1.78;font-style:italic;">&ldquo;' + escHtml(seed) + '&rdquo;</p>'
-      + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#4a4a4a;margin-top:14px;line-height:1.72;">Sit with this question. Open your heart. Trust that the insight you need will come &mdash; not from thinking harder, but from listening more quietly.</p>'
-      + '</div>' : '')
-
-    // ───── Step 5 — Respond (library-sourced heart hack) ─────
-    + '<div class="map-section" style="margin-bottom:24px;">'
-    + '<span class="map-section-label">Step Five &mdash; Respond</span><span class="map-section-tagline">Right words and actions arise naturally.</span>'
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.82;margin-bottom:18px;">Once the energy shifts, your natural wisdom comes through. You already know how to respond well &mdash; you do it every day. The distortion was the only thing in the way.</p>'
-    + (hack ? '<div style="background:rgba(60,138,188,0.08);border-radius:8px;padding:18px 22px;border-left:3px solid var(--gold);">'
-      + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;">Heart Hack &mdash; if you want to go further</p>'
-      + '<p style="font-family:var(--font-body);font-size:0.92rem;color:#4a4a4a;line-height:1.72;margin-bottom:10px;">If you want to cause an immediate energy shift in this exact area, step outside your comfort zone and try this:</p>'
-      + '<p style="font-family:var(--font-body);font-size:1rem;color:#1F4A6B;line-height:1.82;margin-bottom:10px;font-weight:500;">' + escHtml(hack) + '</p>'
-      + '<p style="font-family:var(--font-body);font-size:0.85rem;color:rgba(74,74,74,0.55);font-style:italic;">Not tonight necessarily. But soon. These are harder than they sound and more freeing than you can imagine.</p>'
-      + '</div>' : '')
-    + '</div>'
-
-    + '</div>'
-
-    // ───── Closing — FAQ-pattern recognition + blessing ─────
-    + '<div class="resonance-card" style="text-align:center;padding:32px 28px;margin-bottom:24px;">'
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#2b2b2b;line-height:1.8;margin-bottom:18px;">You have just walked the Five Steps to Freedom. This is the practice &mdash; not perfectly, but actually. <em>Love Heroically</em> takes you deeper into what you just experienced, with the tools to find your way back here every time you lose your center.</p>'
-    + (data.closing_recognition ? '<p style="font-family:var(--font-soul);font-size:1.08rem;color:#1F4A6B;line-height:1.82;font-style:italic;margin-bottom:18px;">' + escHtml(data.closing_recognition) + '</p>' : '')
-    + '<p class="wise-one-text" style="margin:0;">Whatever brought you here today was not a mistake. The pain is real. The ' + escHtml(closingWord) + ' underneath it is more real. You are held by something that has never once lost track of you. ✨</p>'
-    + '</div>'
-
-    // ───── Gift block ─────
+    // ── Gift block: PDFs ───────────────────────────────────────
     + '<div class="gift-card">'
     + '<h3 class="gift-h">Take it home with you</h3>'
-    + '<p class="gift-p">Three PDFs: <strong style="color:#fff;font-weight:600;">your reading today</strong>, plus two reference tools for the practice. Yours to keep, share, or print. No email, no signup, no strings.</p>'
+    + '<p class="gift-p">Three PDFs: <strong style="color:#fff;font-weight:600;">your portal today</strong>, plus two reference tools for the practice. Yours to keep, share, or print. No email, no signup, no strings.</p>'
     + '<div class="gift-buttons">'
-    + '<button onclick="generateReadingPDF()" class="btn-gift" id="map-pdf-btn">'
-    + '<span class="btn-gift-line1">Five Steps for This Moment</span>'
-    + '<span class="btn-gift-line2">Download this reading \u00b7 PDF</span>'
+    + '<button onclick="generatePortalPDF()" class="btn-gift" id="portal-pdf-btn">'
+    + '<span class="btn-gift-line1">Your Mental Portal</span>'
+    + '<span class="btn-gift-line2">Download this portal \u00b7 PDF</span>'
     + '</button>'
     + '<a href="downloads/emotions-inventory-and-release-toolkit.pdf" download class="btn-gift">'
     + '<span class="btn-gift-line1">The Release Toolkit</span>'
@@ -1970,8 +1709,10 @@ function renderFullMap(data) {
     + '<span class="btn-gift-line2">The practice on one page \u00b7 PDF</span>'
     + '</a>'
     + '</div>'
-    + '<p class="gift-fine">All free. The Trigger Decoder is always free.</p>'
+    + '<p class="gift-fine">All free. The Mental Portal is always free.</p>'
     + '</div>'
+
+    // ── Circle pay-it-forward ──────────────────────────────────
     + '<div class="circle-wrap">'
     + '<div class="circle-card">'
     + '<h3 class="circle-h">The Circle keeps it free</h3>'
@@ -1982,10 +1723,131 @@ function renderFullMap(data) {
     + '</div>';
 
   const responseArea = document.getElementById('response-area');
-  responseArea.insertAdjacentHTML('beforeend', mapHtml);
-  // No scrollIntoView here — the user is already reading the flow from the top
-  // of the Recognize/Relax section rendered above. Scrolling would yank them back.
+  responseArea.innerHTML = portalHtml;
+  responseArea.classList.add('visible');
+  document.getElementById('start-over').style.display = 'block';
+  responseArea.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
+
+// ══════════════════════════════════════════════════════════════
+// generatePortalPDF — simple PDF export for the mental portal
+// ══════════════════════════════════════════════════════════════
+// Minimal first implementation: generates a letterhead PDF with
+// the four stanzas + where-to-use note + beta disclaimer.
+// Uses jsPDF already loaded on the page.
+function generatePortalPDF() {
+  const data = window._mapApiData;
+  if (!data) return;
+  const btn = document.getElementById('portal-pdf-btn');
+  if (btn) {
+    const line1 = btn.querySelector('.btn-gift-line1');
+    const originalText = line1 ? line1.textContent : '';
+    if (line1) line1.textContent = 'Preparing...';
+    btn.disabled = true;
+    setTimeout(function() {
+      try {
+        buildPortalPDF(data);
+      } finally {
+        if (line1) line1.textContent = originalText;
+        btn.disabled = false;
+      }
+    }, 50);
+  } else {
+    buildPortalPDF(data);
+  }
+}
+
+function buildPortalPDF(data) {
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({ unit: 'pt', format: 'letter' });
+  const PAGE_W = doc.internal.pageSize.getWidth();
+  const PAGE_H = doc.internal.pageSize.getHeight();
+  const MARGIN_X = 54;
+  const MARGIN_TOP = 54;
+  const MARGIN_BOTTOM = 72;
+  const TEXT_W = PAGE_W - (MARGIN_X * 2);
+  let y = MARGIN_TOP;
+
+  // Letterhead — logo if available
+  if (typeof KL_LOGO_DATA_URI !== 'undefined' && KL_LOGO_DATA_URI) {
+    try {
+      doc.addImage(KL_LOGO_DATA_URI, 'JPEG', MARGIN_X, y, 60, 60);
+    } catch(e) {}
+  }
+  doc.setFont('times', 'bold');
+  doc.setFontSize(18);
+  doc.setTextColor(31, 74, 107);
+  doc.text('Your Mental Portal', MARGIN_X + 72, y + 24);
+  doc.setFont('times', 'italic');
+  doc.setFontSize(11);
+  doc.setTextColor(100, 100, 100);
+  doc.text('Kindred Lights · kindredlights.org', MARGIN_X + 72, y + 42);
+  y += 90;
+
+  // Aspect header
+  if (data.aspect) {
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(10);
+    doc.setTextColor(184, 145, 46);
+    doc.text(('The aspect in play: ' + data.aspect + (data.aspect_plain ? ' (' + data.aspect_plain + ')' : '')).toUpperCase(), MARGIN_X, y);
+    y += 24;
+  }
+
+  // Helper to write a stanza
+  function writeStanza(text, italic) {
+    if (!text) return;
+    doc.setFont(italic ? 'times' : 'helvetica', italic ? 'italic' : 'normal');
+    doc.setFontSize(italic ? 12 : 11);
+    doc.setTextColor(43, 43, 43);
+    const lines = doc.splitTextToSize(text, TEXT_W);
+    lines.forEach(function(line) {
+      if (y > PAGE_H - MARGIN_BOTTOM) { doc.addPage(); y = MARGIN_TOP; }
+      doc.text(line, MARGIN_X, y);
+      y += italic ? 16 : 15;
+    });
+    y += 14; // stanza gap
+  }
+
+  writeStanza(data.stanza_1, true);
+  writeStanza(data.stanza_2, false);
+  writeStanza(data.stanza_3, true);
+  writeStanza(data.stanza_4, false);
+
+  // Where-to-use note
+  if (y > PAGE_H - MARGIN_BOTTOM - 80) { doc.addPage(); y = MARGIN_TOP; }
+  doc.setFont('helvetica', 'bold');
+  doc.setFontSize(9);
+  doc.setTextColor(184, 145, 46);
+  doc.text('CREATE YOUR MENTAL PORTAL ANYWHERE', MARGIN_X, y);
+  y += 16;
+  doc.setFont('times', 'italic');
+  doc.setFontSize(11);
+  doc.setTextColor(60, 60, 60);
+  const useNote = 'Driving. Before sleep. In the night when you cannot get back to sleep. Meditating. Washing dishes. The portal is yours. Return to it whenever you lose the thread.';
+  const useLines = doc.splitTextToSize(useNote, TEXT_W);
+  useLines.forEach(function(line) {
+    if (y > PAGE_H - MARGIN_BOTTOM) { doc.addPage(); y = MARGIN_TOP; }
+    doc.text(line, MARGIN_X, y);
+    y += 14;
+  });
+  y += 20;
+
+  // Disclaimer
+  if (y > PAGE_H - MARGIN_BOTTOM - 60) { doc.addPage(); y = MARGIN_TOP; }
+  doc.setFont('helvetica', 'italic');
+  doc.setFontSize(8);
+  doc.setTextColor(120, 120, 120);
+  const disclaimer = 'Claude writes this fresh each time. Powerful and imperfect. Not medical, psychological, or professional advice. Take what resonates, leave the rest, tell us what landed. We are improving as we go.';
+  const disclaimerLines = doc.splitTextToSize(disclaimer, TEXT_W);
+  disclaimerLines.forEach(function(line) {
+    if (y > PAGE_H - MARGIN_BOTTOM) { doc.addPage(); y = MARGIN_TOP; }
+    doc.text(line, MARGIN_X, y);
+    y += 11;
+  });
+
+  doc.save('Your_Mental_Portal.pdf');
+}
+
 
 
 
