@@ -59,7 +59,7 @@
     .dropdown-label:first-child { border-top: none; margin-top: 0; }
     .dropdown-link { display: block; font-family: var(--font-nav); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(247,243,238,0.75); padding: 14px 20px; border-bottom: 1px solid rgba(255,255,255,0.06); transition: color 0.2s, background 0.2s; }
     .dropdown-link:last-child { border-bottom: none; }
-    .dropdown-link:hover { color: #C9A84C; background: rgba(255,255,255,0.04); }
+    .dropdown-link:hover { color: #C9A84C; background: rgba(60,138,188,0.04); }
     /* MOBILE NAV */
     .mobile-nav { display: none; position: fixed; top: 0; left: 0; right: 0; height: 58px; background: #E1E8F5; border-bottom: 1px solid rgba(201,168,76,0.25); z-index: 900; align-items: center; padding: 0 20px; justify-content: space-between; }
     .mobile-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
@@ -290,7 +290,7 @@
     /* Gift block — two PDF buttons, no email capture */
     .gift-card { background: var(--midnight); border-radius: 10px; border: 1px solid rgba(201,168,76,0.3); padding: 36px 36px; margin-top: 8px; text-align: center; box-shadow: 0 6px 32px rgba(28,29,64,0.18); }
     .gift-h { font-family: var(--font-display); font-size: 1.15rem; font-weight: 400; color: #fff; letter-spacing: 0.04em; margin-bottom: 10px; }
-    .gift-p { font-family: var(--font-body); font-size: 0.96rem; color: rgba(255,255,255,0.6); line-height: 1.65; margin-bottom: 26px; }
+    .gift-p { font-family: var(--font-body); font-size: 0.96rem; color: rgba(255,255,255,0.75); line-height: 1.65; margin-bottom: 26px; }
     .gift-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 18px; }
     .btn-gift { display: inline-flex; flex-direction: column; align-items: center; gap: 4px; font-family: var(--font-nav); padding: 16px 26px; background: var(--gold); color: var(--midnight); border: none; border-radius: 4px; cursor: pointer; transition: background 0.2s, transform 0.15s; min-width: 230px; text-decoration: none; }
     .btn-gift:hover { background: var(--gold-light); transform: translateY(-2px); }
@@ -354,7 +354,7 @@
     }
     .circle-fine { font-family: var(--font-body); font-size: 0.82rem; font-style: italic; color: #5a5c80; margin: 16px 0 0; }
     .save-form { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
-    .save-input { flex: 1; min-width: 200px; max-width: 280px; padding: 13px 16px; font-family: var(--font-body); font-size: 1rem; border: 1px solid rgba(255,255,255,0.15); background: rgba(255,255,255,0.07); color: #fff; border-radius: 4px; outline: none; transition: border-color 0.2s; }
+    .save-input { flex: 1; min-width: 200px; max-width: 280px; padding: 13px 16px; font-family: var(--font-body); font-size: 1rem; border: 1px solid rgba(255,255,255,0.15); background: rgba(60,138,188,0.07); color: #1F4A6B; border-radius: 4px; outline: none; transition: border-color 0.2s; }
     .save-input:focus { border-color: var(--gold); }
     .save-input::placeholder { color: rgba(255,255,255,0.3); }
     .btn-save { font-family: var(--font-nav); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 13px 24px; background: var(--gold); color: var(--midnight); border: none; border-radius: 4px; cursor: pointer; transition: background 0.2s; }
@@ -376,8 +376,8 @@
     .save-form .save-input,
     .save-form input.formkit-input,
     .save-form input[type="email"] { 
-      background: rgba(255,255,255,0.07) !important;
-      color: #fff !important;
+      background: rgba(60,138,188,0.07) !important;
+      color: #1F4A6B !important;
       border: 1px solid rgba(255,255,255,0.15) !important;
       border-radius: 4px !important;
       padding: 13px 16px !important;
@@ -409,8 +409,8 @@
     .save-form button.formkit-submit > span { display: block; padding: 13px 24px !important; color: var(--midnight) !important; background: transparent !important; }
     .save-form button.formkit-submit:hover > span { background: transparent !important; }
     /* SUCCESS / ERROR alerts — match dark aesthetic */
-    .save-form .formkit-alert { color: #fff !important; background: rgba(255,255,255,0.05) !important; border: 1px solid rgba(201,168,76,0.3) !important; margin: 12px 0 0 !important; padding: 12px 16px !important; font-size: 0.95rem !important; font-family: var(--font-body) !important; border-radius: 4px !important; }
-    .save-form .formkit-alert-success { background: rgba(201,168,76,0.12) !important; border-color: rgba(201,168,76,0.4) !important; color: #fff !important; }
+    .save-form .formkit-alert { color: #1F4A6B !important; background: rgba(60,138,188,0.05) !important; border: 1px solid rgba(201,168,76,0.3) !important; margin: 12px 0 0 !important; padding: 12px 16px !important; font-size: 0.95rem !important; font-family: var(--font-body) !important; border-radius: 4px !important; }
+    .save-form .formkit-alert-success { background: rgba(201,168,76,0.12) !important; border-color: rgba(201,168,76,0.4) !important; color: #1F4A6B !important; }
     .save-form .formkit-alert-error { background: rgba(220,80,80,0.12) !important; border-color: rgba(220,80,80,0.4) !important; }
     .save-form .formkit-spinner > div { background-color: var(--midnight) !important; }
     /* Hide the upsell card that Kit injects after success — "Want to grow your own audience?" */
@@ -421,9 +421,23 @@
 
 
     /* Start over */
-    .start-over { text-align: center; margin-top: 16px; }
-    .btn-start-over { font-family: var(--font-nav); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; background: none; border: none; color: var(--text-mid); cursor: pointer; padding: 8px 16px; transition: color 0.2s; text-decoration: underline; text-underline-offset: 3px; }
-    .btn-start-over:hover { color: var(--midnight); }
+    .start-over { text-align: center; margin-top: 24px; margin-bottom: 32px; }
+    .btn-start-over {
+      font-family: var(--font-nav);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      background: #ffffff;
+      border: 1.5px solid rgba(60, 138, 188, 0.5);
+      color: var(--midnight);
+      cursor: pointer;
+      padding: 14px 32px;
+      border-radius: 8px;
+      transition: all 0.2s;
+      box-shadow: 0 4px 16px rgba(28,29,64,0.08);
+    }
+    .btn-start-over:hover { border-color: var(--midnight); background: rgba(60,138,188,0.08); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(28,29,64,0.12); }
 
     /* Below fold */
     .below-fold { background: #A9D0E7; padding: 72px 32px; }
@@ -431,7 +445,7 @@
     .below-h { font-family: var(--font-display); font-size: clamp(1.3rem,2.5vw,1.9rem); font-weight: 600; color: #1c2a4a; letter-spacing: 0.04em; margin-bottom: 12px; }
     .below-p { font-family: var(--font-body); font-size: 1rem; color: rgba(28,42,74,0.78); line-height: 1.72; max-width: 560px; margin: 0 auto 40px; }
     .books-row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 640px; margin: 0 auto; }
-    .book-mini { background: rgba(255,255,255,0.72); border-radius: 8px; padding: 24px; display: flex; gap: 20px; align-items: center; box-shadow: 0 2px 12px rgba(28,42,74,0.12); transition: box-shadow 0.2s; text-align: left; }
+    .book-mini { background: rgba(60,138,188,0.72); border-radius: 8px; padding: 24px; display: flex; gap: 20px; align-items: center; box-shadow: 0 2px 12px rgba(28,42,74,0.12); transition: box-shadow 0.2s; text-align: left; }
     .book-mini:hover { box-shadow: 0 6px 24px rgba(100,80,180,0.14); }
     .book-mini img { width: 70px; border-radius: 3px; box-shadow: 0 4px 14px rgba(28,29,64,0.18); flex-shrink: 0; }
     .book-mini-title { font-family: var(--font-display); font-size: 0.82rem; font-weight: 600; color: var(--midnight); letter-spacing: 0.04em; margin-bottom: 4px; }
@@ -513,7 +527,7 @@
     .kit-inner { background: var(--sky-shadow) !important; border-radius: 10px; padding: 48px 44px; max-width: 640px; margin: 0 auto !important; box-shadow: 0 10px 32px rgba(15,34,53,0.25); }
     .kit-section h2, .kit-section h3, .kit-h { color: #FFFFFF !important; }
     .kit-section p, .kit-sub { color: rgba(247,243,238,0.75) !important; }
-    .kit-input { background: rgba(255,255,255,0.07) !important; border-color: rgba(255,255,255,0.18) !important; color: #FFFFFF !important; }
+    .kit-input { background: rgba(60,138,188,0.07) !important; border-color: rgba(255,255,255,0.18) !important; color: #FFFFFF !important; }
     .kit-input::placeholder { color: rgba(255,255,255,0.4) !important; }
     .kit-fine { color: rgba(255,255,255,0.4) !important; }
     /* FOOTER */
@@ -731,7 +745,7 @@
 </div>
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero" id="hero-section">
   <div class="hero-bg"></div>
   <div class="hero-inner">
     <span class="hero-eyebrow">The Trigger Decoder</span>
@@ -745,7 +759,7 @@
   <div class="tool-inner">
 
     <!-- Benefits framing -->
-    <div class="benefits-card">
+    <div class="benefits-card" id="benefits-card">
       <p class="benefits-intro">Before you type &mdash; a few things to watch for:</p>
       <ul class="benefits-list">
         <li>The situation may shift in a way you did not see coming. Not what your ego was pushing for. <em>Something better.</em></li>
@@ -807,19 +821,19 @@
     <div class="resonance-card" id="caves-dream" style="margin-bottom:24px;">
       <span class="map-section-label">The Two Caves</span>
       <img src="images/monkeys-extinct-dream-illustration.jpg" alt="The Two Caves" style="width:100%;max-width:100%;border-radius:6px;margin-bottom:18px;display:block;" />
-      <p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.85);line-height:1.82;margin-bottom:14px;">I had a dream that I was bouncing back and forth between two caves: the first is dark and scary and the other is OK &mdash; not great, but OK. I didn&rsquo;t understand why I kept bouncing back and forth, so I tried to crack the code so that I could stay in the OK cave. As children, this is how we start to build a script to keep us in the OK cave. It seems to work. Until it doesn&rsquo;t.</p>
-      <p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.72);line-height:1.82;margin-bottom:8px;">The script sounds like: <em>&ldquo;If I just please people, they will love me.&rdquo;</em> Or: <em>&ldquo;This is how good people act.&rdquo;</em> Or: <em>&ldquo;This is how I get what I want.&rdquo;</em></p>
-      <p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.72);line-height:1.82;margin-bottom:12px;">This was our programming and social conditioning, and it taught us to mold ourselves into acceptable versions of our true self. Every script is now the source of the problem.</p>
-      <p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.72);line-height:1.82;">But there is a place beyond the two caves &mdash; a better life. Our life&rsquo;s divine plan offers us opportunities to cast off this script, reveal our true selves and live our highest path. Our inner guide knows the way. When we follow her.</p>
+      <p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.82;margin-bottom:14px;">I had a dream that I was bouncing back and forth between two caves: the first is dark and scary and the other is OK &mdash; not great, but OK. I didn&rsquo;t understand why I kept bouncing back and forth, so I tried to crack the code so that I could stay in the OK cave. As children, this is how we start to build a script to keep us in the OK cave. It seems to work. Until it doesn&rsquo;t.</p>
+      <p style="font-family:var(--font-body);font-size:1rem;color:#4a4a4a;line-height:1.82;margin-bottom:8px;">The script sounds like: <em>&ldquo;If I just please people, they will love me.&rdquo;</em> Or: <em>&ldquo;This is how good people act.&rdquo;</em> Or: <em>&ldquo;This is how I get what I want.&rdquo;</em></p>
+      <p style="font-family:var(--font-body);font-size:1rem;color:#4a4a4a;line-height:1.82;margin-bottom:12px;">This was our programming and social conditioning, and it taught us to mold ourselves into acceptable versions of our true self. Every script is now the source of the problem.</p>
+      <p style="font-family:var(--font-body);font-size:1rem;color:#4a4a4a;line-height:1.82;">But there is a place beyond the two caves &mdash; a better life. Our life&rsquo;s divine plan offers us opportunities to cast off this script, reveal our true selves and live our highest path. Our inner guide knows the way. When we follow her.</p>
     </div>
 
     <!~~ PARADISE DREAM ~~>
     <div class="resonance-card" id="paradise-dream" style="margin-bottom:24px;">
       <span class="map-section-label">Don&rsquo;t Make the Monkeys Extinct</span>
       <img src="images/monkeys-dream-film-reel.png" alt="Don't Make the Monkeys Extinct" width="556" height="1945" loading="lazy" decoding="async" style="width:100%;max-width:100%;margin-bottom:18px;display:block;" />
-      <p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.85);line-height:1.82;margin-bottom:14px;">I was walking through paradise with the Creator. The monkeys were shrieking &mdash; loud, chaotic, impossible to ignore. I wished it would stop. And it did. Then the consequences fell like dominoes. No monkeys. No mating. No babies. Next, I wished the nearby lion wouldn&rsquo;t eat the gazelle. Lions starved. Gazelles overpopulated and ate everything green. Paradise went barren.</p>
-      <p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.72);line-height:1.82;margin-bottom:12px;">All because I cast my opinions and fears upon the divine perfection that I did not see or understand.</p>
-      <p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.72);line-height:1.82;">Our lower self judges according to our script where lions are vegetarian. Our higher self sees the next lesson in our life&rsquo;s divine plan. The situation you want to fix might be doing exactly what it is supposed to do &mdash; in ways you cannot yet see.</p>
+      <p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.82;margin-bottom:14px;">I was walking through paradise with the Creator. The monkeys were shrieking &mdash; loud, chaotic, impossible to ignore. I wished it would stop. And it did. Then the consequences fell like dominoes. No monkeys. No mating. No babies. Next, I wished the nearby lion wouldn&rsquo;t eat the gazelle. Lions starved. Gazelles overpopulated and ate everything green. Paradise went barren.</p>
+      <p style="font-family:var(--font-body);font-size:1rem;color:#4a4a4a;line-height:1.82;margin-bottom:12px;">All because I cast my opinions and fears upon the divine perfection that I did not see or understand.</p>
+      <p style="font-family:var(--font-body);font-size:1rem;color:#4a4a4a;line-height:1.82;">Our lower self judges according to our script where lions are vegetarian. Our higher self sees the next lesson in our life&rsquo;s divine plan. The situation you want to fix might be doing exactly what it is supposed to do &mdash; in ways you cannot yet see.</p>
     </div>
     -->
     <!-- end commented-out dreams -->
@@ -1489,8 +1503,9 @@ async function submitToDecoder() {
   const shouldText = shouldEl ? shouldEl.value.trim() : '';
   userSituation = text + (shouldText ? '\n\nWhat I think should be happening: ' + shouldText : '');
   hideError();
-  // Hide the onboarding dreams to clear the screen
-  ['caves-dream', 'paradise-dream', 'willingness-card'].forEach(function(id) {
+  // Hide the hero, benefits-card, and onboarding dreams to clear the screen
+  // so the reading has full visual attention
+  ['hero-section', 'benefits-card', 'caves-dream', 'paradise-dream', 'willingness-card'].forEach(function(id) {
     const el = document.getElementById(id);
     if (el) el.style.display = 'none';
   });
@@ -1508,8 +1523,8 @@ function renderLoadingState() {
   document.getElementById('input-area').style.display = 'none';
   const html = '<div class="resonance-card" id="loading-card" style="text-align:center;padding:48px 32px;">'
     + '<div class="loading-orb" style="width:32px;height:32px;margin:0 auto 22px;"></div>'
-    + '<p style="font-family:var(--font-display);font-size:1.15rem;font-weight:600;color:rgba(255,255,255,0.92);letter-spacing:0.04em;line-height:1.55;margin-bottom:12px;">Cracking the code.</p>'
-    + '<p style="font-family:var(--font-body);font-size:0.94rem;color:rgba(255,255,255,0.65);line-height:1.7;font-style:italic;margin-bottom:0;">This usually takes about 20 seconds.</p>'
+    + '<p style="font-family:var(--font-display);font-size:1.15rem;font-weight:600;color:#1F4A6B;letter-spacing:0.04em;line-height:1.55;margin-bottom:12px;">Cracking the code.</p>'
+    + '<p style="font-family:var(--font-body);font-size:0.94rem;color:#4a4a4a;line-height:1.7;font-style:italic;margin-bottom:0;">This usually takes about 20 seconds.</p>'
     + '</div>';
   document.getElementById('response-area').innerHTML = html;
   document.getElementById('response-area').classList.add('visible');
@@ -1583,33 +1598,33 @@ function renderCrisisResponse() {
     + '</p>'
 
     // Heading
-    + '<h2 style="font-family:var(--font-display);font-size:1.5rem;font-weight:600;color:#FFFFFF;letter-spacing:0.03em;line-height:1.35;text-align:center;margin-bottom:28px;">'
+    + '<h2 style="font-family:var(--font-display);font-size:1.5rem;font-weight:600;color:#1F4A6B;letter-spacing:0.03em;line-height:1.35;text-align:center;margin-bottom:28px;">'
     + 'The Trigger Decoder isn\u2019t the right tool for this moment.'
     + '</h2>'
 
     // Opening paragraphs — gentle, direct, no framework vocabulary
-    + '<div style="font-family:var(--font-body);font-size:1.02rem;color:rgba(247,243,238,0.92);line-height:1.78;max-width:560px;margin:0 auto 28px;">'
+    + '<div style="font-family:var(--font-body);font-size:1.02rem;color:#2b2b2b;line-height:1.78;max-width:560px;margin:0 auto 28px;">'
     + '<p style="margin-bottom:16px;">What you wrote suggests something heavier is present right now. The Trigger Decoder is a practice tool for ordinary triggers \u2014 and what you are carrying may be more than that.</p>'
     + '<p style="margin-bottom:16px;">The right kind of company for what you are carrying is a human being, not a practice tool. People who do this work for a living have walked beside thousands of others through exactly this. They are reachable now \u2014 at any hour, in any state.</p>'
     + '<p style="margin-bottom:0;">You do not have to be ready to talk in any particular way. You do not have to have it figured out. You can call and just be on the line. You can text. The people on the other end are trained for exactly this kind of call.</p>'
     + '</div>'
 
     // Resource list — bolded, clear, easy to find
-    + '<div style="background:rgba(255,255,255,0.06);border:1px solid rgba(201,168,76,0.4);border-radius:6px;padding:24px 26px;max-width:560px;margin:0 auto 28px;">'
+    + '<div style="background:rgba(60,138,188,0.06);border:1px solid rgba(201,168,76,0.4);border-radius:6px;padding:24px 26px;max-width:560px;margin:0 auto 28px;">'
     + '<p style="font-family:var(--font-nav);font-size:0.72rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold-light);margin-bottom:14px;text-align:center;">Please reach out</p>'
-    + '<ul style="list-style:none;padding:0;margin:0;font-family:var(--font-body);font-size:0.96rem;color:rgba(247,243,238,0.92);line-height:1.7;">'
-    + '<li style="margin-bottom:10px;"><strong style="color:#FFFFFF;">988</strong> \u2014 US Suicide and Crisis Lifeline. Call or text. 24/7. Free, confidential.</li>'
-    + '<li style="margin-bottom:10px;"><strong style="color:#FFFFFF;">Text HOME to 741741</strong> \u2014 Crisis Text Line. 24/7.</li>'
-    + '<li style="margin-bottom:10px;"><strong style="color:#FFFFFF;">911</strong> \u2014 if you or someone else is in immediate physical danger.</li>'
-    + '<li style="margin-bottom:10px;"><strong style="color:#FFFFFF;">1-800-799-7233</strong> \u2014 National Domestic Violence Hotline. Call or text START to 88788.</li>'
-    + '<li style="margin-bottom:10px;"><strong style="color:#FFFFFF;">1-800-422-4453</strong> \u2014 Childhelp National Child Abuse Hotline.</li>'
-    + '<li style="margin-bottom:10px;"><strong style="color:#FFFFFF;">1-800-662-4357</strong> \u2014 SAMHSA national helpline (substance use, mental health).</li>'
-    + '<li style="margin-bottom:0;">Outside the US: <strong style="color:#FFFFFF;">findahelpline.com</strong></li>'
+    + '<ul style="list-style:none;padding:0;margin:0;font-family:var(--font-body);font-size:0.96rem;color:#2b2b2b;line-height:1.7;">'
+    + '<li style="margin-bottom:10px;"><strong style="color:#1F4A6B;">988</strong> \u2014 US Suicide and Crisis Lifeline. Call or text. 24/7. Free, confidential.</li>'
+    + '<li style="margin-bottom:10px;"><strong style="color:#1F4A6B;">Text HOME to 741741</strong> \u2014 Crisis Text Line. 24/7.</li>'
+    + '<li style="margin-bottom:10px;"><strong style="color:#1F4A6B;">911</strong> \u2014 if you or someone else is in immediate physical danger.</li>'
+    + '<li style="margin-bottom:10px;"><strong style="color:#1F4A6B;">1-800-799-7233</strong> \u2014 National Domestic Violence Hotline. Call or text START to 88788.</li>'
+    + '<li style="margin-bottom:10px;"><strong style="color:#1F4A6B;">1-800-422-4453</strong> \u2014 Childhelp National Child Abuse Hotline.</li>'
+    + '<li style="margin-bottom:10px;"><strong style="color:#1F4A6B;">1-800-662-4357</strong> \u2014 SAMHSA national helpline (substance use, mental health).</li>'
+    + '<li style="margin-bottom:0;">Outside the US: <strong style="color:#1F4A6B;">findahelpline.com</strong></li>'
     + '</ul>'
     + '</div>'
 
     // Closing — gentle return path
-    + '<p style="font-family:var(--font-soul);font-size:1.05rem;font-style:italic;color:rgba(247,243,238,0.82);line-height:1.65;text-align:center;max-width:520px;margin:0 auto 28px;">'
+    + '<p style="font-family:var(--font-soul);font-size:1.05rem;font-style:italic;color:#4a4a4a;line-height:1.65;text-align:center;max-width:520px;margin:0 auto 28px;">'
     + 'When you are steadier, the practice will still be here. The Trigger Decoder will still be here too. You matter. What you are feeling matters. Please reach out.'
     + '</p>'
 
@@ -1643,14 +1658,14 @@ function renderRecognizeRelax(data) {
   // Build the validating opening — inline, no placeholder
   var validating = '';
   if (data && data.validating_opening) {
-    validating = '<p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.85);line-height:1.82;margin-bottom:18px;">' + escHtml(data.validating_opening) + '</p>';
+    validating = '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.82;margin-bottom:18px;">' + escHtml(data.validating_opening) + '</p>';
   }
 
   // Build the other-scripts list — inline
   var otherScripts = '';
   if (data && Array.isArray(data.other_scripts) && data.other_scripts.length > 0) {
     var items = data.other_scripts.map(function(s) {
-      return '<p style="font-family:var(--font-body);font-size:0.96rem;color:rgba(255,255,255,0.82);line-height:1.78;margin-bottom:10px;padding-left:14px;border-left:2px solid rgba(169,208,231,0.4);">' + escHtml(s) + '</p>';
+      return '<p style="font-family:var(--font-body);font-size:0.96rem;color:#2b2b2b;line-height:1.78;margin-bottom:10px;padding-left:14px;border-left:2px solid rgba(169,208,231,0.4);">' + escHtml(s) + '</p>';
     }).join('');
     otherScripts = '<div style="margin-bottom:20px;">'
       + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:rgba(169,208,231,0.7);margin-bottom:14px;">What other scripts might be running</p>'
@@ -1665,7 +1680,7 @@ function renderRecognizeRelax(data) {
   // Monkeys bridging line — inline
   var monkeysBridge = '';
   if (data && data.monkeys_bridging_line) {
-    monkeysBridge = '<p style="font-family:var(--font-soul);font-size:1rem;color:rgba(255,255,255,0.92);line-height:1.78;font-style:italic;margin-top:6px;">' + escHtml(data.monkeys_bridging_line) + '</p>';
+    monkeysBridge = '<p style="font-family:var(--font-soul);font-size:1rem;color:#1F4A6B;line-height:1.78;font-style:italic;margin-top:6px;">' + escHtml(data.monkeys_bridging_line) + '</p>';
   }
 
   const html = '<div class="resonance-card" id="recognize-card">'
@@ -1675,8 +1690,8 @@ function renderRecognizeRelax(data) {
     + validating
 
     // Static script-conflict teaching
-    + '<p style="font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:rgba(255,255,255,0.95);letter-spacing:0.04em;line-height:1.55;margin-bottom:14px;">You have a script for how things should go. So does everyone else. And underneath both, there&rsquo;s a third &mdash; the one the universe is actually running.</p>'
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.72);line-height:1.82;margin-bottom:20px;">That&rsquo;s where the friction comes from &mdash; three scripts running at once, with only one of them holding the whole picture.</p>'
+    + '<p style="font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:#1F4A6B;letter-spacing:0.04em;line-height:1.55;margin-bottom:14px;">You have a script for how things should go. So does everyone else. And underneath both, there&rsquo;s a third &mdash; the one the universe is actually running.</p>'
+    + '<p style="font-family:var(--font-body);font-size:1rem;color:#4a4a4a;line-height:1.82;margin-bottom:20px;">That&rsquo;s where the friction comes from &mdash; three scripts running at once, with only one of them holding the whole picture.</p>'
 
     // Other scripts
     + otherScripts
@@ -1686,28 +1701,28 @@ function renderRecognizeRelax(data) {
     + '<span class="map-section-label">Step Two &mdash; Relax</span><span class="map-section-tagline">Feel it, don\u2019t fix it.</span>'
 
     // Beat 1 (aspect-calibrated)
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.78);line-height:1.82;margin-bottom:14px;">' + beat1 + '</p>'
+    + '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.82;margin-bottom:14px;">' + beat1 + '</p>'
 
     // Beat 2 - the world doesn't bow to ego pressure
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.72);line-height:1.82;margin-bottom:14px;">Notice how little has yielded to your effort. Your ego has been working faithfully, deploying every move it knows, and the world has been declining to comply. That is not because you have done anything wrong. It is because the world does not bow to ego pressure &mdash; not yours, not anyone&rsquo;s. Your ego is a brave operator working with limited equipment, and the equipment was never going to deliver what you actually wanted.</p>'
+    + '<p style="font-family:var(--font-body);font-size:1rem;color:#4a4a4a;line-height:1.82;margin-bottom:14px;">Notice how little has yielded to your effort. Your ego has been working faithfully, deploying every move it knows, and the world has been declining to comply. That is not because you have done anything wrong. It is because the world does not bow to ego pressure &mdash; not yours, not anyone&rsquo;s. Your ego is a brave operator working with limited equipment, and the equipment was never going to deliver what you actually wanted.</p>'
 
     // Beat 3 - higher self
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.72);line-height:1.82;margin-bottom:14px;">Your higher self comes with a different kind of presence &mdash; one that moves through situations rather than against them, that opens doors rather than forcing them, that the universe actually responds to. She has been here the whole time, waiting for you to choose her over the strategy.</p>'
+    + '<p style="font-family:var(--font-body);font-size:1rem;color:#4a4a4a;line-height:1.82;margin-bottom:14px;">Your higher self comes with a different kind of presence &mdash; one that moves through situations rather than against them, that opens doors rather than forcing them, that the universe actually responds to. She has been here the whole time, waiting for you to choose her over the strategy.</p>'
 
     // The Monkeys Dream — SCREEN ONLY (not in PDF)
-    + '<div style="background:rgba(173,175,223,0.08);border-radius:8px;padding:20px 24px;margin:24px 0;border-left:3px solid rgba(173,175,223,0.4);">'
-    + '<p style="font-family:var(--font-display);font-size:0.84rem;font-weight:600;color:rgba(255,255,255,0.7);font-style:italic;margin-bottom:14px;">A small story about the monkeys.</p>'
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:rgba(255,255,255,0.78);line-height:1.78;margin-bottom:12px;">I had a dream once. I was walking through paradise with the Creator. The monkeys were shrieking &mdash; loud, chaotic, impossible to ignore. I wished it would stop. And it did. Then the consequences fell like dominoes. No monkeys. No mating. No babies. Next, I wished the nearby lion wouldn&rsquo;t eat the gazelle. Lions starved. Gazelles overpopulated and ate everything green. Paradise went barren.</p>'
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:rgba(255,255,255,0.78);line-height:1.78;margin-bottom:12px;">The Creator&rsquo;s design was already running. Every part of it served the whole. The shrieking I wanted to silence was holding something I couldn&rsquo;t see &mdash; and silencing it unmade more than I knew was connected to it.</p>'
+    + '<div style="background:rgba(60,138,188,0.08);border-radius:8px;padding:20px 24px;margin:24px 0;border-left:3px solid rgba(173,175,223,0.4);">'
+    + '<p style="font-family:var(--font-display);font-size:0.84rem;font-weight:600;color:#4a4a4a;font-style:italic;margin-bottom:14px;">A small story about the monkeys.</p>'
+    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#2b2b2b;line-height:1.78;margin-bottom:12px;">I had a dream once. I was walking through paradise with the Creator. The monkeys were shrieking &mdash; loud, chaotic, impossible to ignore. I wished it would stop. And it did. Then the consequences fell like dominoes. No monkeys. No mating. No babies. Next, I wished the nearby lion wouldn&rsquo;t eat the gazelle. Lions starved. Gazelles overpopulated and ate everything green. Paradise went barren.</p>'
+    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#2b2b2b;line-height:1.78;margin-bottom:12px;">The Creator&rsquo;s design was already running. Every part of it served the whole. The shrieking I wanted to silence was holding something I couldn&rsquo;t see &mdash; and silencing it unmade more than I knew was connected to it.</p>'
     + monkeysBridge
     + '</div>'
 
     // Don't make the monkeys extinct callout
-    + '<div style="background:rgba(173,175,223,0.12);border-radius:8px;padding:20px 24px;margin-bottom:20px;">'
-    + '<p style="font-family:var(--font-display);font-size:1.1rem;font-weight:600;color:rgba(255,255,255,0.95);letter-spacing:0.06em;text-align:center;margin-bottom:0;">Don&rsquo;t make the monkeys extinct.</p>'
+    + '<div style="background:rgba(60,138,188,0.12);border-radius:8px;padding:20px 24px;margin-bottom:20px;">'
+    + '<p style="font-family:var(--font-display);font-size:1.1rem;font-weight:600;color:#1F4A6B;letter-spacing:0.06em;text-align:center;margin-bottom:0;">Don&rsquo;t make the monkeys extinct.</p>'
     + '</div>'
 
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:rgba(255,255,255,0.65);line-height:1.78;margin-bottom:8px;font-style:italic;text-align:center;">You chose to see this differently. That choice is the practice.</p>'
+    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#4a4a4a;line-height:1.78;margin-bottom:8px;font-style:italic;text-align:center;">You chose to see this differently. That choice is the practice.</p>'
 
     + '</div>'
     + '</div>';
@@ -1779,8 +1794,8 @@ function routeByTypology(data) {
 // ══════════════════════════════════════════════════════════════
 function renderStep1Bridge(bridgeText) {
   const html = '<div class="resonance-card" id="step1-bridge-card">'
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.82);line-height:1.82;margin-bottom:14px;">' + escHtml(bridgeText) + '</p>'
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:rgba(255,255,255,0.6);line-height:1.78;font-style:italic;text-align:center;margin-bottom:0;">Take a breath with this for a moment.</p>'
+    + '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.82;margin-bottom:14px;">' + escHtml(bridgeText) + '</p>'
+    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:rgba(74,74,74,0.75);line-height:1.78;font-style:italic;text-align:center;margin-bottom:0;">Take a breath with this for a moment.</p>'
     + '</div>';
 
   document.getElementById('response-area').insertAdjacentHTML('beforeend', html);
@@ -1797,9 +1812,9 @@ function renderStep1Bridge(bridgeText) {
 // ══════════════════════════════════════════════════════════════
 function renderStep2Bridge(bridgeText) {
   const html = '<div class="resonance-card" id="step2-bridge-card">'
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.82);line-height:1.82;margin-bottom:18px;">' + escHtml(bridgeText) + '</p>'
-    + '<div style="background:rgba(173,175,223,0.10);border-radius:8px;padding:18px 22px;border-left:3px solid var(--periwinkle);">'
-    + '<p style="font-family:var(--font-soul);font-size:1.05rem;color:rgba(255,255,255,0.88);line-height:1.78;font-style:italic;text-align:center;margin-bottom:0;">One breath. Notice one place in your body. Let it be there.</p>'
+    + '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.82;margin-bottom:18px;">' + escHtml(bridgeText) + '</p>'
+    + '<div style="background:rgba(60,138,188,0.1);border-radius:8px;padding:18px 22px;border-left:3px solid var(--periwinkle);">'
+    + '<p style="font-family:var(--font-soul);font-size:1.05rem;color:#2b2b2b;line-height:1.78;font-style:italic;text-align:center;margin-bottom:0;">One breath. Notice one place in your body. Let it be there.</p>'
     + '</div>'
     + '</div>';
 
@@ -1855,9 +1870,9 @@ function renderFullMap(data) {
   const mapHtml = '<div class="map-card">'
 
     // ───── The Pattern Underneath ─────
-    + '<div class="map-section" style="background:rgba(255,255,255,0.04);border-radius:10px;padding:24px 26px;border-left:4px solid ' + aspectColor + ';margin-bottom:24px;">'
+    + '<div class="map-section" style="background:rgba(60,138,188,0.05);border-radius:10px;padding:24px 26px;border-left:4px solid ' + aspectColor + ';margin-bottom:24px;">'
     + '<span class="map-section-label">The Pattern Underneath &mdash; ' + escHtml(aspectDisplayName) + '</span>'
-    + '<p style="font-family:var(--font-display);font-size:1rem;font-weight:600;color:rgba(255,255,255,0.92);letter-spacing:0.02em;line-height:1.7;margin-bottom:18px;">The aspect showing up in this moment is ' + escHtml(aspectDisplayName) + '. There is a version of ' + escHtml(aspectPlain) + ' your ego knows how to offer, and a version your higher self has been holding all along, and the difference between them determines everything.</p>'
+    + '<p style="font-family:var(--font-display);font-size:1rem;font-weight:600;color:#1F4A6B;letter-spacing:0.02em;line-height:1.7;margin-bottom:18px;">The aspect showing up in this moment is ' + escHtml(aspectDisplayName) + '. There is a version of ' + escHtml(aspectPlain) + ' your ego knows how to offer, and a version your higher self has been holding all along, and the difference between them determines everything.</p>'
 
     + '<div class="map-section-content" style="margin-bottom:14px;">' + formatContent(data.seed_paragraph_triangle || '') + '</div>'
 
@@ -1867,28 +1882,28 @@ function renderFullMap(data) {
     + '</div>'
 
     // ───── Step 3 — Release (both-hands frame) ─────
-    + '<div class="map-section" style="background:rgba(255,255,255,0.03);border-radius:10px;padding:22px 26px;border-left:3px solid var(--periwinkle);margin-bottom:24px;">'
+    + '<div class="map-section" style="background:rgba(60,138,188,0.04);border-radius:10px;padding:22px 26px;border-left:3px solid var(--periwinkle);margin-bottom:24px;">'
     + '<span class="map-section-label">Step Three &mdash; Release</span><span class="map-section-tagline">Open heart good, closed heart bad.</span>'
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.72);line-height:1.82;margin-bottom:14px;">Sit with this for a moment before you read on. You don&rsquo;t need to understand it. You just need to feel it.</p>'
+    + '<p style="font-family:var(--font-body);font-size:1rem;color:#4a4a4a;line-height:1.82;margin-bottom:14px;">Sit with this for a moment before you read on. You don&rsquo;t need to understand it. You just need to feel it.</p>'
 
-    + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.55);margin-bottom:10px;">What is present right now</p>'
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:rgba(255,255,255,0.7);line-height:1.78;margin-bottom:18px;font-style:italic;">Hold both of these in your awareness. Feel each one fully, without rushing to choose between them.</p>'
+    + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:#4a4a4a;margin-bottom:10px;">What is present right now</p>'
+    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#4a4a4a;line-height:1.78;margin-bottom:18px;font-style:italic;">Hold both of these in your awareness. Feel each one fully, without rushing to choose between them.</p>'
 
     // Your Ego's [Aspect]
-    + '<div style="background:rgba(255,255,255,0.04);border-radius:6px;padding:14px 18px;margin-bottom:12px;border-left:2px solid rgba(139,58,58,0.5);">'
+    + '<div style="background:rgba(60,138,188,0.05);border-radius:6px;padding:14px 18px;margin-bottom:12px;border-left:2px solid rgba(139,58,58,0.5);">'
     + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,180,180,0.8);margin-bottom:8px;">Your Ego&rsquo;s ' + escHtml(aspectDisplayName) + '</p>'
-    + '<p style="font-family:var(--font-soul);font-size:1rem;color:rgba(255,255,255,0.88);line-height:1.78;font-style:italic;margin-bottom:0;">' + escHtml(data.release_ego_aspect || '') + '</p>'
+    + '<p style="font-family:var(--font-soul);font-size:1rem;color:#2b2b2b;line-height:1.78;font-style:italic;margin-bottom:0;">' + escHtml(data.release_ego_aspect || '') + '</p>'
     + '</div>'
 
     // Your Higher Self's [Aspect]
-    + '<div style="background:rgba(255,255,255,0.04);border-radius:6px;padding:14px 18px;margin-bottom:18px;border-left:2px solid rgba(254,225,159,0.5);">'
+    + '<div style="background:rgba(60,138,188,0.05);border-radius:6px;padding:14px 18px;margin-bottom:18px;border-left:2px solid rgba(254,225,159,0.5);">'
     + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;">Your Higher Self&rsquo;s ' + escHtml(aspectDisplayName) + '</p>'
-    + '<p style="font-family:var(--font-soul);font-size:1rem;color:rgba(255,255,255,0.92);line-height:1.78;font-style:italic;margin-bottom:0;">' + escHtml(data.release_higher_aspect || '') + '</p>'
+    + '<p style="font-family:var(--font-soul);font-size:1rem;color:#1F4A6B;line-height:1.78;font-style:italic;margin-bottom:0;">' + escHtml(data.release_higher_aspect || '') + '</p>'
     + '</div>'
 
     // The recognition question
-    + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.55);margin-bottom:8px;">Sit with this question</p>'
-    + '<p style="font-family:var(--font-soul);font-size:1.06rem;color:rgba(255,255,255,0.92);line-height:1.78;font-style:italic;margin-bottom:18px;">' + escHtml(data.release_question || '') + '</p>'
+    + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:#4a4a4a;margin-bottom:8px;">Sit with this question</p>'
+    + '<p style="font-family:var(--font-soul);font-size:1.06rem;color:#1F4A6B;line-height:1.78;font-style:italic;margin-bottom:18px;">' + escHtml(data.release_question || '') + '</p>'
 
     // What you may be feeling — sourced from EMOTIONS library by dominant_emotion
     + (function() {
@@ -1897,34 +1912,34 @@ function renderFullMap(data) {
         var emoLabel = (data.dominant_emotion || '').charAt(0).toUpperCase() + (data.dominant_emotion || '').slice(1).toLowerCase();
         // emo.ego and emo.wise_one are trusted library content with intentional
         // HTML entities (&mdash; etc.) — insert raw, do NOT escHtml them.
-        return '<div style="background:rgba(255,255,255,0.04);border-radius:8px;padding:16px 20px;margin-bottom:18px;border-left:2px solid rgba(186,176,226,0.6);">'
+        return '<div style="background:rgba(60,138,188,0.05);border-radius:8px;padding:16px 20px;margin-bottom:18px;border-left:2px solid rgba(186,176,226,0.6);">'
           + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:rgba(186,176,226,0.9);margin-bottom:10px;">What you may be feeling &mdash; ' + escHtml(emoLabel) + '</p>'
-          + '<p style="font-family:var(--font-body);font-size:0.96rem;color:rgba(255,255,255,0.72);line-height:1.74;margin-bottom:10px;">' + emo.ego + '</p>'
-          + '<p style="font-family:var(--font-soul);font-size:1rem;color:rgba(255,255,255,0.9);line-height:1.74;font-style:italic;margin-bottom:0;">' + emo.wise_one + '</p>'
+          + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#4a4a4a;line-height:1.74;margin-bottom:10px;">' + emo.ego + '</p>'
+          + '<p style="font-family:var(--font-soul);font-size:1rem;color:#2b2b2b;line-height:1.74;font-style:italic;margin-bottom:0;">' + emo.wise_one + '</p>'
           + '</div>';
       })()
 
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:rgba(255,255,255,0.66);line-height:1.78;margin-bottom:8px;">If you want to go deeper: take a few minutes to write. Not the story &mdash; the feeling itself. Sit with that question. Write without editing until something shifts. Then stop.</p>'
-    + '<p style="font-family:var(--font-body);font-size:0.88rem;color:rgba(255,255,255,0.4);line-height:1.72;font-style:italic;">Some people find it helps to burn what they wrote. The writing names it. The fire releases it.</p>'
+    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#4a4a4a;line-height:1.78;margin-bottom:8px;">If you want to go deeper: take a few minutes to write. Not the story &mdash; the feeling itself. Sit with that question. Write without editing until something shifts. Then stop.</p>'
+    + '<p style="font-family:var(--font-body);font-size:0.88rem;color:rgba(74,74,74,0.55);line-height:1.72;font-style:italic;">Some people find it helps to burn what they wrote. The writing names it. The fire releases it.</p>'
     + '</div>'
 
     // ───── Step 4 — Receive (library-sourced contemplation seed) ─────
     + (seed ? '<div class="map-section" style="margin-bottom:24px;">'
       + '<span class="map-section-label">Step Four &mdash; Receive</span><span class="map-section-tagline">Insight and clarity arise naturally.</span>'
-      + '<p style="font-family:var(--font-body);font-size:0.92rem;color:rgba(255,255,255,0.55);line-height:1.6;margin-bottom:14px;font-style:italic;">After Release softens what was gripped, Receive is where the higher self&rsquo;s knowing becomes audible. Read this slowly. Let it land rather than thinking about it.</p>'
-      + '<p style="font-family:var(--font-soul);font-size:1.16rem;color:rgba(255,255,255,0.92);line-height:1.78;font-style:italic;">&ldquo;' + escHtml(seed) + '&rdquo;</p>'
-      + '<p style="font-family:var(--font-body);font-size:0.96rem;color:rgba(255,255,255,0.55);margin-top:14px;line-height:1.72;">Sit with this question. Open your heart. Trust that the insight you need will come &mdash; not from thinking harder, but from listening more quietly.</p>'
+      + '<p style="font-family:var(--font-body);font-size:0.92rem;color:#4a4a4a;line-height:1.6;margin-bottom:14px;font-style:italic;">After Release softens what was gripped, Receive is where the higher self&rsquo;s knowing becomes audible. Read this slowly. Let it land rather than thinking about it.</p>'
+      + '<p style="font-family:var(--font-soul);font-size:1.16rem;color:#1F4A6B;line-height:1.78;font-style:italic;">&ldquo;' + escHtml(seed) + '&rdquo;</p>'
+      + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#4a4a4a;margin-top:14px;line-height:1.72;">Sit with this question. Open your heart. Trust that the insight you need will come &mdash; not from thinking harder, but from listening more quietly.</p>'
       + '</div>' : '')
 
     // ───── Step 5 — Respond (library-sourced heart hack) ─────
     + '<div class="map-section" style="margin-bottom:24px;">'
     + '<span class="map-section-label">Step Five &mdash; Respond</span><span class="map-section-tagline">Right words and actions arise naturally.</span>'
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:rgba(255,255,255,0.78);line-height:1.82;margin-bottom:18px;">Once the energy shifts, your natural wisdom comes through. You already know how to respond well &mdash; you do it every day. The distortion was the only thing in the way.</p>'
-    + (hack ? '<div style="background:rgba(255,255,255,0.09);border-radius:8px;padding:18px 22px;border-left:3px solid var(--gold);">'
+    + '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.82;margin-bottom:18px;">Once the energy shifts, your natural wisdom comes through. You already know how to respond well &mdash; you do it every day. The distortion was the only thing in the way.</p>'
+    + (hack ? '<div style="background:rgba(60,138,188,0.08);border-radius:8px;padding:18px 22px;border-left:3px solid var(--gold);">'
       + '<p style="font-family:var(--font-nav);font-size:0.75rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;">Heart Hack &mdash; if you want to go further</p>'
-      + '<p style="font-family:var(--font-body);font-size:0.92rem;color:rgba(255,255,255,0.65);line-height:1.72;margin-bottom:10px;">If you want to cause an immediate energy shift in this exact area, step outside your comfort zone and try this:</p>'
-      + '<p style="font-family:var(--font-body);font-size:1rem;color:#fff;line-height:1.82;margin-bottom:10px;font-weight:500;">' + escHtml(hack) + '</p>'
-      + '<p style="font-family:var(--font-body);font-size:0.85rem;color:rgba(255,255,255,0.4);font-style:italic;">Not tonight necessarily. But soon. These are harder than they sound and more freeing than you can imagine.</p>'
+      + '<p style="font-family:var(--font-body);font-size:0.92rem;color:#4a4a4a;line-height:1.72;margin-bottom:10px;">If you want to cause an immediate energy shift in this exact area, step outside your comfort zone and try this:</p>'
+      + '<p style="font-family:var(--font-body);font-size:1rem;color:#1F4A6B;line-height:1.82;margin-bottom:10px;font-weight:500;">' + escHtml(hack) + '</p>'
+      + '<p style="font-family:var(--font-body);font-size:0.85rem;color:rgba(74,74,74,0.55);font-style:italic;">Not tonight necessarily. But soon. These are harder than they sound and more freeing than you can imagine.</p>'
       + '</div>' : '')
     + '</div>'
 
@@ -1932,8 +1947,8 @@ function renderFullMap(data) {
 
     // ───── Closing — FAQ-pattern recognition + blessing ─────
     + '<div class="resonance-card" style="text-align:center;padding:32px 28px;margin-bottom:24px;">'
-    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:rgba(255,255,255,0.85);line-height:1.8;margin-bottom:18px;">You have just walked the Five Steps to Freedom. This is the practice &mdash; not perfectly, but actually. <em>Love Heroically</em> takes you deeper into what you just experienced, with the tools to find your way back here every time you lose your center.</p>'
-    + (data.closing_recognition ? '<p style="font-family:var(--font-soul);font-size:1.08rem;color:rgba(255,255,255,0.92);line-height:1.82;font-style:italic;margin-bottom:18px;">' + escHtml(data.closing_recognition) + '</p>' : '')
+    + '<p style="font-family:var(--font-body);font-size:0.96rem;color:#2b2b2b;line-height:1.8;margin-bottom:18px;">You have just walked the Five Steps to Freedom. This is the practice &mdash; not perfectly, but actually. <em>Love Heroically</em> takes you deeper into what you just experienced, with the tools to find your way back here every time you lose your center.</p>'
+    + (data.closing_recognition ? '<p style="font-family:var(--font-soul);font-size:1.08rem;color:#1F4A6B;line-height:1.82;font-style:italic;margin-bottom:18px;">' + escHtml(data.closing_recognition) + '</p>' : '')
     + '<p class="wise-one-text" style="margin:0;">Whatever brought you here today was not a mistake. The pain is real. The ' + escHtml(closingWord) + ' underneath it is more real. You are held by something that has never once lost track of you. ✨</p>'
     + '</div>'
 
@@ -2880,6 +2895,11 @@ function resetTool() {
   document.getElementById('response-area').innerHTML = '';
   document.getElementById('response-area').classList.remove('visible');
   document.getElementById('start-over').style.display = 'none';
+  // Bring back the hero and benefits-card for the next reading
+  var heroEl = document.getElementById('hero-section');
+  if (heroEl) heroEl.style.display = '';
+  var benefitsEl = document.getElementById('benefits-card');
+  if (benefitsEl) benefitsEl.style.display = '';
   document.getElementById('situation-input').value = '';
   var shouldEl = document.getElementById('should-input');
   if (shouldEl) shouldEl.value = '';
