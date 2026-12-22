@@ -654,6 +654,12 @@
 
 </head>
 <body>
+<script>
+  // Force page to load at the top — prevents browsers from restoring previous
+  // scroll position (a common cause of "page loads mid-way" on return visits).
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+  window.scrollTo(0, 0);
+</script>
 
 <!-- ════ DESKTOP NAV ════ -->
 <nav id="main-nav">
