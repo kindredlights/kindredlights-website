@@ -1666,29 +1666,29 @@ function renderPortal(data) {
 
     // Stanza 1
     + '<div style="margin-top:18px;margin-bottom:28px;">'
-    + '<p style="font-family:var(--font-soul);font-size:1.15rem;color:#1F4A6B;line-height:1.82;font-style:italic;">' + stanzaToHtml(s1) + '</p>'
+    + '<p style="font-family:var(--font-body);font-size:1.02rem;color:#2b2b2b;line-height:1.85;">' + stanzaToHtml(s1) + '</p>'
     + '</div>'
 
     // Stanza 2
     + '<div style="margin-bottom:28px;padding-top:24px;border-top:1px solid rgba(60,138,188,0.18);">'
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.85;">' + stanzaToHtml(s2) + '</p>'
+    + '<p style="font-family:var(--font-body);font-size:1.02rem;color:#2b2b2b;line-height:1.85;">' + stanzaToHtml(s2) + '</p>'
     + '</div>'
 
-    // Stanza 3 — the imagination invitation, a little warmer
-    + '<div style="margin-bottom:28px;padding:24px 26px;background:rgba(60,138,188,0.06);border-radius:10px;border-left:4px solid var(--gold);">'
-    + '<p style="font-family:var(--font-soul);font-size:1.1rem;color:#1F4A6B;line-height:1.82;font-style:italic;">' + stanzaToHtml(s3) + '</p>'
+    // Stanza 3 — the imagination invitation, in a visually distinct inset (the portal itself)
+    + '<div style="margin-bottom:28px;padding:28px 30px;background:rgba(60,138,188,0.06);border-radius:10px;border-left:4px solid var(--gold);">'
+    + '<p style="font-family:var(--font-body);font-size:1.02rem;color:#2b2b2b;line-height:1.85;">' + stanzaToHtml(s3) + '</p>'
     + '</div>'
 
     // Stanza 4 — the landing + contemplation questions
     + '<div style="margin-bottom:8px;padding-top:24px;border-top:1px solid rgba(60,138,188,0.18);">'
-    + '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.85;">' + stanzaToHtml(s4) + '</p>'
+    + '<p style="font-family:var(--font-body);font-size:1.02rem;color:#2b2b2b;line-height:1.85;">' + stanzaToHtml(s4) + '</p>'
     + '</div>'
     + '</div>'
 
     // ── Where-to-use note ──────────────────────────────────────
-    + '<div class="wise-one-close" style="text-align:center;margin-bottom:24px;">'
-    + '<span class="wise-one-label">Create Your Mental Portal Anywhere</span>'
-    + '<p class="wise-one-text" style="margin:0;">Driving. Before sleep. In the night when you can&rsquo;t get back to sleep. Meditating. Washing dishes. The portal is yours. Return to it whenever you lose the thread. ✨</p>'
+    + '<div class="map-card" style="text-align:center;margin-bottom:24px;padding:28px 32px;">'
+    + '<span class="map-section-label">Create Your Mental Portal Anywhere</span>'
+    + '<p style="font-family:var(--font-body);font-size:1rem;color:#2b2b2b;line-height:1.75;margin:10px 0 0;font-style:italic;">Driving. Before sleep. In the night when you can&rsquo;t get back to sleep. Meditating. Washing dishes. The portal is yours. Return to it whenever you lose the thread. ✨</p>'
     + '</div>'
 
     // ── Gift block: PDFs ───────────────────────────────────────
@@ -1862,7 +1862,7 @@ async function callAPI(messages, systemPrompt, mode) {
   if (typeof mode === 'undefined') mode = 'reading';
 
   // Call through Netlify Function proxy (keeps API key secure)
-  const response = await fetch('/.netlify/functions/trigger-decoder', {
+  const response = await fetch('/.netlify/functions/mental-portal', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
