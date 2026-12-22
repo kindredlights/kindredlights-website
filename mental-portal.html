@@ -1382,25 +1382,29 @@ Name (lightly) the specific people/configurations from her situation so the imag
 
 Tone: invitational, concrete, generative.
 
-STANZA 5 — Landing + contemplation questions (top of V, right)
+STANZA 5 — Soft landing (top of V, right)
 
-Close with:
-- A short declarative line naming what she already carries.
-- The pivot question: "What is blocking that?" — the opening that points attention inward to the specific block that only her Wise One can name.
-- 2-3 additional contemplation questions, all interior, all asked (never answered).
+A brief, gentle close — four lines, five at most. The quietness is its power.
 
-Example pattern:
-"You already carry what you've been waiting to find.
-What is blocking that flow?
-What is it like to feel the [aspect] already present in you?
-What softens when the pressure to reach stops?
-What becomes available when [the specific block] is noticed rather than fought?"
+Pattern:
+- Re-ground in the abundance: the [aspect] is flowing to her in abundance, more than she can hold alone.
+- Invite the open heart: open so it moves through her.
+- One soft notice-the-resistance question: if something is in the way, what is that about?
+- One gentle opening: how could it flow more freely?
 
-All questions are interior. "What is it like to feel X in you? What softens when Y stops? What becomes available in you when Z?" NEVER prescribe outer actions — no "what will you do, who will you call, what will you say."
+Example:
+"The love you are made of is flowing to you now — more than you could ever hold alone.
+Open your heart so it moves through you.
+If something is in the way, notice it. What is that about?
+How could it flow more freely?"
+
+NO battery of questions. NO "what is blocking that?" pivot. NO "what is it like to feel X?" or "what softens when Y stops?" or "what becomes available when Z?" — those turn the landing into guided work. One notice-question, one opening-question. Stop.
+
+NEVER prescribe outer actions — no "what will you do, who will you call, what will you say."
 
 Tool asks questions; Wise One answers.
 
-Tone: quiet landing.
+Tone: soft landing. Almost silent.
 
 ═══════════════════════════════════════════════════════════════════════════════
 VOICE DISCIPLINE — THE NO-DRIFT RULES
@@ -1501,12 +1505,10 @@ What you feel of this power is the measure of what you let move.
 Receiving and giving are the same motion.
 
 Stanza 5:
-You already carry what you've been waiting to find.
-What is blocking that flow right now?
-What is it like to feel the creative power as already present,
-standing behind you, available to move through?
-What softens in you when you stop reaching outside
-for what has been behind you the whole time?
+The creative power you are made of is flowing to you now — more than you could ever hold alone.
+Open your heart so it moves through you into the rooms you enter.
+If something is in the way, notice it. What is that about?
+How could it flow more freely?
 
 ═══════════════════════════════════════════════════════════════════════════════
 OUTPUT FORMAT
@@ -1587,7 +1589,7 @@ function renderLoadingState() {
     + '</div>';
   document.getElementById('response-area').innerHTML = html;
   document.getElementById('response-area').classList.add('visible');
-  document.getElementById('start-over').style.display = 'block';
+  // Do NOT show start-over here; wait until the portal has actually rendered.
   document.getElementById('response-area').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
@@ -1633,6 +1635,7 @@ async function fireMapAPI() {
     document.getElementById('response-area').classList.remove('visible');
     document.getElementById('response-area').innerHTML = '';
     document.getElementById('input-area').style.display = 'block';
+    document.getElementById('start-over').style.display = 'none';
   }
 }
 
