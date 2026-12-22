@@ -41,7 +41,12 @@ exports.handler = async function(event, context) {
     // 504 timeouts during peak periods.
     const isClassify = (mode === 'classify');
     const model = 'claude-haiku-4-5-20251001';
-    const maxTokens = isClassify ? 200 : 2000;
+    // Reading mode needs headroom for the full 5-stanza response with the
+    // infinite-behind imagery and bring-to-others content. The old 2000 cap
+    // was truncating responses mid-stanza_5, which broke JSON parsing
+    // and surfaced as the generic "something went quiet" error for roughly
+    // half the requests.
+    const maxTokens = isClassify ? 200 : 4000;
 
     // Call Anthropic API with the key from environment
     const response = await fetch('https://api.anthropic.com/v1/messages', {
