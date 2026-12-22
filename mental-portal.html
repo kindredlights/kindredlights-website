@@ -1768,21 +1768,44 @@ function buildPortalPDF(data) {
   const TEXT_W = PAGE_W - (MARGIN_X * 2);
   let y = MARGIN_TOP;
 
-  // Letterhead — logo if available
+  // ─── HEADER (letterhead with centered Kindred Lights logo) ──
+  // Logo dimensions: source is 1004x650 (aspect 1.545:1). Display at 1.4" wide
+  // so the aspect ratio is preserved and the logo does not get squished.
+  var logoW_pt = 1.4 * 72;                 // 100.8pt
+  var logoH_pt = logoW_pt * (650 / 1004);  // ~65.2pt
+  var logoX = (PAGE_W - logoW_pt) / 2;
+  var logoY = y - 8;
   if (typeof KL_LOGO_DATA_URI !== 'undefined' && KL_LOGO_DATA_URI) {
     try {
-      doc.addImage(KL_LOGO_DATA_URI, 'JPEG', MARGIN_X, y, 60, 60);
-    } catch(e) {}
+      doc.addImage(KL_LOGO_DATA_URI, 'JPEG', logoX, logoY, logoW_pt, logoH_pt);
+    } catch(imgErr) {
+      console.warn('Logo embed failed; continuing with text header.', imgErr);
+    }
   }
-  doc.setFont('times', 'bold');
-  doc.setFontSize(18);
-  doc.setTextColor(31, 74, 107);
-  doc.text('Your Mental Portal', MARGIN_X + 72, y + 24);
+  y = logoY + logoH_pt + 18;
+
+  // Gold flourish — three asterisks (WinAnsi-safe)
+  doc.setFont('times', 'normal');
+  doc.setFontSize(14);
+  doc.setTextColor(201, 168, 76);  // sacred gold
+  doc.text('* * *', PAGE_W / 2, y, { align: 'center', charSpace: 4 });
+  doc.setTextColor(0, 0, 0);
+  y += 18;
+
+  // Document title
+  doc.setFont('times', 'normal');
+  doc.setFontSize(16);
+  doc.setTextColor(28, 29, 64);  // Midnight Indigo
+  doc.text('Your Mental Portal', PAGE_W / 2, y, { align: 'center' });
+  y += 20;
+
+  // Subtitle
   doc.setFont('times', 'italic');
-  doc.setFontSize(11);
-  doc.setTextColor(100, 100, 100);
-  doc.text('Kindred Lights · kindredlights.org', MARGIN_X + 72, y + 42);
-  y += 90;
+  doc.setFontSize(10.5);
+  doc.setTextColor(120, 120, 120);
+  doc.text('from the Mental Portal  \u00b7  kindredlights.org', PAGE_W / 2, y, { align: 'center' });
+  doc.setTextColor(0, 0, 0);
+  y += 24;
 
   // Aspect header
   if (data.aspect) {
