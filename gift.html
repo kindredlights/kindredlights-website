@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Gift for You | Kindred Lights</title>
+  <meta name="description" content="Free e-books from Kindred Lights — What Happened to US? and Love Heroically. For visitors who picked up a brochure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Lato:wght@300;400;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream: #F4F0EC;
+      --pale-blue: #E1E8F5;
+      --midnight: #1F4A6B;
+      --deep-indigo: #1C1D40;
+      --periwinkle: #adafdf;
+      --gold: #C9A84C;
+      --gold-light: #E8D48A;
+      --gold-dark: #8B6914;
+      --text-dark: #2b2b2b;
+      --text-mid: #4a4a4a;
+      --font-display: "Cinzel", serif;
+      --font-soul: "Cormorant Garamond", serif;
+      --font-body: "Lato", sans-serif;
+      --font-nav: "Raleway", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-body);
+      font-size: 16px;
+      color: var(--text-dark);
+      background: var(--pale-blue);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { text-decoration: none; color: inherit; }
+
+    /* MASTER */
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 28px 72px;
+    }
+
+    /* HEADER */
+    .brand-header {
+      text-align: center;
+      margin-bottom: 44px;
+    }
+    .brand-logo {
+      width: 92px;
+      margin: 0 auto 12px;
+    }
+    .brand-flourish {
+      font-family: var(--font-display);
+      color: var(--gold);
+      letter-spacing: 0.4em;
+      font-size: 0.95rem;
+      margin: 10px 0 0;
+    }
+
+    /* WELCOME */
+    .welcome {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+    .eyebrow {
+      font-family: var(--font-nav);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 16px;
+    }
+    .h1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 600;
+      color: var(--deep-indigo);
+      line-height: 1.2;
+      letter-spacing: 0.02em;
+      margin-bottom: 16px;
+    }
+    .intro-text {
+      font-family: var(--font-soul);
+      font-size: 1.2rem;
+      font-style: italic;
+      color: var(--midnight);
+      max-width: 520px;
+      margin: 0 auto;
+      line-height: 1.55;
+    }
+
+    /* SECTION */
+    .section {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 40px 36px;
+      margin-bottom: 36px;
+      box-shadow: 0 4px 20px rgba(28,29,64,0.08);
+    }
+    .section-label {
+      font-family: var(--font-nav);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      text-align: center;
+      display: block;
+      margin-bottom: 8px;
+    }
+    .section-h {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--deep-indigo);
+      text-align: center;
+      margin-bottom: 8px;
+      letter-spacing: 0.02em;
+    }
+    .section-sub {
+      font-family: var(--font-soul);
+      font-size: 1.1rem;
+      font-style: italic;
+      color: var(--midnight);
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    /* BOOK BLOCK */
+    .book {
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      padding: 24px 0;
+      border-top: 1px solid rgba(60,138,188,0.18);
+    }
+    .book:first-of-type { border-top: none; padding-top: 0; }
+    .book-cover {
+      width: 130px;
+      flex-shrink: 0;
+      border-radius: 4px;
+      box-shadow: 0 4px 16px rgba(28,29,64,0.18);
+    }
+    .book-info { flex: 1; }
+    .book-title {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--deep-indigo);
+      margin-bottom: 4px;
+      letter-spacing: 0.02em;
+    }
+    .book-sub {
+      font-family: var(--font-soul);
+      font-size: 0.98rem;
+      font-style: italic;
+      color: var(--midnight);
+      margin-bottom: 14px;
+    }
+    .book-desc {
+      font-size: 0.92rem;
+      color: var(--text-mid);
+      margin-bottom: 16px;
+      line-height: 1.6;
+    }
+    .btn {
+      display: inline-block;
+      font-family: var(--font-nav);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 12px 22px;
+      border-radius: 4px;
+      transition: background 0.2s, transform 0.15s;
+      cursor: pointer;
+    }
+    .btn-gold {
+      background: var(--gold);
+      color: var(--deep-indigo);
+      border: none;
+    }
+    .btn-gold:hover {
+      background: var(--gold-light);
+      transform: translateY(-1px);
+    }
+    .btn-link {
+      background: transparent;
+      color: var(--midnight);
+      border: 1.5px solid var(--midnight);
+    }
+    .btn-link:hover {
+      background: var(--midnight);
+      color: #fff;
+    }
+    .btn-formats {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* DISCOUNT PRICE BLOCK */
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .price-now {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--deep-indigo);
+    }
+    .price-was {
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--text-mid);
+      text-decoration: line-through;
+    }
+    .price-save {
+      font-family: var(--font-nav);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+    }
+
+    /* URGENCY CALLOUT */
+    .urgency {
+      background: rgba(201,168,76,0.12);
+      border-left: 4px solid var(--gold);
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      border-radius: 4px;
+      text-align: center;
+    }
+    .urgency-text {
+      font-family: var(--font-soul);
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--midnight);
+    }
+    .urgency-strong {
+      font-family: var(--font-body);
+      font-weight: 700;
+      color: var(--deep-indigo);
+    }
+
+    /* READING INSTRUCTIONS */
+    .how-to {
+      background: rgba(225,232,245,0.5);
+      border-radius: 8px;
+      padding: 24px 28px;
+      margin-top: 28px;
+    }
+    .how-to-h {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--deep-indigo);
+      margin-bottom: 16px;
+      letter-spacing: 0.02em;
+    }
+    .how-to-item {
+      margin-bottom: 14px;
+      font-size: 0.92rem;
+      color: var(--text-mid);
+      line-height: 1.6;
+    }
+    .how-to-item:last-child { margin-bottom: 0; }
+    .how-to-item strong {
+      color: var(--deep-indigo);
+      font-weight: 700;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    /* FOOTER */
+    .footer {
+      text-align: center;
+      margin-top: 44px;
+      padding-top: 36px;
+      border-top: 1px solid rgba(60,138,188,0.2);
+    }
+    .footer-flourish {
+      font-family: var(--font-display);
+      color: var(--gold);
+      letter-spacing: 0.4em;
+      margin-bottom: 20px;
+    }
+    .footer-bio {
+      font-family: var(--font-soul);
+      font-size: 0.98rem;
+      font-style: italic;
+      color: var(--text-mid);
+      max-width: 520px;
+      margin: 0 auto 24px;
+      line-height: 1.6;
+    }
+    .footer-link {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      color: var(--midnight);
+      letter-spacing: 0.08em;
+      font-weight: 600;
+      display: inline-block;
+      margin-bottom: 8px;
+    }
+    .footer-link:hover { color: var(--gold-dark); }
+
+    /* RESPONSIVE */
+    @media (max-width: 560px) {
+      .wrap { padding: 32px 18px 48px; }
+      .section { padding: 28px 22px; }
+      .book {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .book-cover { width: 150px; }
+      .btn-formats { justify-content: center; }
+      .price-row { justify-content: center; flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrap">
+
+    <!-- Header -->
+    <div class="brand-header">
+      <img src="images/kindred-lights-logo.png" alt="Kindred Lights" class="brand-logo" onerror="this.style.display='none'" />
+      <p class="brand-flourish">✦ ✦ ✦</p>
+    </div>
+
+    <!-- Welcome -->
+    <div class="welcome">
+      <p class="eyebrow">A Gift for You</p>
+      <h1 class="h1">Thank you for picking up a brochure.</h1>
+      <p class="intro-text">Here are the books &mdash; yours to read, to share, to return to.</p>
+    </div>
+
+    <!-- FREE E-BOOKS SECTION -->
+    <div class="section">
+      <span class="section-label">The Free E-Books</span>
+      <h2 class="section-h">Both Books. On Any Device.</h2>
+      <p class="section-sub">No signup. No strings. Yours.</p>
+
+      <!-- WH2U -->
+      <div class="book">
+        <img src="images/what-happened-to-us-age-of-ego-book-cover.jpg" alt="What Happened to US? book cover" class="book-cover" onerror="this.style.display='none'" />
+        <div class="book-info">
+          <div class="book-title">What Happened to US?</div>
+          <div class="book-sub">From the Age of Ego to the Age of Love</div>
+          <p class="book-desc">The map. The age we're in. How the ego operates at scale &mdash; and the five-step path through it.</p>
+          <div class="btn-formats">
+            <a href="downloads/WhatHappenedToUS.epub" download class="btn btn-gold">Download EPUB</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- LH -->
+      <div class="book">
+        <img src="images/love-heroically-the-five-steps-to-freedom-book-cover.jpg" alt="Love Heroically book cover" class="book-cover" onerror="this.style.display='none'" />
+        <div class="book-info">
+          <div class="book-title">Love Heroically</div>
+          <div class="book-sub">The Five Steps to Freedom</div>
+          <p class="book-desc">The practice manual for the triggered moment. Walks you home to the still point, one trigger at a time.</p>
+          <div class="btn-formats">
+            <a href="downloads/LoveHeroically.epub" download class="btn btn-gold">Download EPUB</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- HOW TO READ -->
+      <div class="how-to">
+        <div class="how-to-h">How to read an EPUB file</div>
+
+        <div class="how-to-item">
+          <strong>iPhone or iPad</strong>
+          Tap the downloaded file. It opens in Apple Books automatically. Lives in your library.
+        </div>
+
+        <div class="how-to-item">
+          <strong>Android</strong>
+          Open <em>Google Play Books</em>. Tap your profile &rarr; Upload files &rarr; pick the downloaded file. Reads in the app from then on.
+        </div>
+
+        <div class="how-to-item">
+          <strong>Kindle</strong>
+          Email the EPUB to your Send-to-Kindle address (find yours at <em>amazon.com/sendtokindle</em>). It arrives on your Kindle in a few minutes.
+        </div>
+
+        <div class="how-to-item">
+          <strong>Mac or PC</strong>
+          Open with Apple Books (Mac), the <em>Thorium</em> reader (free, any OS), or drop it into <em>Calibre</em> for a library.
+        </div>
+
+        <div class="how-to-item" style="font-style:italic; color:var(--text-mid); border-top:1px solid rgba(60,138,188,0.15); padding-top:14px; margin-top:4px;">
+          Having trouble? Email hello@kindredlights.org and we'll help.
+        </div>
+      </div>
+    </div>
+
+    <!-- PAPERBACK SECTION -->
+    <div class="section">
+      <span class="section-label">Prefer Paperback</span>
+      <h2 class="section-h">On Amazon, Expo Weekend Only.</h2>
+      <p class="section-sub">Discounted through February 1, 2027.</p>
+
+      <div class="urgency">
+        <p class="urgency-text">
+          <span class="urgency-strong">Save $5 on each book</span> &mdash; $10 off the pair &mdash; through Feb&nbsp;1.
+        </p>
+      </div>
+
+      <!-- WH2U paperback -->
+      <div class="book">
+        <img src="images/what-happened-to-us-age-of-ego-book-cover.jpg" alt="What Happened to US? paperback" class="book-cover" onerror="this.style.display='none'" />
+        <div class="book-info">
+          <div class="book-title">What Happened to US?</div>
+          <div class="book-sub">From the Age of Ego to the Age of Love</div>
+          <div class="price-row">
+            <span class="price-now">$11.99</span>
+            <span class="price-was">$16.99</span>
+            <span class="price-save">Save $5</span>
+          </div>
+          <a href="https://www.amazon.com/dp/B0H57CDM99" target="_blank" rel="noopener" class="btn btn-link">View on Amazon &rarr;</a>
+        </div>
+      </div>
+
+      <!-- LH paperback -->
+      <div class="book">
+        <img src="images/love-heroically-the-five-steps-to-freedom-book-cover.jpg" alt="Love Heroically paperback" class="book-cover" onerror="this.style.display='none'" />
+        <div class="book-info">
+          <div class="book-title">Love Heroically</div>
+          <div class="book-sub">The Five Steps to Freedom</div>
+          <div class="price-row">
+            <span class="price-now">$9.99</span>
+            <span class="price-was">$14.99</span>
+            <span class="price-save">Save $5</span>
+          </div>
+          <a href="https://www.amazon.com/dp/B0H51LXWWN" target="_blank" rel="noopener" class="btn btn-link">View on Amazon &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <p class="footer-flourish">✦ ✦ ✦</p>
+      <p class="footer-bio">
+        Kindred Lights is an author who has walked, received, and articulated this framework over more than twenty years of interior work.
+      </p>
+      <a href="/" class="footer-link">KindredLights.org &rarr;</a>
+      <p style="font-family: var(--font-nav); font-size: 0.72rem; letter-spacing: 0.18em; color: var(--text-mid); margin-top: 16px; text-transform: uppercase;">
+        <a href="explore.html" style="color:var(--midnight);">Free Help</a>
+        &nbsp;&bull;&nbsp;
+        <a href="trigger-decoder.html" style="color:var(--midnight);">Trigger Decoder</a>
+        &nbsp;&bull;&nbsp;
+        <a href="mental-portal.html" style="color:var(--midnight);">Mental Portal</a>
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>
