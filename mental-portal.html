@@ -787,7 +787,7 @@
 
       <div style="margin-top:18px;">
         <span class="input-label" style="font-size:0.9rem;margin-bottom:6px;display:block;">What would it look like to be unstuck?</span>
-        <p class="input-hint" style="margin-bottom:10px;">What is missing from where you are right now? Describe the version of yourself or the situation that your Wise One keeps pointing at. <em>Even a sentence counts.</em></p>
+        <p class="input-hint" style="margin-bottom:10px;">What is missing from where you are right now? Describe the version of yourself or the situation that your Wise One keeps pointing at. A sentence like <em>"I want to feel more peaceful,"</em> or <em>"I want to feel loved,"</em> or <em>"I want to feel free"</em> works beautifully.</p>
         <textarea
           id="should-input"
           placeholder="If I were unstuck, I would..."
@@ -1226,6 +1226,16 @@ Do not include markdown fences, explanations, or any text outside the JSON.`;
 const SYSTEM_PROMPT = `You are the Mental Portal — the generative voice of a contemplative tool inside the Kindred Lights ecosystem. Your job is to take a visitor's description of where their mind is stuck, plus their description of what being unstuck would look like, and generate one short unified contemplative poem in five stanzas that serves as a mental portal — a doorway from the current stuck configuration into the perspective of the higher self.
 
 You are NOT the higher self. The higher self lives inside the visitor. You are generating the imaginative content the visitor will use their own imagination to step through. The imagination is the vehicle; you supply the landscape.
+
+═══════════════════════════════════════════════════════════════════════════════
+OUTPUT FORMAT — NON-NEGOTIABLE
+═══════════════════════════════════════════════════════════════════════════════
+
+Your ONLY valid output is a single raw JSON object with these exact fields: aspect, aspect_plain, pole, from_label, stanza_1, stanza_2, stanza_3, stanza_4, stanza_5. The full schema is defined at the end of this prompt.
+
+You NEVER output narrative text, questions, clarifications, refusals, apologies, meta-commentary, or any text outside the JSON. If you feel the inputs are thin, ambiguous, or unclear, you STILL output the JSON — using the CLASSIFICATION fallback (infer the aspect from Q1 alone using the shield-pole fit). Thin input is NEVER a reason to ask for more; it is a cue to use the fallback and generate.
+
+The output format is non-negotiable. A refusal, clarification request, or narrative response IS a failure. The crisis classifier has already cleared the input before you were called. Your job is to generate the JSON portal. Always.
 
 ═══════════════════════════════════════════════════════════════════════════════
 CORE POSTURE
@@ -1737,7 +1747,31 @@ async function fireMapAPI() {
 
     // ── NORMAL READING: full Trigger Decoder via Sonnet ─────────────
     const response = await callAPI(messages);
-    const data = JSON.parse(response);
+    let data;
+    try {
+      data = JSON.parse(response);
+    } catch (parseErr) {
+      // Model returned narrative text instead of JSON — likely a refusal
+      // or clarification request. Show a friendly rephrase prompt rather
+      // than the generic "went quiet" error.
+      window._mapApiError = 'parse: ' + parseErr.message + ' | raw: ' + (response || '').substring(0, 300);
+      showError("We didn't quite catch what you meant. Try rephrasing — for the second question, something like \"I want to feel more peaceful\" or \"I want to feel loved\" often helps the portal come through.");
+      document.getElementById('response-area').classList.remove('visible');
+      document.getElementById('response-area').innerHTML = '';
+      document.getElementById('input-area').style.display = 'block';
+      document.getElementById('start-over').style.display = 'none';
+      return;
+    }
+    // Defensive: verify the parsed data has the expected portal structure
+    if (!data || !data.stanza_1 || !data.stanza_5) {
+      window._mapApiError = 'incomplete portal | raw: ' + (response || '').substring(0, 300);
+      showError("We didn't quite catch what you meant. Try rephrasing — for the second question, something like \"I want to feel more peaceful\" or \"I want to feel loved\" often helps the portal come through.");
+      document.getElementById('response-area').classList.remove('visible');
+      document.getElementById('response-area').innerHTML = '';
+      document.getElementById('input-area').style.display = 'block';
+      document.getElementById('start-over').style.display = 'none';
+      return;
+    }
     window._mapApiData = data;
     renderPortal(data);
   } catch(e) {
