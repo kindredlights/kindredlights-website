@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sovereignty — Cutting the Invisible Bonds — Kindred Lights</title>
+  <meta name="description" content="You have been feeling something is wrong. Something arranged the way adult life is, that does not match what your soul knows it could be. This book names it — the collective programming, aspect by aspect." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Lato:wght@300;400;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    
+    img { height: auto; max-width: 100%; }
+    :root {
+      /* THE SKY SYSTEM */
+      --sky-bold:      #4F9AD4;
+      --sky-shadow:    #1F4A6B;
+      --sky-dusk:      #345878;
+      --cloud:         #F4F8FB;
+      --gold:          #C9A84C;
+      --gold-light:    #E8D48A;
+      --gold-dark:     #8B6914;
+      --text-body:     #2B2B2B;
+      --text-deep:     #0F2A4A;
+      --text-on-sky:   rgba(247,243,238,0.92);
+      /* LEGACY ALIASES — keep old refs working */
+      --cream:         var(--cloud);
+      --cream-dark:    var(--cloud);
+      --midnight:      var(--sky-shadow);
+      --deep-sky:      var(--sky-dusk);
+      --deep-blue:     #81A8CB;
+      --periwinkle:    #adafdf;
+      --lavender:      #d3b6e2;
+      --text-dark:     #2b2b2b;
+      --text-mid:      #4a4a4a;
+      --font-display: "Cinzel", serif; --font-soul: "Cormorant Garamond", serif;
+      --font-body: "Lato", sans-serif; --font-nav: "Raleway", sans-serif;
+      --nav-h: 64px; --max: 1100px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); font-size: 16px; color: var(--text-dark); background: var(--sky-bold); overflow-x: hidden; line-height: 1.6; }
+    img { display: block; max-width: 100%; } a { text-decoration: none; color: inherit; }
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+    .reveal.d1 { transition-delay: 0.1s; } .reveal.d2 { transition-delay: 0.2s; } .reveal.d3 { transition-delay: 0.3s; }
+
+    /* NAV */
+    #main-nav { position: fixed; top: 0; left: 0; right: 0; height: var(--nav-h); background: #E1E8F5; border-bottom: 1px solid rgba(201,168,76,0.25); z-index: 900; display: flex; align-items: center; padding: 0 32px; transition: box-shadow 0.3s; }
+    #main-nav.scrolled { box-shadow: 0 4px 28px rgba(15,34,53,0.12); }
+    .nav-brand { display: flex; align-items: center; gap: 12px; margin-right: 40px; flex-shrink: 0; text-decoration: none; }
+    .nav-brand-logo { width: 56px; height: 56px; object-fit: contain; display: block; }
+    .nav-brand-text { font-family: var(--font-display); font-size: 0.78rem; font-weight: 400; letter-spacing: 0.22em; color: var(--midnight); text-transform: uppercase; line-height: 1.4; text-align: left; white-space: nowrap; }
+    .nav-brand-text em { color: var(--gold-dark); font-style: normal; display: block; }
+    .nav-links { display: flex; align-items: center; gap: 0; flex: 1; list-style: none; }
+    .nav-item { position: relative; }
+    .nav-link { display: block; font-family: var(--font-nav); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sky-shadow); padding: 0 18px; line-height: var(--nav-h); white-space: nowrap; transition: color 0.2s; position: relative; }
+    .nav-link { line-height: 1.18 !important; padding-top: 0 !important; padding-bottom: 0 !important; display: flex !important; align-items: center; justify-content: center; text-align: center; height: var(--nav-h); }
+    .nav-link br { display: block; }
+    .nav-link:hover, .nav-link.active { color: var(--gold-dark); }
+    .nav-link::after { content: ""; position: absolute; bottom: 0; left: 18px; right: 18px; height: 2px; background: var(--gold); transform: scaleX(0); transition: transform 0.25s; }
+    .nav-link:hover::after, .nav-link.active::after { transform: scaleX(1); }
+    .nav-panel { position: absolute; top: var(--nav-h); left: 50%; transform: translateX(-50%) translateY(6px); background: var(--deep-sky); border: 1px solid rgba(201,168,76,0.15); border-top: 2px solid var(--gold); padding: 22px 24px 20px; width: 240px; opacity: 0; pointer-events: none; transition: opacity 0.2s, transform 0.2s; z-index: 50; }
+    .nav-item:hover .nav-panel { opacity: 1; pointer-events: all; transform: translateX(-50%) translateY(0); }
+    .panel-role { font-family: var(--font-nav); font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 6px; }
+    .panel-title { font-family: var(--font-display); font-size: 1rem; font-weight: 600; color: var(--cream); margin-bottom: 8px; letter-spacing: 0.03em; }
+    .panel-desc { font-family: var(--font-body); font-size: 0.88rem; color: rgba(247,243,238,0.65); line-height: 1.55; margin-bottom: 12px; }
+    .panel-link { font-family: var(--font-nav); font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); transition: color 0.2s; }
+    .panel-link:hover { color: var(--gold-light); }
+    .nav-has-dropdown { position: relative; }
+    .nav-dropdown { position: absolute; top: var(--nav-h); left: 0; background: var(--deep-sky); border-top: 2px solid var(--gold); border-radius: 0 0 4px 4px; min-width: 220px; opacity: 0; pointer-events: none; transform: translateY(6px); transition: opacity 0.2s, transform 0.2s; z-index: 50; }
+    .nav-has-dropdown:hover .nav-dropdown { opacity: 1; pointer-events: all; transform: translateY(0); }
+    .nav-has-dropdown .nav-panel { display: none !important; }
+    .dropdown-label { display: block; font-family: var(--font-nav); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); padding: 12px 20px 6px; border-top: 1px solid rgba(255,255,255,0.08); margin-top: 4px; }
+    .dropdown-label:first-child { border-top: none; margin-top: 0; }
+    .dropdown-link { display: block; font-family: var(--font-nav); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(247,243,238,0.75); padding: 14px 20px; border-bottom: 1px solid rgba(255,255,255,0.06); transition: color 0.2s, background 0.2s; }
+    .dropdown-link:last-child { border-bottom: none; }
+    .dropdown-link:hover { color: var(--gold); background: rgba(255,255,255,0.04); }
+    .mobile-nav { display: none; position: fixed; top: 0; left: 0; right: 0; height: 58px; background: #E1E8F5; border-bottom: 1px solid rgba(201,168,76,0.25); z-index: 900; align-items: center; padding: 0 20px; justify-content: space-between; }
+    .mobile-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .mob-brand-logo { width: 40px; height: 40px; object-fit: contain; display: block; }
+    .mob-brand-text { font-family: var(--font-display); font-size: 0.75rem; letter-spacing: 0.2em; color: var(--midnight); line-height: 1.3; }
+    .mob-brand-text em { color: var(--gold-dark); font-style: normal; }
+    .hamburger { background: none; border: none; cursor: pointer; padding: 4px; display: flex; flex-direction: column; gap: 5px; }
+    .hamburger span { display: block; width: 22px; height: 1.5px; background: var(--midnight); transition: all 0.3s; }
+    .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(4px,4px); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(4px,-4px); }
+    #mobile-menu { display: none; position: fixed; top: 58px; left: 0; right: 0; bottom: 0; background: var(--deep-sky); z-index: 850; overflow-y: auto; padding: 32px 24px; }
+    #mobile-menu.open { display: block; }
+    .mob-link { display: block; font-family: var(--font-nav); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--cream); padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.06); transition: color 0.2s; }
+    .mob-link:hover, .mob-link.gold { color: var(--gold); }
+    .mob-link br { display: none; }
+
+    /* TIP */
+    .tip { border-bottom: 1px dotted var(--gold); cursor: help; position: relative; }
+    .tip-box { display: none; position: absolute; bottom: 130%; left: 50%; transform: translateX(-50%); background: var(--deep-sky); color: var(--cream); font-family: var(--font-body); font-size: 0.9rem; line-height: 1.55; padding: 12px 16px; border-radius: 2px; border-top: 2px solid var(--gold); width: 280px; z-index: 200; pointer-events: none; font-weight: 400; letter-spacing: normal; text-transform: none; }
+    .tip:hover .tip-box, .tip:focus .tip-box, .tip:focus-within .tip-box { display: block; }
+
+    /* PAGE HEADER */
+    .page-header {
+      padding-top: calc(var(--nav-h) + 48px);
+      padding-bottom: 40px;
+      padding-left: 32px; padding-right: 32px;
+      background: var(--sky-bold);
+      position: relative; overflow: hidden;
+    }
+    .page-header-bg { display: none; }
+    .page-header-inner { max-width: 820px; margin: 0 auto; position: relative; z-index: 1; text-align: center; }
+    .eyebrow { font-family: var(--font-nav); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-light); display: block; margin-bottom: 16px; }
+    .header-title { font-family: var(--font-display); font-size: clamp(1.8rem,4vw,3rem); font-weight: 600; color: #FFFFFF; letter-spacing: 0.04em; line-height: 1.15; margin-bottom: 22px; }
+    .header-lede { font-family: var(--font-soul); font-size: clamp(1.15rem,1.8vw,1.38rem); color: var(--text-on-sky); line-height: 1.58; font-style: italic; font-weight: 400; max-width: 720px; margin: 0 auto; }
+
+    /* CONTENT SECTIONS — continuous sky, no banding */
+    section { padding: 56px 32px; background: var(--sky-bold); }
+    section:first-of-type { padding-top: 32px; }
+    .section-inner { max-width: 780px; margin: 0 auto; }
+    .section-label { font-family: var(--font-nav); font-size: 0.75rem; letter-spacing: 0.36em; text-transform: uppercase; color: var(--gold-light); display: block; margin-bottom: 8px; }
+    .section-title { font-family: var(--font-display); font-size: clamp(1.4rem,2.6vw,2.1rem); font-weight: 600; color: #FFFFFF; letter-spacing: 0.04em; line-height: 1.2; margin-bottom: 24px; }
+    .section-rule { width: 48px; height: 2px; background: var(--gold); margin-bottom: 28px; }
+    p.body { font-family: var(--font-body); font-size: 1.06rem; color: var(--text-on-sky); line-height: 1.82; margin-bottom: 20px; }
+    p.body em { color: var(--gold-light); font-style: italic; }
+    p.body strong { color: #FFFFFF; font-weight: 600; }
+    .pull { font-family: var(--font-soul); font-size: 1.25rem; color: #FFFFFF; line-height: 1.68; border-left: 3px solid var(--gold-light); padding-left: 22px; margin: 32px 0; font-style: italic; }
+    .italic-whisper { font-family: var(--font-soul); font-size: 1.18rem; color: var(--text-on-sky); line-height: 1.58; font-style: italic; margin: 24px 0 20px; }
+
+    /* STORY BLOCK — BFF voice rendered as cloud card on sky */
+    .story-block {
+      background: var(--cloud);
+      border-left: 4px solid var(--gold);
+      padding: 32px 36px;
+      margin: 32px 0;
+      border-radius: 8px;
+      box-shadow: 0 6px 22px rgba(15,34,53,0.12);
+    }
+    .story-block p {
+      font-family: var(--font-soul);
+      font-size: 1.18rem;
+      line-height: 1.72;
+      color: var(--text-deep);
+      margin-bottom: 18px;
+    }
+    .story-block p:last-child { margin-bottom: 0; }
+    .story-block p em { color: var(--sky-shadow); font-style: italic; }
+
+    /* GRAPHIC BLOCKS — cloud cards */
+    .graphic-wrap { margin: 40px 0 28px; background: var(--cloud); border-radius: 8px; padding: 24px; box-shadow: 0 6px 22px rgba(15,34,53,0.12); }
+    .graphic-wrap img { width: 100%; height: auto; border-radius: 4px; }
+    .graphic-caption { font-family: var(--font-nav); font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-deep); text-align: center; margin-top: 16px; }
+
+    /* BBS FEATURE — Beyond Blame & Shame book feature on sky */
+    .bbs-feature { background: var(--sky-bold); padding: 64px 32px; }
+    .bbs-feature-inner { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: 300px 1fr; gap: 64px; align-items: center; }
+    .bbs-cover-wrap { position: relative; }
+    .bbs-cover { width: 100%; border-radius: 8px; box-shadow: 0 22px 60px rgba(15,34,53,0.45), 0 0 0 1px rgba(255,255,255,0.08); display: block; }
+    .bbs-copy .section-label { color: var(--gold-light); }
+    .bbs-copy h2 { font-family: var(--font-display); font-size: clamp(1.6rem,3vw,2.2rem); font-weight: 600; color: #FFFFFF; letter-spacing: 0.04em; line-height: 1.2; margin-bottom: 6px; }
+    .bbs-copy .bbs-subtitle { font-family: var(--font-soul); font-size: 1.22rem; font-style: italic; color: var(--gold-light); display: block; margin-bottom: 6px; }
+    .bbs-copy .bbs-kind { font-family: var(--font-nav); font-size: 0.75rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--text-on-sky); display: block; margin-bottom: 18px; }
+    .bbs-copy .bbs-rule { width: 48px; height: 2px; background: var(--gold); margin-bottom: 22px; }
+    .bbs-copy p { font-family: var(--font-body); font-size: 1.02rem; color: var(--text-on-sky); line-height: 1.82; margin-bottom: 18px; }
+    .bbs-buttons { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 22px; }
+    .btn-gold { font-family: var(--font-nav); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 13px 26px; background: var(--gold); color: var(--sky-shadow); border-radius: 4px; display: inline-block; box-shadow: 0 4px 18px rgba(201,168,76,0.3); transition: background 0.2s, transform 0.15s; }
+    .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); }
+    .btn-outline { font-family: var(--font-nav); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 12px 22px; border: 1px solid rgba(255,255,255,0.5); color: #FFFFFF; border-radius: 4px; display: inline-block; background: rgba(255,255,255,0.12); transition: border-color 0.2s, color 0.2s, background 0.2s; }
+    .btn-outline:hover { border-color: var(--gold-light); color: var(--gold-light); background: rgba(255,255,255,0.22); }
+    .bbs-availability { font-family: var(--font-nav); font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: #FFFFFF; display: inline-flex; align-items: center; padding: 8px 14px; background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.4); border-radius: 3px; }
+
+    /* NEXT DOOR BAND — voice on sky */
+    .next-band { background: var(--sky-bold); padding: 64px 32px; position: relative; overflow: hidden; }
+    .next-band-bg { display: none; }
+    .next-inner { max-width: 820px; margin: 0 auto; position: relative; z-index: 1; text-align: center; }
+    .next-inner .eyebrow { color: var(--gold-light); margin-bottom: 12px; }
+    .next-title { font-family: var(--font-display); font-size: clamp(1.4rem,2.8vw,2rem); font-weight: 600; color: #FFFFFF; letter-spacing: 0.04em; line-height: 1.25; margin-bottom: 18px; }
+    .next-copy { font-family: var(--font-body); font-size: 1.04rem; color: var(--text-on-sky); line-height: 1.78; max-width: 640px; margin: 0 auto 32px; }
+    .next-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn-outline-cream { font-family: var(--font-nav); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 13px 26px; border: 1px solid rgba(255,255,255,0.5); color: #FFFFFF; background: rgba(255,255,255,0.12); border-radius: 4px; display: inline-block; transition: border-color 0.2s, color 0.2s, background 0.2s; }
+    .btn-outline-cream:hover { border-color: var(--gold-light); color: var(--gold-light); background: rgba(255,255,255,0.22); }
+
+    /* FOOTER */
+    footer { background: var(--sky-dusk); padding: 48px 32px 28px; border-top: 1px solid rgba(201,168,76,0.1); }
+    .foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; max-width: var(--max); margin: 0 auto; padding-bottom: 32px; border-bottom: 1px solid rgba(255,255,255,0.06); margin-bottom: 20px; }
+    .foot-brand { font-family: var(--font-display); font-size: 0.84rem; letter-spacing: 0.24em; color: #fff; margin-bottom: 8px; }
+    .foot-brand em { color: var(--gold); font-style: normal; }
+    .foot-tag p { font-family: var(--font-body); font-size: 0.92rem; color: rgba(255,255,255,0.36); line-height: 1.9; }
+    .foot-h { font-family: var(--font-nav); font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(201,168,76,0.6); margin-bottom: 14px; }
+    .foot-links { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .foot-links a { font-family: var(--font-body); font-size: 0.92rem; color: rgba(255,255,255,0.36); transition: color 0.2s; }
+    .foot-links a:hover { color: var(--gold); }
+    .foot-bottom { max-width: var(--max); margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+    .foot-copy { font-family: var(--font-nav); font-size: 0.75rem; color: rgba(255,255,255,0.2); }
+    .foot-sigil { font-family: var(--font-display); font-size: 0.75rem; letter-spacing: 0.18em; color: rgba(201,168,76,0.28); }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .bbs-feature-inner { grid-template-columns: 220px 1fr; gap: 40px; }
+    }
+    @media (max-width: 768px) {
+      #main-nav { display: none; } .mobile-nav { display: flex; }
+      section { padding: 48px 24px; }
+      .page-header { padding-top: calc(58px + 32px); padding-bottom: 28px; padding-left: 24px; padding-right: 24px; }
+      .next-band { padding: 48px 24px; }
+      .graphic-wrap { padding: 14px; }
+      .story-block { padding: 24px 22px; }
+      .story-block p { font-size: 1.08rem; }
+      .bbs-feature { padding: 56px 24px; }
+      .bbs-feature-inner { grid-template-columns: 1fr; gap: 32px; text-align: center; }
+      .bbs-cover-wrap { max-width: 240px; margin: 0 auto; }
+      .bbs-buttons { justify-content: center; }
+      .foot-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+      .next-buttons { flex-direction: column; align-items: center; }
+    }
+    @media (max-width: 480px) {
+      .foot-grid { grid-template-columns: 1fr; gap: 24px; }
+    }
+    /* Forthcoming-book note — cloud card with cover thumbnail */
+    .forthcoming-note { background: var(--sky-bold); padding: 32px 32px; }
+    .forthcoming-note-inner { max-width: 720px; margin: 0 auto; display: grid; grid-template-columns: 90px 1fr; gap: 28px; align-items: start; background: var(--cloud); border-left: 3px solid var(--gold); padding: 24px 28px; border-radius: 8px; box-shadow: 0 6px 22px rgba(15,34,53,0.12); }
+    .forthcoming-note-cover { width: 90px; height: auto; aspect-ratio: 1333 / 2000; object-fit: cover; box-shadow: 0 4px 16px rgba(15,34,53,0.20); border-radius: 2px; }
+    .forthcoming-note-text { font-family: var(--font-body, "Lato", sans-serif); }
+    .forthcoming-note-text .eyebrow { display: block; font-family: var(--font-nav, "Raleway", sans-serif); font-size: 0.75rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 12px; }
+    .forthcoming-note-text p { font-size: 0.96rem; color: var(--text-deep); line-height: 1.78; margin: 0 0 10px 0; }
+    .forthcoming-note-text p:last-child { margin-bottom: 0; }
+    .forthcoming-note-text em { color: var(--sky-shadow); font-style: italic; }
+    .forthcoming-note-cta { display: inline-block; margin-top: 14px; font-family: var(--font-nav, "Raleway", sans-serif); font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-dark); border-bottom: 1px solid rgba(184,134,11,0.5); padding-bottom: 1px; text-decoration: none; transition: color 0.2s ease, border-color 0.2s ease; }
+    .forthcoming-note-cta:hover { color: var(--sky-shadow); border-bottom-color: var(--sky-shadow); }
+    @media (max-width: 640px) {
+      .forthcoming-note-inner { grid-template-columns: 1fr; padding-left: 24px; }
+      .forthcoming-note-cover { width: 80px; margin-bottom: 4px; }
+    }
+
+    /* ═══ BOOK SHELF ═══ */
+    .book-shelf-section { background: var(--sky-bold); padding: 40px 24px 28px 24px; }
+    .book-shelf-inner { max-width: 780px; margin: 0 auto; text-align: center; }
+    .book-shelf-eyebrow { display: block; font-family: var(--font-nav, "Raleway", sans-serif); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 28px; }
+    .book-shelf { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 28px; align-items: end; margin-bottom: 8px; }
+    .shelf-book { display: flex; flex-direction: column; align-items: center; text-decoration: none; opacity: 0.72; transition: opacity 0.3s ease, transform 0.3s ease; }
+    .shelf-book:hover { opacity: 1; transform: translateY(-4px); }
+    .shelf-book img { width: 100%; max-width: 130px; height: auto; aspect-ratio: 1333 / 2000; object-fit: cover; box-shadow: 0 8px 20px rgba(15, 34, 53, 0.4); border-radius: 3px; margin-bottom: 14px; }
+    .shelf-book-num { font-family: var(--font-nav, "Raleway", sans-serif); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 4px; }
+    .shelf-book-title { font-family: var(--font-soul, "Cormorant Garamond", serif); font-size: 0.95rem; font-style: italic; color: var(--cloud); line-height: 1.3; }
+    .shelf-book-current { opacity: 1; }
+    .shelf-book-current img { max-width: 155px; box-shadow: 0 12px 32px rgba(15, 34, 53, 0.55), 0 0 0 2px var(--gold), 0 0 28px rgba(201, 168, 76, 0.4); }
+    .shelf-book-current .shelf-book-num { color: var(--gold); }
+    .shelf-book-current .shelf-book-title { color: #fff; }
+    .book-shelf-line { max-width: 560px; margin: 20px auto 0 auto; height: 2px; background: linear-gradient(to right, transparent, rgba(201, 168, 76, 0.35), transparent); }
+    @media (max-width: 640px) {
+      .book-shelf-section { padding: 28px 16px 20px 16px; }
+      .book-shelf { gap: 14px; }
+      .book-shelf-eyebrow { font-size: 0.62rem; margin-bottom: 20px; }
+      .shelf-book img { max-width: 90px; margin-bottom: 10px; }
+      .shelf-book-current img { max-width: 105px; }
+      .shelf-book-num { font-size: 0.56rem; letter-spacing: 0.18em; }
+      .shelf-book-title { font-size: 0.78rem; }
+    }
+
+  
+    /* NAV-FIX-2026-05-12c */
+    .nav-brand { display: flex !important; align-items: center !important; gap: 12px !important; text-decoration: none !important; border: none !important; }
+    .nav-brand:hover { border: none !important; text-decoration: none !important; }
+    .nav-brand-text em { color: #8B6914 !important; }
+    .mobile-brand { display: flex !important; align-items: center !important; gap: 10px !important; text-decoration: none !important; border: none !important; }
+    .mob-brand-text em { color: #8B6914 !important; }
+    /* END NAV-FIX */
+
+  </style>
+
+
+  <!-- JSON-LD: WebPage + Breadcrumbs -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "The Truth of Who You Are — Room Five",
+    "url": "https://kindredlights.org/explore-truth",
+    "isPartOf": { "@type": "WebSite", "name": "Kindred Lights", "url": "https://kindredlights.org" },
+    "primaryImageOfPage": "https://kindredlights.org/images/beyond-blame-and-shame-the-truth-of-who-you-are-book-cover.jpg",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Kindred Lights", "item": "https://kindredlights.org" },
+        { "@type": "ListItem", "position": 2, "name": "Explore", "item": "https://kindredlights.org/explore" },
+        { "@type": "ListItem", "position": 3, "name": "The Truth of Who You Are", "item": "https://kindredlights.org/explore-truth" }
+      ]
+    }
+  }
+  </script>
+
+  <!-- JSON-LD: Book — Beyond Blame and Shame -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "Beyond Blame and Shame",
+    "alternateName": "Beyond Blame and Shame: The Truth of Who You Are",
+    "author": { "@type": "Person", "name": "Kindred Lights", "url": "https://kindredlights.org/about" },
+    "publisher": { "@type": "Organization", "name": "Kindred Lights", "url": "https://kindredlights.org" },
+    "bookFormat": "Paperback",
+    "inLanguage": "en",
+    "url": "https://kindredlights.org/explore-truth",
+    "image": {
+      "@type": "ImageObject",
+      "contentUrl": "https://kindredlights.org/images/beyond-blame-and-shame-the-truth-of-who-you-are-book-cover.jpg",
+      "creator": { "@type": "Person", "name": "Kindred Lights" },
+      "copyrightNotice": "© 2026 Kindred Lights. All rights reserved."
+    },
+    "description": "The third book in The Hero's Path of Love. The Eight Exalted Aspects — the truth of who you are at the level where shame cannot reach.",
+    "keywords": "Beyond Blame and Shame, Truth of Who You Are, Eight Aspects, Exalted Aspects, The Hero's Path of Love, Sir Ego, the Wise One, Kindred Lights"
+  }
+  </script>
+
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <a href="index.html" class="nav-brand"><img src="images/kindred-lights-heart-sigil.png" alt="Kindred Lights" class="nav-brand-logo" /><span class="nav-brand-text">Kindred<em>Lights</em></span></a>
+  <ul class="nav-links">
+    <li class="nav-item" data-nav="home"><a href="index.html" class="nav-link">Home</a><div class="nav-panel"><span class="panel-role">The Portal</span><div class="panel-title">Kindred Lights</div><p class="panel-desc">Your heart is the portal. Love is the path.</p><a href="index.html" class="panel-link">Enter →</a></div></li>
+    <li class="nav-item" data-nav="decoder"><a href="https://kindredlights.org/decoder" target="_blank" rel="noopener noreferrer" class="nav-link" style="color:var(--gold-dark)">Trigger Decoder</a><div class="nav-panel"><span class="panel-role">Feel Lost?</span><div class="panel-title">The Trigger Decoder</div><p class="panel-desc">Try the free Trigger Decoder when you feel lost. Five minutes.</p><a href="https://kindredlights.org/decoder" target="_blank" rel="noopener noreferrer" class="panel-link">Try It Free →</a></div></li>
+    <li class="nav-item" data-nav="mental-portal"><a href="mental-portal.html" class="nav-link" style="color:var(--gold-dark)">Mental Portal</a><div class="nav-panel"><span class="panel-role">Doorway Out of Stuck</span><div class="panel-title">The Mental Portal</div><p class="panel-desc">A short contemplative piece written fresh for your situation — your mind steps from the ego's loop into your Wise One's perspective.</p><a href="mental-portal.html" class="panel-link">Create Yours →</a></div></li>
+    <li class="nav-item nav-has-dropdown" data-nav="explore"><a href="explore.html" class="nav-link active">Free Help ▾</a>
+      <div class="nav-dropdown" style="min-width:260px;">
+        <a href="explore.html" class="dropdown-link">The Exploratorium (Lobby)</a>
+        <a href="ageofego.html" class="dropdown-link">What Happened to US?</a>
+        <a href="explore-triggers.html" class="dropdown-link">About Triggers</a>
+        <a href="explore-sir-ego.html" class="dropdown-link">Sir Ego &amp; the Wise One</a>
+        <a href="explore-emotions.html" class="dropdown-link">Unlocking the Power of Emotions</a>
+        <a href="love-heroically.html" class="dropdown-link">Love Heroically</a>
+        <a href="explore-truth.html" class="dropdown-link">Beyond Blame &amp; Shame</a>
+        <a href="luminology-glossary.html" class="dropdown-link">Luminology</a>
+      </div>
+    </li>
+    <li class="nav-item nav-has-dropdown" data-nav="series"><a href="#" class="nav-link">Buy Books ▾</a>
+      <div class="nav-dropdown" style="min-width:280px;">
+        <span class="dropdown-label">Available Now</span>
+        <a href="ageofego.html" class="dropdown-link">What Happened to US?</a>
+        <a href="love-heroically.html" class="dropdown-link">Love Heroically</a>
+        <span class="dropdown-label">Coming Soon</span>
+        <a href="exalted-quest.html" class="dropdown-link">Exalted Quest — The Memoir</a>
+        <a href="explore-truth.html" class="dropdown-link">Beyond Blame &amp; Shame</a>
+        <a href="luminology-glossary.html" class="dropdown-link">Luminology</a>
+      </div>
+    </li>
+    <li class="nav-item nav-has-dropdown" data-nav="verticals"><a href="#" class="nav-link">What's Your<br>Problem? ▾</a>
+      <div class="nav-dropdown">
+        <a href="acim.html" class="dropdown-link">A Course in Miracles</a>
+        <a href="addiction.html" class="dropdown-link">Addiction &amp; Sobriety</a>
+        <a href="anxiety.html" class="dropdown-link">Anxiety</a>
+        <a href="grief.html" class="dropdown-link">Grief &amp; Loss</a>
+        <a href="forgiveness.html" class="dropdown-link">Guilt, Blame &amp; Shame</a>
+        <a href="health.html" class="dropdown-link">Health Crisis</a>
+        <a href="narc.html" class="dropdown-link">Narcissistic Abuse</a>
+        <a href="parenting.html" class="dropdown-link">Parenting Triggers</a>
+        <a href="awakening.html" class="dropdown-link">Spiritual Awakening</a>
+        <a href="empath.html" class="dropdown-link">The Empath Alchemist</a>
+        <a href="untethered.html" class="dropdown-link">The Untethered Soul</a>
+        <a href="work.html" class="dropdown-link">Work &amp; Workplace</a>
+        <a href="world.html" class="dropdown-link">World Events</a>
+      </div>
+    </li>
+    <li class="nav-item" data-nav="circle"><a href="circle.html" class="nav-link">Circle</a><div class="nav-panel"><span class="panel-role">The Community</span><div class="panel-title">A Circle of Kindred Lights</div><p class="panel-desc">We are all Kindred Lights. Walking the Five Steps together, hand in hand.</p><a href="circle.html" class="panel-link">Step In →</a></div></li>
+    <li class="nav-item" data-nav="about"><a href="about.html" class="nav-link">About</a><div class="nav-panel"><span class="panel-role">A Life, Not a Degree</span><div class="panel-title">Kindred Lights</div><p class="panel-desc">Three DUIs to the Thanksgiving table. You can't get here from there.</p><a href="about.html" class="panel-link">Read More →</a></div></li>
+  </ul>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav">
+  <a href="index.html" class="mobile-brand"><img src="images/kindred-lights-heart-sigil.png" alt="Kindred Lights" class="mob-brand-logo" /><span class="mob-brand-text">Kindred <em>Lights</em></span></a>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div>
+<div id="mobile-menu">
+  <a href="index.html" class="mob-link" data-mob="home">Home</a>
+  <a href="https://kindredlights.org/decoder" target="_blank" rel="noopener noreferrer" class="mob-link gold" data-mob="decoder">✦ Trigger Decoder — Free</a>
+  <a href="mental-portal.html" class="mob-link gold" data-mob="mental-portal">✦ Mental Portal — Free</a>
+  <a href="explore.html" class="mob-link" data-mob="explore">Free Help</a>
+  <a href="ageofego.html" class="mob-link" data-mob="ageofego-room">&nbsp;&nbsp;· What Happened to US?</a>
+  <a href="explore-triggers.html" class="mob-link" data-mob="triggers-room">&nbsp;&nbsp;· About Triggers</a>
+  <a href="explore-sir-ego.html" class="mob-link" data-mob="sir-ego-room">&nbsp;&nbsp;· Sir Ego &amp; the Wise One</a>
+  <a href="explore-emotions.html" class="mob-link" data-mob="emotions-room">&nbsp;&nbsp;· Power of Emotions</a>
+  <a href="love-heroically.html" class="mob-link" data-mob="lh-room">&nbsp;&nbsp;· Love Heroically</a>
+  <a href="explore-truth.html" class="mob-link" data-mob="bbs-room">&nbsp;&nbsp;· Beyond Blame &amp; Shame</a>
+  <a href="luminology-glossary.html" class="mob-link" data-mob="luminology-room">&nbsp;&nbsp;· Luminology</a>
+  <a href="#" class="mob-link" data-mob="series" onclick="return false;">Buy Books</a>
+  <a href="love-heroically.html" class="mob-link" data-mob="lh">&nbsp;&nbsp;· Love Heroically</a>
+  <a href="explore-truth.html" class="mob-link" data-mob="bbs">&nbsp;&nbsp;· Beyond Blame &amp; Shame</a>
+  <a href="luminology-glossary.html" class="mob-link" data-mob="luminology">&nbsp;&nbsp;· Luminology</a>
+  <a href="ageofego.html" class="mob-link" data-mob="ageofego-series">&nbsp;&nbsp;· What Happened to US?</a>
+  <a href="exalted-quest.html" class="mob-link" data-mob="eq">&nbsp;&nbsp;· Exalted Quest</a>
+  <a href="acim.html" class="mob-link" data-mob="acim">&nbsp;&nbsp;· A Course in Miracles</a>
+  <a href="addiction.html" class="mob-link" data-mob="addiction">&nbsp;&nbsp;· Addiction &amp; Sobriety</a>
+  <a href="anxiety.html" class="mob-link" data-mob="anxiety">&nbsp;&nbsp;· Anxiety</a>
+  <a href="grief.html" class="mob-link" data-mob="grief">&nbsp;&nbsp;· Grief &amp; Loss</a>
+  <a href="forgiveness.html" class="mob-link" data-mob="forgiveness">&nbsp;&nbsp;· Guilt, Blame &amp; Shame</a>
+  <a href="health.html" class="mob-link" data-mob="health">&nbsp;&nbsp;· Health Crisis</a>
+  <a href="narc.html" class="mob-link" data-mob="narc">&nbsp;&nbsp;· Narcissistic Abuse</a>
+  <a href="parenting.html" class="mob-link" data-mob="parenting">&nbsp;&nbsp;· Parenting Triggers</a>
+  <a href="awakening.html" class="mob-link" data-mob="awakening">&nbsp;&nbsp;· Spiritual Awakening</a>
+  <a href="empath.html" class="mob-link" data-mob="empath">&nbsp;&nbsp;· The Empath Alchemist</a>
+  <a href="untethered.html" class="mob-link" data-mob="untethered">&nbsp;&nbsp;· The Untethered Soul</a>
+  <a href="work.html" class="mob-link" data-mob="work">&nbsp;&nbsp;· Work &amp; Workplace</a>
+  <a href="world.html" class="mob-link" data-mob="world">&nbsp;&nbsp;· World Events</a>
+  <a href="circle.html" class="mob-link" data-mob="circle">Circle</a>
+  <a href="about.html" class="mob-link" data-mob="about">About</a>
+</div>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="page-header-bg"></div>
+  <div class="page-header-inner">
+    <span class="eyebrow reveal">The Seeing Book</span>
+    <h1 class="header-title reveal d1">Sovereignty</h1>
+    <p class="header-lede reveal d2">You have been feeling something is wrong. Something arranged the way adult life is, that does not match what your soul knows it could be. This page names what the arrangement is, aspect by aspect.</p>
+  </div>
+</div>
+<!-- FORTHCOMING BOOK NOTE -->
+<section class="forthcoming-note">
+  <div class="forthcoming-note-inner reveal" style="grid-template-columns: 1fr;">
+    <div class="forthcoming-note-text">
+      <span class="eyebrow">A note from Kindred Lights</span>
+      <p>This page is the overview of <em>Sovereignty &mdash; Cutting the Invisible Bonds</em>, forthcoming. The book meets readers who can feel that something has been arranged against what they love and value, but who have not been able to name it. It is the seeing book &mdash; the companion to <em>What Happened to US?</em> at the collective-programming scale.</p>
+      <p>What follows is the main idea, and a short paragraph on each of the eight aspects showing how the specific collective programming for that aspect gets installed and what it covers over. The book walks each one in full.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- OPENING -->
+<section>
+  <div class="section-inner reveal">
+    <span class="section-label">What We Have Been Inside Of</span>
+    <h2 class="section-title">Something has been arranged.</h2>
+    <div class="section-rule"></div>
+    <p class="body">You have been feeling something is wrong. Not something you can point at specifically. Not something with a clear name. Just the interior state where the way things are does not match what your soul knows things could be. Where the exhaustion of ordinary adult life feels excessive for what ordinary adult life is producing. Where the arrangements you live inside &mdash; economic, political, professional, social &mdash; feel arranged <em>against</em> what you actually love and value.</p>
+    <p class="body">You have been feeling this for years. Maybe decades. And you have been mostly quiet about it, because when you have tried to name it, the naming has been received as complaining, as being negative, as failing to appreciate what you have, or as conspiracy thinking. So you have kept it inside and continued participating in the arrangements while carrying the interior weight of something that keeps not quite fitting.</p>
+    <p class="pull">This is the book that names it.</p>
+  </div>
+</section>
+
+<!-- THE ARRANGEMENT -->
+<section>
+  <div class="section-inner reveal">
+    <span class="section-label">The Larger Pattern</span>
+    <h2 class="section-title">From overt force to invisible incentive.</h2>
+    <div class="section-rule"></div>
+    <p class="body">Almost everything about the way modern life is structured evolved from the same principle. When overt force stopped being socially acceptable &mdash; because populations began refusing it, because it produced revolutions, because it became legally restricted &mdash; the arrangements that had used force found other ways to produce the same compliance. Ways that presented as choice. As opportunity. As freedom. As convenience.</p>
+    <p class="body">The employer who used to whip the worker learned to make her income depend on continuous customer approval. The plantation owner who used to control movement learned that mortgages and health insurance tied to employment would keep workers in place more effectively than any fence. The state that used to control information through official censors learned that flooding the information stream with contradictory noise would produce more confusion &mdash; and therefore more deference to authorized voices &mdash; than banning specific ideas could.</p>
+    <p class="body">The whole arrangement has evolved over centuries in this direction. From external constraint to internalized programming. From compliance you can see to compliance you cannot even identify as compliance. Which is what makes it so difficult to name &mdash; because most of the mechanisms are running in configurations we experience as our own choices.</p>
+    <p class="body">This is not conspiracy thinking. It is structural observation. In any economic arrangement, some configuration of interests benefits from the arrangement continuing. Over centuries, the mechanisms that produce the compliance those beneficiaries require have been refined, tested, iterated, and installed at scale. They now run automatically, through institutions that themselves may not know their function.</p>
+  </div>
+</section>
+
+<!-- THE EIGHT ASPECTS -->
+<section>
+  <div class="section-inner reveal">
+    <span class="section-label">How the Programming Operates</span>
+    <h2 class="section-title">Eight aspects. Eight installations.</h2>
+    <div class="section-rule"></div>
+    <p class="body">The arrangement operates on us through eight specific aspects of our interior lives. Each aspect has an essence form &mdash; what the Wise One in you transmits when the channel is open. And each has been covered over by programming calibrated precisely to the arrangement&rsquo;s needs.</p>
+    <p class="body">What follows walks each of the eight &mdash; Calm, Peace, Wisdom, Light, Love, Joy, Power, Expression &mdash; in the developmental order the programming arrived. Calm first, because the nervous system is the earliest ground the programming landed on. Expression last, because the voice is the final layer where the arrangement holds its grip. Each short paragraph names what the essence IS, and names the specific installation that covers it over. The book walks each one in full, with where it started, who enforces it, what sustains it, and what has been available underneath the whole time.</p>
+    <p class="pull">Your seeing is the contribution. The book does not require practice. The seeing itself reduces the density of the field the arrangement runs through. Your awareness of the mechanism is what releases your consent to it.</p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-top: 28px; max-width: 720px;">
+      <a href="#aspect-calm" style="font-family: var(--font-nav); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dark); background: #fff; padding: 14px 8px; text-align: center; text-decoration: none; border: 1px solid var(--gold-light); border-radius: 4px; transition: all 0.2s;">Calm</a>
+      <a href="#aspect-peace" style="font-family: var(--font-nav); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dark); background: #fff; padding: 14px 8px; text-align: center; text-decoration: none; border: 1px solid var(--gold-light); border-radius: 4px; transition: all 0.2s;">Peace</a>
+      <a href="#aspect-wisdom" style="font-family: var(--font-nav); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dark); background: #fff; padding: 14px 8px; text-align: center; text-decoration: none; border: 1px solid var(--gold-light); border-radius: 4px; transition: all 0.2s;">Wisdom</a>
+      <a href="#aspect-light" style="font-family: var(--font-nav); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dark); background: #fff; padding: 14px 8px; text-align: center; text-decoration: none; border: 1px solid var(--gold-light); border-radius: 4px; transition: all 0.2s;">Light</a>
+      <a href="#aspect-love" style="font-family: var(--font-nav); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dark); background: #fff; padding: 14px 8px; text-align: center; text-decoration: none; border: 1px solid var(--gold-light); border-radius: 4px; transition: all 0.2s;">Love</a>
+      <a href="#aspect-joy" style="font-family: var(--font-nav); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dark); background: #fff; padding: 14px 8px; text-align: center; text-decoration: none; border: 1px solid var(--gold-light); border-radius: 4px; transition: all 0.2s;">Joy</a>
+      <a href="#aspect-power" style="font-family: var(--font-nav); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dark); background: #fff; padding: 14px 8px; text-align: center; text-decoration: none; border: 1px solid var(--gold-light); border-radius: 4px; transition: all 0.2s;">Power</a>
+      <a href="#aspect-expression" style="font-family: var(--font-nav); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dark); background: #fff; padding: 14px 8px; text-align: center; text-decoration: none; border: 1px solid var(--gold-light); border-radius: 4px; transition: all 0.2s;">Expression</a>
+    </div>
+  </div>
+</section>
+
+<!-- ASPECT: CALM -->
+<section id="aspect-calm">
+  <div class="section-inner reveal">
+    <span class="section-label">Aspect One &middot; Installed First</span>
+    <h2 class="section-title">Calm</h2>
+    <div class="section-rule"></div>
+    <p class="body"><em>The settled nervous system that meets what arrives from ground.</em></p>
+    <p class="body"><strong>What was installed.</strong> Chronic low-grade stress, continuously, since before you can remember. Not any one big thing &mdash; a thousand small ones. The email that came in at 9 PM. The appointment that got moved again. The bill that was more than expected. The kid who forgot her lunch. Pecked to death by ducks, one little peck at a time. Each one manageable on its own. All of them together, unmanageable in the way that has become normal. Chronic anxiety, chronic frustration, chronic irritation. Sleeping badly for so long you have forgotten what rested feels like.</p>
+    <p class="body"><strong>What it covers over.</strong> The specific felt-state of a nervous system that was designed to meet what arrives, from ground. Body present with the coffee, present with the child, present with the task. Challenges registered and met from steady ground, then released. We cannot be sovereign while we are stressed on someone else&rsquo;s agenda. And we think we are choosing our lives. We think this is what being an adult IS. Underneath all of it, the Calm is still there. Your body&rsquo;s essence. What your nervous system was made for. Covered over, not lost.</p>
+  </div>
+</section>
+
+<!-- ASPECT: PEACE -->
+<section id="aspect-peace">
+  <div class="section-inner reveal">
+    <span class="section-label">Aspect Two</span>
+    <h2 class="section-title">Peace</h2>
+    <div class="section-rule"></div>
+    <p class="body"><em>The interior trust in the intelligence arranging reality, that allows engagement with difficulty from faith rather than from panic.</em></p>
+    <p class="body"><strong>What was installed.</strong> Continuous low-grade dread. Waking up already braced. Checking the news before you get out of bed and taking the day&rsquo;s tone from what you find. Doom-scrolling at 11 PM when the day should be over. The interior conviction that something bad is about to happen, and if you stop watching, it will happen worse. We call this staying informed. We call it caring about the world. Underneath, a continuous fear-state runs &mdash; for the children, for the country, for the future &mdash; that shows up as irritability with the people closest to us, because the fear has to go somewhere.</p>
+    <p class="body"><strong>What it covers over.</strong> The specific felt-state of trust in the intelligence arranging reality. Not naivety. Not denial of what is happening. The settled interior that engages with difficulty from faith rather than from panic &mdash; because the design is still holding, your soul is still here for the adventure, the arc is still arriving at where it is arriving at. Covered over, not lost.</p>
+  </div>
+</section>
+
+<!-- ASPECT: WISDOM -->
+<section id="aspect-wisdom">
+  <div class="section-inner reveal">
+    <span class="section-label">Aspect Three</span>
+    <h2 class="section-title">Wisdom</h2>
+    <div class="section-rule"></div>
+    <p class="body"><em>Direct knowing. Your own perception operating primarily, with expertise received as one input among others.</em></p>
+    <p class="body"><strong>What was installed.</strong> You don&rsquo;t quite know what your life is for. You have been given a set of measures &mdash; success, achievement, credentials, status, income, house, car, retirement plan, kids in good schools &mdash; and you have been running against those measures. You succeed and the success doesn&rsquo;t produce the interior state you thought it would. You reach the milestone and the milestone doesn&rsquo;t answer the underlying question. You suspect there is something you are supposed to know about your life that you don&rsquo;t know, and you don&rsquo;t know how to reach the knowing, because the culture that taught you everything else somehow forgot to teach this.</p>
+    <p class="body"><strong>What it covers over.</strong> Your Wise One, perceiving your karmariculum. The specific knowing that is yours, about your life, available to you directly &mdash; not through expertise, not through authority, not through the right book. Occasionally you notice some things you have done felt aligned in a way most things didn&rsquo;t. That was it. You have been trained in worldly wisdom and never taught divine Wisdom. Covered over, not lost.</p>
+  </div>
+</section>
+
+<!-- ASPECT: LIGHT -->
+<section id="aspect-light">
+  <div class="section-inner reveal">
+    <span class="section-label">Aspect Four</span>
+    <h2 class="section-title">Light</h2>
+    <div class="section-rule"></div>
+    <p class="body"><em>Your actual signature transmitting. Being received as what you are, rather than as what you have constructed.</em></p>
+    <p class="body"><strong>What was installed.</strong> A resume carefully constructed. A version of yourself for work, a different one for family, a different one for your friend group, a different one for people you have just met. The interior labor of managing those versions, continuously, mostly below awareness. The specific care taken with hair, clothes, makeup &mdash; <em>how will this be read?</em> The parts you hide because they would produce judgment: the financial trouble, the marital difficulty, the struggle with your kid, the health thing, the addiction, the failure at work. The exhaustion of continuous management. The loneliness of never being met, because what you are presenting is not what you are.</p>
+    <p class="body"><strong>What it covers over.</strong> Your signature. The specific frequency you came to transmit. Your actual seeing, operating directly. The interior freedom of being received as what you are rather than evaluated as a product. Covered over, not lost.</p>
+  </div>
+</section>
+
+<!-- ASPECT: LOVE -->
+<section id="aspect-love">
+  <div class="section-inner reveal">
+    <span class="section-label">Aspect Five</span>
+    <h2 class="section-title">Love</h2>
+    <div class="section-rule"></div>
+    <p class="body"><em>Unconditional presence with the beings around you, without casting them for their utility or being cast by them for yours.</em></p>
+    <p class="body"><strong>What was installed.</strong> You love your people. And you are also, quietly, tired of them not being the way you have been hoping they would be. Your partner keeps doing the thing. Your kid keeps making the choices. Your mother keeps running the same complaint. Half your friends&rsquo; marriages have ended. Your extended family is more estranged than it used to be. Your country is more divided than you can remember. Something has been layered on top of the love &mdash; something that keeps us tangled up with each other even while love is running through us underneath. And that something has scaled, from families to nations, until the visible collective looks the way it now looks: real love pouring out of every soul and division everywhere between the souls.</p>
+    <p class="body"><strong>What it covers over.</strong> Unconditional presence with the beings around you. Each one received as who she is, not cast for her utility, not cast you for yours. Love as the ground, not as a transaction. Covered over, not lost.</p>
+  </div>
+</section>
+
+<!-- ASPECT: JOY -->
+<section id="aspect-joy">
+  <div class="section-inner reveal">
+    <span class="section-label">Aspect Six</span>
+    <h2 class="section-title">Joy</h2>
+    <div class="section-rule"></div>
+    <p class="body"><em>Ordinary delight in ordinary moments, without the wanting-circuit reaching for the next thing.</em></p>
+    <p class="body"><strong>What was installed.</strong> Two configurations of Sir Ego&rsquo;s substitute for Joy. The wanting-circuit: anticipating, acquiring, the brief spike at acquisition, the immediate scan for the next target &mdash; continuous reaching, hollowness between hits, the present moment never quite sufficient because a better one is always about to arrive from the next acquisition. And the flatness that settles in when the wanting-circuit has been running long enough that the rewards no longer register. The hits still arrive, the felt-experience has dulled, the person continues the acquiring by momentum because stopping would surface the absence underneath.</p>
+    <p class="body"><strong>What it covers over.</strong> Ordinary delight in ordinary moments. The walk where everything went quiet. The conversation with a friend that had no purpose beyond being together. Work that felt like it was coming through you rather than being extracted from you. Divine Joy, arriving into consciousness. Covered over, not lost.</p>
+  </div>
+</section>
+
+<!-- ASPECT: POWER -->
+<section id="aspect-power">
+  <div class="section-inner reveal">
+    <span class="section-label">Aspect Seven</span>
+    <h2 class="section-title">Power</h2>
+    <div class="section-rule"></div>
+    <p class="body"><em>Aligned agency. Acting on what is yours to affect, releasing what is not.</em></p>
+    <p class="body"><strong>What was installed.</strong> Two configurations of Sir Ego&rsquo;s substitute for Power. Force &mdash; pushing, controlling, insisting the outcome match what he requires. The interior state of <em>I am in charge here</em> as evidence that he is doing the work correctly. The exhaustion of continuous pushing, the resistance from the pushed-against, eventually the collapse when the force can no longer be maintained. And helplessness &mdash; what Sir Ego does when force has been beaten out of him or was never available. <em>Nothing I do matters</em> treated as accurate perception. Waiting for someone else to act. Voting with resignation. Working the job because the paycheck arrives and the alternatives seem more painful than the compliance.</p>
+    <p class="body"><strong>What it covers over.</strong> Aligned agency. The moment something you had been struggling to make happen suddenly arranged itself because you stopped trying to force it and moved with what was actually available. Leadership in a room where nobody was pushing and yet the direction became clear. Creating something that came through you rather than being produced by you. Covered over, not lost.</p>
+  </div>
+</section>
+
+<!-- ASPECT: EXPRESSION -->
+<section id="aspect-expression">
+  <div class="section-inner reveal">
+    <span class="section-label">Aspect Eight &middot; The Last Layer</span>
+    <h2 class="section-title">Expression</h2>
+    <div class="section-rule"></div>
+    <p class="body"><em>Authentic voice transmitting your frequency into the world.</em></p>
+    <p class="body"><strong>What was installed.</strong> Two configurations of Sir Ego&rsquo;s substitute for Expression. Silence &mdash; the interior state of managing your broadcast down to what would not cause trouble. Curating before speaking. Running the pre-utterance check on how it will land. Silencing what wants to be said. Formatting every voice-event for maximum acceptance, continuously, until you can no longer locate what you would say without the management. And performance &mdash; the interior state of managing your broadcast up to what would land, be praised, or reach the widest audience. Calibrating. Curating. Selecting the specific version of yourself most likely to be received well. The transmission always a rehearsed approximation rather than the actual thing.</p>
+    <p class="body"><strong>What it covers over.</strong> Authentic signature. The specific moment when you said something and the room shifted &mdash; not because of what you said, but because of the way it arrived. The quality of being in the presence of someone whose signature was clearly her own: not performing, not hiding, just transmitting what she actually was. Covered over, not lost.</p>
+    <p class="italic-whisper">If one aspect quietly recognized itself as you read, that is the installation your karmariculum has brought into view. Simply seeing it begins the work.</p>
+  </div>
+</section>
+
+<!-- SOVEREIGNTY FEATURE -->
+<section class="bbs-feature">
+  <div class="bbs-feature-inner" style="grid-template-columns: 1fr; text-align: center; max-width: 720px;">
+    <div class="bbs-copy reveal d2">
+      <span class="section-label">The Book</span>
+      <h2>Sovereignty</h2>
+      <span class="bbs-subtitle">Cutting the Invisible Bonds</span>
+      <span class="bbs-kind">Forthcoming</span>
+      <div class="bbs-rule" style="margin: 0 auto 22px;"></div>
+      <p>This page is the overview &mdash; the main idea, and one short paragraph per aspect. The book walks each installation in full: where it started, who enforces it, what sustains it, the specific mechanisms the arrangement uses to keep it running, and the sovereignty move that becomes available when the seeing lands.</p>
+      <p>Your seeing is the contribution. The book does not require practice. It requires only that you be willing to look clearly at what has been done to all of us, and let that looking do its own work in you.</p>
+      <p><em>Sovereignty &mdash; Cutting the Invisible Bonds</em> is forthcoming.</p>
+    </div>
+  </div>
+</section>
+
+<!-- NEXT DOOR -->
+<div class="next-band">
+  <div class="next-band-bg"></div>
+  <div class="next-inner reveal">
+    <span class="eyebrow">Companion at the Personal Scale</span>
+    <h2 class="next-title">What Happened to US?</h2>
+    <p class="next-copy">Sovereignty walks the collective installations. <em>What Happened to US?</em> is its companion at the personal and relational scale &mdash; the same seeing, applied to what has been installed in your particular interior and in the people you are in relationship with. Available now.</p>
+    <div class="next-buttons">
+      <a href="ageofego.html" class="btn-outline-cream">What Happened to US? →</a>
+      <a href="about.html" class="btn-outline-cream">About Kindred</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand">Kindred <em>Lights</em></div>
+      <div class="foot-tag">
+        <p>The Age of Ego is ending.</p>
+        <p>The Age of Love is arising.</p>
+        <p>One trigger at a time.</p>
+      </div>
+    </div>
+    <div>
+      <p class="foot-h">Practice</p>
+      <ul class="foot-links">
+        <li><a href="https://kindredlights.org/decoder" target="_blank" rel="noopener noreferrer">Trigger Decoder &mdash; Free</a></li>
+        <li><a href="explore.html">Free Help</a></li>
+        <li><a href="love-heroically.html">Love Heroically</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="foot-h">Rooms</p>
+      <ul class="foot-links">
+        <li><a href="explore-sir-ego.html">Sir Ego &amp; the Wise One</a></li>
+        <li><a href="explore-emotions.html">Power of Emotions</a></li>
+        <li><a href="explore-fivesteps.html">The Five Steps</a></li>
+        <li><a href="luminology-glossary.html">Framework for Awakening</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="foot-h">Connect</p>
+      <ul class="foot-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="mailto:kindred@kindredlights.org">kindred@kindredlights.org</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <div class="foot-copy">© 2026 Kindred Lights. All rights reserved.</div>
+    <div class="foot-sigil">✦</div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('main-nav');
+  window.addEventListener('scroll', () => { nav && nav.classList.toggle('scrolled', window.scrollY > 20); }, { passive: true });
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  if (hamburger && mobileMenu) {
+    hamburger.addEventListener('click', () => { const open = hamburger.classList.toggle('open'); mobileMenu.classList.toggle('open', open); document.body.style.overflow = open ? 'hidden' : ''; });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { hamburger.classList.remove('open'); mobileMenu.classList.remove('open'); document.body.style.overflow = ''; }));
+  }
+  const io = new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } }); }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
