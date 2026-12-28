@@ -317,6 +317,57 @@
     }
     .footer-link:hover { color: var(--gold-dark); }
 
+    /* TOP NAV */
+    .top-nav {
+      text-align: center;
+      padding: 14px 20px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid rgba(60,138,188,0.15);
+    }
+    .top-nav a {
+      font-family: var(--font-nav);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--midnight);
+      margin: 0 10px;
+      display: inline-block;
+      padding: 4px 0;
+      transition: color 0.2s;
+    }
+    .top-nav a:hover { color: var(--gold-dark); }
+    .top-nav a.gold { color: var(--gold-dark); }
+
+    /* TOOLS SECTION */
+    .tool {
+      display: block;
+      padding: 24px 0;
+      border-top: 1px solid rgba(60,138,188,0.18);
+    }
+    .tool:first-of-type { border-top: none; padding-top: 0; }
+    .tool-title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--deep-indigo);
+      margin-bottom: 4px;
+      letter-spacing: 0.02em;
+    }
+    .tool-sub {
+      font-family: var(--font-soul);
+      font-size: 1rem;
+      font-style: italic;
+      color: var(--midnight);
+      margin-bottom: 14px;
+    }
+    .tool-desc {
+      font-size: 0.92rem;
+      color: var(--text-mid);
+      margin-bottom: 16px;
+      line-height: 1.6;
+    }
+
     /* RESPONSIVE */
     @media (max-width: 560px) {
       .wrap { padding: 32px 18px 48px; }
@@ -329,12 +380,23 @@
       .book-cover { width: 150px; }
       .btn-formats { justify-content: center; }
       .price-row { justify-content: center; flex-wrap: wrap; }
+      .top-nav a { font-size: 0.65rem; margin: 0 6px; }
     }
   </style>
 </head>
 <body>
 
   <div class="wrap">
+
+    <!-- Top Nav -->
+    <nav class="top-nav">
+      <a href="index.html">Home</a>
+      <a href="trigger-decoder.html" class="gold">Trigger Decoder</a>
+      <a href="mental-portal.html" class="gold">Mental Portal</a>
+      <a href="explore.html">Free Help</a>
+      <a href="circle.html">Circle</a>
+      <a href="about.html">About</a>
+    </nav>
 
     <!-- Header -->
     <div class="brand-header">
@@ -344,9 +406,9 @@
 
     <!-- Welcome -->
     <div class="welcome">
-      <p class="eyebrow">A Gift for You</p>
-      <h1 class="h1">Thank you for picking up a brochure.</h1>
-      <p class="intro-text">Here are the books &mdash; yours to read, to share, to return to.</p>
+      <p class="eyebrow">For Fellow Soul Searchers</p>
+      <h1 class="h1">Sharing gifts to raise the tent together.</h1>
+      <p class="intro-text">Both books, the Mental Portal, the Trigger Decoder &mdash; yours.</p>
     </div>
 
     <!-- FREE E-BOOKS SECTION -->
@@ -408,6 +470,29 @@
         <div class="how-to-item" style="font-style:italic; color:var(--text-mid); border-top:1px solid rgba(60,138,188,0.15); padding-top:14px; margin-top:4px;">
           Having trouble? Email hello@kindredlights.org and we'll help.
         </div>
+      </div>
+    </div>
+
+    <!-- FREE TOOLS SECTION -->
+    <div class="section">
+      <span class="section-label">Framework-Trained AI Tools</span>
+      <h2 class="section-h">Mental Portal · Trigger Decoder</h2>
+      <p class="section-sub">Custom to your trigger. Trained on the framework. Yours anytime.</p>
+
+      <!-- Mental Portal -->
+      <div class="tool">
+        <div class="tool-title">Mental Portal</div>
+        <div class="tool-sub">From closed heart and blocked mind to freedom.</div>
+        <p class="tool-desc">Type what you want to feel. The portal brings you there &mdash; in your own words, custom to this moment. Works at a kitchen table, in a bathroom stall, before a hard conversation.</p>
+        <a href="mental-portal.html" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Create a Mental Portal — Free →</a>
+      </div>
+
+      <!-- Trigger Decoder -->
+      <div class="tool">
+        <div class="tool-title">Trigger Decoder</div>
+        <div class="tool-sub">Walk your trigger through the Five Steps.</div>
+        <p class="tool-desc">For when you have fifteen minutes to go deep. Names the aspect out of alignment. Shows the sword and the shield. Guides you back to your karmariculum.</p>
+        <a href="trigger-decoder.html" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Try the Trigger Decoder — Free →</a>
       </div>
     </div>
 
